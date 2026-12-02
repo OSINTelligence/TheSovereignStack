@@ -83,7 +83,7 @@ The sealed-experiment discipline behind the record is released as open-source so
 
 - **`docs/` is the complete site,** kept in sync with GitBook: every page as Markdown, with figures and other files under `docs/.gitbook/assets/`. Some GitBook formatting (embedded videos, callout blocks) shows as raw tags on GitHub, so read on GitBook for the full experience.
 - **Every published edit lands here as a dated commit,** starting December 2026. The history is a public record of what changed and when, corrections included.
-- **Edits are made in GitBook, not here.** The sync runs both ways, so a pull request against `docs/` would change the live site. Please report errors and corrections as [issues](https://github.com/OSINTelligence/TheSovereignStack/issues/new/choose) instead.
+- **Edits are made in GitBook, not here.** The sync runs both ways, so a pull request against `docs/` would change the live site. Please report errors and corrections as [issues](https://github.com/OSINTelligence/TheSovereignStack/issues/new/choose) instead; see [CONTRIBUTING](.github/CONTRIBUTING.md) and the [code of conduct](.github/CODE_OF_CONDUCT.md).
 
 ## Citing the record
 
