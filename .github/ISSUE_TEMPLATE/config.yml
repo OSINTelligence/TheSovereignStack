@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Read the record on GitBook
+    url: https://osintelligence-llc.gitbook.io/osintelligence
+    about: The living, fully formatted version of the monograph.
+  - name: MethodSeal (the open-source instrument)
+    url: https://github.com/OSINTelligence/MethodSeal
+    about: Questions or bugs about MethodSeal itself belong in its own repository.

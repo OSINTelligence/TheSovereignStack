@@ -1,0 +1,34 @@
+name: Erratum report
+description: Something in the record looks wrong, unsupported, or out of date.
+labels: ["erratum"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for checking the record. Corrections are made in the published site and land here as dated commits, so a clear report with evidence is the fastest way to a fix.
+  - type: input
+    id: page
+    attributes:
+      label: Page link
+      description: The GitBook URL of the page (and section, if you can).
+      placeholder: "https://osintelligence-llc.gitbook.io/osintelligence/..."
+    validations:
+      required: true
+  - type: textarea
+    id: says
+    attributes:
+      label: What the record says
+      description: Quote the exact sentence, figure or table cell.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What looks wrong, and your evidence
+      description: A source, a receipt or seal that disagrees, a calculation, or a contradiction with another page.
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Suggested correction (optional)

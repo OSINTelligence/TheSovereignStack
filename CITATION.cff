@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use or reference this work, please cite the monograph using the preferred citation below."
+title: "The Sovereign Stack: Architecture, Discipline, and Evidence from One Desk"
+abstract: >-
+  A scholarly monograph on sovereign AI systems: 26 numbered chapters plus the
+  keystone and an interlude, covering architecture, method, failure record,
+  measured results and synthesis, produced by a single operator, self-funded,
+  on consumer hardware, with every claim receipted. The research runs on a
+  discipline of pre-registered, sealed experiments, with failures published
+  beside successes.
+authors:
+  - family-names: Kistner
+    given-names: Jamey
+    affiliation: OSINTelligence LLC
+license: CC-BY-4.0
+doi: 10.5281/zenodo.22316158
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.22316158
+    description: Concept DOI for all versions; always resolves to the latest deposited record
+  - type: doi
+    value: 10.5281/zenodo.22316161
+    description: Version DOI for Record v1.1.0
+url: "https://osintelligence-llc.gitbook.io/osintelligence"
+repository: "https://github.com/OSINTelligence/TheSovereignStack"
+keywords:
+  - sovereign AI
+  - AI governance
+  - AI agents
+  - local-first AI
+  - model compression
+  - research integrity
+  - pre-registration
+preferred-citation:
+  type: book
+  title: "The Sovereign Stack: Architecture, Discipline, and Evidence from One Desk"
+  authors:
+    - family-names: Kistner
+      given-names: Jamey
+      affiliation: OSINTelligence LLC
+  publisher:
+    name: OSINTelligence LLC
+  year: 2026
+  doi: 10.5281/zenodo.22316158
+  url: "https://osintelligence-llc.gitbook.io/osintelligence"
+  license: CC-BY-4.0
