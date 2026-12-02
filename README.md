@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://osintelligence-llc.gitbook.io/osintelligence"><img alt="Read on GitBook" src="https://img.shields.io/badge/read-on%20GitBook-3884ff"></a>
   <a href="https://doi.org/10.5281/zenodo.22316158"><img alt="DOI 10.5281/zenodo.22316158" src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.22316158-1f6feb"></a>
-  <a href="LICENSE.md"><img alt="License: CC BY 4.0" src="https://img.shields.io/badge/license-CC%20BY%204.0-2ea043"></a>
+  <a href="LICENSE"><img alt="License: CC BY 4.0" src="https://img.shields.io/badge/license-CC%20BY%204.0-2ea043"></a>
   <a href="https://github.com/OSINTelligence/MethodSeal"><img alt="Open-source instrument: MethodSeal" src="https://img.shields.io/badge/instrument-MethodSeal-c9474f"></a>
 </p>
 
@@ -106,7 +106,7 @@ The concept DOI above always resolves to the latest deposited version. To cite t
 
 ## License
 
-The entire work is released under [CC BY 4.0](LICENSE.md): reuse, redistribution, derivatives and commercial use are all permitted, with attribution to **Jamey Kistner, OSINTelligence LLC**. A few pages carry code snippets that they mark as MIT; where a page states its own terms, those apply to that material.
+The entire work is released under [CC BY 4.0](LICENSE): reuse, redistribution, derivatives and commercial use are all permitted, with attribution to **Jamey Kistner, OSINTelligence LLC**. A few pages carry code snippets that they mark as MIT; where a page states its own terms, those apply to that material.
 
 ---
 
