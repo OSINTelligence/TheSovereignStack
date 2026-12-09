@@ -46,3 +46,7 @@ The entire work is released [**CC BY 4.0**](https://creativecommons.org/licenses
 **Cite the record.** The complete monograph is deposited on Zenodo as a versioned record, with SHA-256 digests published for every file: Kistner, J. (2026). _The Sovereign Stack: Architecture, Discipline, and Evidence from One Desk_ (Record v1.1.0). Zenodo. [https://doi.org/10.5281/zenodo.22316161](https://doi.org/10.5281/zenodo.22316161). To cite all versions, use the concept DOI [10.5281/zenodo.22316158](https://doi.org/10.5281/zenodo.22316158), which always resolves to the latest record.
 
 In-series works are cited by title (for example, _The Sovereign Triad_ §4.2).
+
+## Support this research
+
+This record is independent and self-funded. One-time contributions go toward the local compute behind it: [**Back the Build**](https://buy.stripe.com/eVq00kf2C0TC1xd7q18Ra01?client_reference_id=gitbook).
