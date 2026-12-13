@@ -6,7 +6,7 @@ description: >-
 
 # 13 · Sovereign IOC Classifier
 
-> **A companion paper.** The origin story of the specialist fleet: the **first LoRA the stack ever trained**, and the precedent class every subsequent micro-agent inherits. In series terms it is the first-instance feasibility anchor for the Sovereign Pair's second half (in-weights specialization), joint-necessity-orthogonal with _Corpus-Sovereign Self-Distillation_ (Chapter 18, the calibration-retention anchor at 9B scale). It is also the recursive moat's C₀ datum: the first cycle of the corpus-is-the-product loop the Flywheel formalizes. Cited in-series by title.
+> **A companion paper.** The origin story of the specialist fleet: the **first LoRA the stack ever trained**, and the precedent class every subsequent micro-agent inherits. In series terms it is the first-instance feasibility anchor for the Sovereign Pair's second half (in-weights specialization), joint-necessity-orthogonal with [_Corpus-Sovereign Self-Distillation_](../18-corpus-sovereign-self-distillation/) (Chapter 18, the calibration-retention anchor at 9B scale). It is also the recursive moat's C₀ datum: the first cycle of the corpus-is-the-product loop the Flywheel formalizes. Cited in-series by title.
 >
 > **Status note.** The experiment was sealed 2026-04-11 at **Admiralty B2, capability probe** (small N, pipeline green end-to-end); this write-up was prepared for publication 2026-05-12 with the sealed numbers preserved verbatim. The N=9 caveat is carried in every section that touches a result, per the series' honesty discipline. The paper adds framing, prior art, and falsification design; it re-runs nothing.
 
