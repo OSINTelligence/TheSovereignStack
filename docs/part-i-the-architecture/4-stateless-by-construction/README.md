@@ -308,6 +308,6 @@ The result is a system in which one operator can run long-horizon agent work at 
 
 _The Sovereign Stack · Stateless by Construction · Chapter 4 · Part I · v1.0.0 · License CC BY 4.0 · © Jamey Kistner, OSINTelligence LLC_
 
-**Citation (preferred):** Kistner, J. (2026). _Stateless by Construction: Surviving Context Compaction with On-Disk State, Mechanical Grounding Gates, and Cryptographic Receipts_, version 1.0.0. OSINTelligence LLC.
+**Citation (preferred):** Kistner, J. (2026). _Stateless by Construction: Surviving Context Compaction with On-Disk State, Mechanical Grounding Gates, and Cryptographic Receipts_ (v1.0.0). Chapter 4 in _The Sovereign Stack: Architecture, Discipline, and Evidence from One Desk_ (Record v1.1.0). Zenodo. [https://doi.org/10.5281/zenodo.22316161](https://doi.org/10.5281/zenodo.22316161). To cite all versions, use the concept DOI [10.5281/zenodo.22316158](https://doi.org/10.5281/zenodo.22316158), which always resolves to the latest record.
 
 _The appendices, reference list, and provenance follow as a sub-page of this chapter._
