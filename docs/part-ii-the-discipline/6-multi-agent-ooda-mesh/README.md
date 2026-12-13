@@ -14,7 +14,7 @@ _Chapter 6 · Part II: The Discipline · Field record · in constant use · v1.0
 
 **Keywords:** OODA loop · multi-agent orchestration · human-in-the-loop · cognitive offloading · analytic tradecraft · solo-operator methodology · sovereign AI
 
-> **A companion paper.** The _how_ of the entire series: the operational topology under which every other paper was produced. Where the Triad–Sentinel–Flywheel–Safety cluster describes the deployment-surface architecture, this paper formalizes the working method that built it: a solo operator routing five-to-seven parallel AI instances, each running its own OODA cycle, mediated by a shared persistent-memory substrate, with the human as the only node that sees the whole mesh. The two are dual frames on one substrate. Cited in-series by title; the methodology reference carries a condensed pointer to it (_Sixteen Practices_, Chapter 5, §5.8).
+> **A companion paper.** The _how_ of the entire series: the operational topology under which every other paper was produced. Where the Triad–Sentinel–Flywheel–Safety cluster describes the deployment-surface architecture, this paper formalizes the working method that built it: a solo operator routing five-to-seven parallel AI instances, each running its own OODA cycle, mediated by a shared persistent-memory substrate, with the human as the only node that sees the whole mesh. The two are dual frames on one substrate. Cited in-series by title; the methodology reference carries a condensed pointer to it ([_Sixteen Practices_](../5-sixteen-practices/), Chapter 5, §5.8).
 >
 > **Status note.** The formalization, gap-map, and seven-instance evidence ladder are defended; the paper's five formal hypotheses (H-OODA-1…5) are **reserved, not instrument-tested**, and the broad thesis (cognitive-offloading _inversion_) is advanced for examination at paper tier under an explicit trait-conditional caveat, with five falsifiers pre-registered. That register is preserved throughout, per the series' honesty discipline.
 
@@ -92,7 +92,7 @@ The synthesis cluster (Triad, Sentinel, Flywheel, Safety, the MTP companion, Sus
 
 **4.5 Cross-machine topology (ongoing)**
 
-Two physical hosts, two workspaces, read-only mounting, no sync daemon: the operator is the only cross-machine node, by deliberate design (a scripted synchronizer would falsify P2 at this instance). The governance-migration event that consolidated the stack (see _The Drift Taxonomy_'s source record) was itself cross-machine pollination, operator-routed.
+Two physical hosts, two workspaces, read-only mounting, no sync daemon: the operator is the only cross-machine node, by deliberate design (a scripted synchronizer would falsify P2 at this instance). The governance-migration event that consolidated the stack (see [_The Drift Taxonomy_](../../part-iii-the-evidence-what-broke/9-the-drift-taxonomy/)'s source record) was itself cross-machine pollination, operator-routed.
 
 **4.6 The extension-versus-new-paper ruling (12 May)**
 
@@ -134,7 +134,7 @@ The sub-mechanisms are not self-sustaining; they require the disposition the ope
 
 The mesh is the operational topology that _produces_ the four-axis deployment envelope; the envelope is the architecture the mesh _validates_: dual frames on one substrate, neither a special case of the other.
 
-Five degradation modes are mapped (pollination decay; observer-scope erosion; corpus collapse; routing-skill atrophy; recursion breakdown), each with symptom, cause candidates, and the mitigation the governance stack already carries: the total-lockdown discipline documented in _The Drift Taxonomy_ (Chapter 9) is what backstops the recursion mode. At multi-operator scale, P2 is the challenged property: the topology extends either by recursing the mesh (mesh-of-meshes) or by partitioning domains per operator with scheduled synthesis, and the trait-conditional caveat predicts industrial teams will show subset-bounded inversion, which is compatible with the sustainability paper's industrial-scale claims (those require the technical-substrate translation only, which holds independently of operator-side cognitive effects).
+Five degradation modes are mapped (pollination decay; observer-scope erosion; corpus collapse; routing-skill atrophy; recursion breakdown), each with symptom, cause candidates, and the mitigation the governance stack already carries: the total-lockdown discipline documented in [_The Drift Taxonomy_](../../part-iii-the-evidence-what-broke/9-the-drift-taxonomy/) (Chapter 9) is what backstops the recursion mode. At multi-operator scale, P2 is the challenged property: the topology extends either by recursing the mesh (mesh-of-meshes) or by partitioning domains per operator with scheduled synthesis, and the trait-conditional caveat predicts industrial teams will show subset-bounded inversion, which is compatible with the sustainability paper's industrial-scale claims (those require the technical-substrate translation only, which holds independently of operator-side cognitive effects).
 
 ### 6. Limitations
 
