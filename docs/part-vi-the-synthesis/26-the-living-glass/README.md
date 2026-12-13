@@ -351,7 +351,7 @@ This is a snapshot (v1.0.0) of a live system; figures are code-audited with date
 
 ***
 
-**Citation (preferred):** Kistner, J. (2026). _The Living Glass: What an AI Operating System Looks Like from the Human's Side of the Screen_, version 1.0.0. The Sovereign Stack, Chapter 26. OSINTelligence LLC.
+**Citation (preferred):** Kistner, J. (2026). _The Living Glass: What an AI Operating System Looks Like from the Human's Side of the Screen_ (v1.0.0). Chapter 26 in _The Sovereign Stack: Architecture, Discipline, and Evidence from One Desk_ (Record v1.1.0). Zenodo. [https://doi.org/10.5281/zenodo.22316161](https://doi.org/10.5281/zenodo.22316161). To cite all versions, use the concept DOI [10.5281/zenodo.22316158](https://doi.org/10.5281/zenodo.22316158), which always resolves to the latest record.
 
 **License:** CC BY 4.0 (text). All referenced code artifacts are MIT licensed unless otherwise noted.
 
