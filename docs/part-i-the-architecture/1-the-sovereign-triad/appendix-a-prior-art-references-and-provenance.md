@@ -210,7 +210,7 @@ This paper was developed with sustained assistance from Anthropic's Claude model
 
 The operator's 30-year arc across precision manufacturing and CNC programming, wireless security architecture, cyber threat intelligence and OSINT tradecraft, and sovereign AI systems informed every architectural decision described in this paper. The Triad was not designed in theory and implemented in practice. It was discovered in practice and formalized in theory: first as a research note (2026-05-09), then as a canonical methodology fold (2026-05-11), then as this standalone whitepaper (2026-05-12).
 
-**Citation (preferred):** Kistner, J. (2026). _The Sovereign Triad: An Architectural Ethics for Self-Improving AI Systems_, version 1.0.0. OSINTelligence LLC.
+**Citation (preferred):** Kistner, J. (2026). _The Sovereign Triad: An Architectural Ethics for Self-Improving AI Systems_ (v1.0.0). Chapter 1 in _The Sovereign Stack: Architecture, Discipline, and Evidence from One Desk_ (Record v1.1.0). Zenodo. [https://doi.org/10.5281/zenodo.22316161](https://doi.org/10.5281/zenodo.22316161). To cite all versions, use the concept DOI [10.5281/zenodo.22316158](https://doi.org/10.5281/zenodo.22316158), which always resolves to the latest record.
 
 **License:** CC BY 4.0 (text). All referenced code artifacts are MIT licensed unless otherwise noted.
 
