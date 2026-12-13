@@ -24,7 +24,7 @@
 
 Large language models were used as research tools in the preparation of this chapter: Claude Opus 4.7 (Anthropic); pre-transition source notes co-authored with Claude Opus 4.6 (attribution preserved verbatim). The model versions and roles named above keep the provenance of this chapter auditable. No AI system is listed as an author or credited as a contributor, in line with COPE and ICMJE guidance: an AI system cannot take responsibility for the work, cannot assert competing interests, and cannot enter a licence agreement. The author verified every claim in this chapter against the sealed artifacts and is solely accountable for it.
 
-**Citation (preferred):** Kistner, J. (2026). _Multi-Agent OODA Mesh with Human-as-Routing-Layer: A Formalization and Gap-Analysis of a Solo-Operator Parallel-AI Architecture_, version 1.0.0. OSINTelligence LLC research whitepaper. Cited in-series by title.
+**Citation (preferred):** Kistner, J. (2026). _Multi-Agent OODA Mesh with Human-as-Routing-Layer: A Formalization and Gap-Analysis of a Solo-Operator Parallel-AI Architecture_ (v1.0.0). Chapter 6 in _The Sovereign Stack: Architecture, Discipline, and Evidence from One Desk_ (Record v1.1.0). Zenodo. [https://doi.org/10.5281/zenodo.22316161](https://doi.org/10.5281/zenodo.22316161). To cite all versions, use the concept DOI [10.5281/zenodo.22316158](https://doi.org/10.5281/zenodo.22316158), which always resolves to the latest record. Cited in-series by title.
 
 **License:** CC BY 4.0 (text). Code and data artifacts MIT per repository license.
 
