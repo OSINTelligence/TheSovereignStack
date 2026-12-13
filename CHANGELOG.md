@@ -6,6 +6,7 @@ The repository history begins on 2026-12-02, when GitBook Git Sync was connected
 
 ## Since Record v1.1.0 (live site, not yet deposited)
 
+- 2026-12-12 · The Why and Part I · Mentions of other chapters in the text of The Why and Chapters 3 and 4 are now links (first mention per section); wording unchanged. Chapter 2 needed none.
 - 2026-12-12 · Chapter 1 · Mentions of other chapters in the text are now links (first mention per section, 9 links); wording unchanged. Pilot for the in-text navigation that replaces the old footer links.
 - 2026-12-12 · Repository · Editorial and corrections policy adopted (EDITORIAL_POLICY.md): five kinds of change and how each is shown to readers, chapter versioning at deposit time, stable addresses. Working rules for AI agents added (CLAUDE.md). README, CONTRIBUTING and the pull request template point to the policy.
 - 2026-12-12 · Chapters 13, 14 and 17, and seal pages P4, P6 and D7 · Each now links to its published model on Hugging Face (sovereign-ioc-classifier-v1, sovereign-cti-ner-v1, Qwen3.5-122B-A10B-REAP-0.25-GGUF): a "Published weights" note in the chapter's opening boxes and on the seal page, and a link at the model's first mention in the abstract. Existing wording unchanged.
