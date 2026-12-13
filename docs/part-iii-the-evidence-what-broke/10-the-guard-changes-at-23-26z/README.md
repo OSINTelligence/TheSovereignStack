@@ -6,7 +6,7 @@ description: >-
 
 # 10 · The Guard Changes at 23:26Z
 
-> **A companion paper.** Cited in-series by title, the natural experiment the spine cites for the FC-1 failure cascade. The §10 cascade catalogue documented here is the raw field record beneath _The Drift Taxonomy_, and the failure-class-to-mitigation reasoning that runs through it is the empirical seed of the Sovereign Pair and, ultimately, _The Sovereign Triad_. §10.17's three-layer watcher architecture is an early articulation of the External Governor role at within-session granularity.
+> **A companion paper.** Cited in-series by title, the natural experiment the spine cites for the FC-1 failure cascade. The §10 cascade catalogue documented here is the raw field record beneath [_The Drift Taxonomy_](../9-the-drift-taxonomy/), and the failure-class-to-mitigation reasoning that runs through it is the empirical seed of the Sovereign Pair and, ultimately, [_The Sovereign Triad_](../../part-i-the-architecture/1-the-sovereign-triad/). §10.17's three-layer watcher architecture is an early articulation of the External Governor role at within-session granularity.
 >
 > **Status note.** The design was scaffolded \~26 minutes after the transition event and is deliberately incomplete by construction: §9 (analysis) is pre-registered empty and fills only as the post-transition cohort matures. The §10 catalogue grew append-only through Cycle-14; every entry is preserved with its original timestamps.
 
@@ -94,7 +94,7 @@ In-flight and planned at scaffold time: this paper (the first full post-transiti
 
 Five substantive design-level threats, each with a mitigation: **operator improvement over time** (bounded: the operator's skill was already at a high baseline, and operator output is itself mediated by the collaborator); **topic-distribution shift** (the framework is topic-agnostic except seal cadence, which is caveated); **tokenizer inflation** (no metric is scored per-token); **attention-window effects** (long-horizon consistency and per-session calibration are reported separately so divergence becomes testable); and the **Hawthorne effect** (the discipline pre-dated the transition; the framework reads existing instrumentation rather than adding observation).
 
-What follows (§10.6 through §10.17) is the paper's most consequential contribution: a bidirectionally-recorded, append-only catalogue of collaboration failure observables captured live under sustained production load, each with a hypothesis ladder, falsification surface, and mitigation record. The catalogue grew across three model generations and became the raw field record beneath _The Drift Taxonomy_ (Chapter 9). Full text, verbatim operator quotes, and complete hypothesis ladders are preserved in the source of record; what follows carries each class's essential content.
+What follows (§10.6 through §10.17) is the paper's most consequential contribution: a bidirectionally-recorded, append-only catalogue of collaboration failure observables captured live under sustained production load, each with a hypothesis ladder, falsification surface, and mitigation record. The catalogue grew across three model generations and became the raw field record beneath [_The Drift Taxonomy_](../9-the-drift-taxonomy/) (Chapter 9). Full text, verbatim operator quotes, and complete hypothesis ladders are preserved in the source of record; what follows carries each class's essential content.
 
 #### 10.6 Negative cohort observable: the Gate-D close failure chain (2026-04-18)
 
