@@ -138,7 +138,7 @@ Claude (Anthropic) was used as a research tool in the preparation of this chapte
 
 **Series placement:** the unnumbered interlude closing Part IV, placed after Chapter 21, on the keystone precedent (order amendment 2026-08-29): the production floor the fleet of Part IV was built to run, shown working, before Part V lifts to the frontier. Numbering 1–24 unchanged.
 
-**Citation (preferred):** Kistner, J. (2026). _A Browser Became the Studio: Control-Surface Equality in a Sovereign Broadcast Platform_, version 1.1.0. The Sovereign Stack, interlude closing Part IV. OSINTelligence LLC.
+**Citation (preferred):** Kistner, J. (2026). _A Browser Became the Studio: Control-Surface Equality in a Sovereign Broadcast Platform_ (v1.1.0). Interlude closing Part IV in _The Sovereign Stack: Architecture, Discipline, and Evidence from One Desk_ (Record v1.1.0). Zenodo. [https://doi.org/10.5281/zenodo.22316161](https://doi.org/10.5281/zenodo.22316161). To cite all versions, use the concept DOI [10.5281/zenodo.22316158](https://doi.org/10.5281/zenodo.22316158), which always resolves to the latest record.
 
 **License:** CC BY 4.0 (text). All referenced code artifacts are MIT licensed unless otherwise noted.
 

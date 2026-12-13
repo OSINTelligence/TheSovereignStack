@@ -278,6 +278,6 @@ Provenance: the July 2026 pruning-arc roadmap seal footers (with commits and bra
 
 _The Sovereign Stack · Sovereign Domain Pruning · Chapter 16 · Part IV · v1.0.0 · License CC BY 4.0 · © Jamey Kistner, OSINTelligence LLC_
 
-**Citation (preferred):** Kistner, J. (2026). _Sovereign Domain Pruning: Destructive Expert-Pruning of a 35B-A3B MoE Against a Sovereign CTI Corpus_, version 1.0.0. OSINTelligence LLC research whitepaper. Cited in-series by title.
+**Citation (preferred):** Kistner, J. (2026). _Sovereign Domain Pruning: Destructive Expert-Pruning of a 35B-A3B MoE Against a Sovereign CTI Corpus_ (v1.0.0). Chapter 16 in _The Sovereign Stack: Architecture, Discipline, and Evidence from One Desk_ (Record v1.1.0). Zenodo. [https://doi.org/10.5281/zenodo.22316161](https://doi.org/10.5281/zenodo.22316161). To cite all versions, use the concept DOI [10.5281/zenodo.22316158](https://doi.org/10.5281/zenodo.22316158), which always resolves to the latest record. Cited in-series by title.
 
 _The reference list and provenance follow as a sub-page of this chapter._

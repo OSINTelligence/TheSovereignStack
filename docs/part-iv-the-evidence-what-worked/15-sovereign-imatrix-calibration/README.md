@@ -270,6 +270,6 @@ The APEX I-Balanced artifact validated in §4 was promoted from candidate to the
 
 _The Sovereign Stack · Sovereign Imatrix Calibration · Chapter 15 · Part IV · v1.0.0 · License CC BY 4.0 · © Jamey Kistner, OSINTelligence LLC_
 
-**Citation (preferred):** Kistner, J. (2026). _Sovereign In-Distribution Imatrix Calibration Achieves 16× Tighter KL Divergence Than Generic-Corpus Quantization on a 35B-A3B MoE Model_, version 1.0.0. OSINTelligence LLC. Cited in-series by title.
+**Citation (preferred):** Kistner, J. (2026). _Sovereign In-Distribution Imatrix Calibration Achieves 16× Tighter KL Divergence Than Generic-Corpus Quantization on a 35B-A3B MoE Model_ (v1.0.0). Chapter 15 in _The Sovereign Stack: Architecture, Discipline, and Evidence from One Desk_ (Record v1.1.0). Zenodo. [https://doi.org/10.5281/zenodo.22316161](https://doi.org/10.5281/zenodo.22316161). To cite all versions, use the concept DOI [10.5281/zenodo.22316158](https://doi.org/10.5281/zenodo.22316158), which always resolves to the latest record. Cited in-series by title.
 
 _The reference list and provenance follow as a sub-page of this chapter._
