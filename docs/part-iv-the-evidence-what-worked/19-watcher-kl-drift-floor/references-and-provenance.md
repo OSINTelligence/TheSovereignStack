@@ -28,7 +28,7 @@
 
 Large language models were used as research tools in the preparation of this chapter: Claude Opus 4.7 (Code; scaffold and §1 through §4.1); Claude Opus 4.7 (web; relayed peer review: 3 corrections + 4 reframes); Claude Opus 4.8 (completion pass: §3.2, §5, §6). The model versions and roles named above keep the provenance of this chapter auditable. No AI system is listed as an author or credited as a contributor, in line with COPE and ICMJE guidance: an AI system cannot take responsibility for the work, cannot assert competing interests, and cannot enter a licence agreement. The author verified every claim in this chapter against the sealed artifacts and is solely accountable for it.
 
-**Citation (preferred):** Kistner, J. (2026). _An Architectural-Inherent KL-Drift Floor in Narrow-Classification Fine-Tuning of a 2B Mamba2-HYBRID Model: Six-Checkpoint Targeted-Attack Characterization_, version 1.0.0. OSINTelligence LLC.
+**Citation (preferred):** Kistner, J. (2026). _An Architectural-Inherent KL-Drift Floor in Narrow-Classification Fine-Tuning of a 2B Mamba2-HYBRID Model: Six-Checkpoint Targeted-Attack Characterization_ (v1.0.0). Chapter 19 in _The Sovereign Stack: Architecture, Discipline, and Evidence from One Desk_ (Record v1.1.0). Zenodo. [https://doi.org/10.5281/zenodo.22316161](https://doi.org/10.5281/zenodo.22316161). To cite all versions, use the concept DOI [10.5281/zenodo.22316158](https://doi.org/10.5281/zenodo.22316158), which always resolves to the latest record.
 
 **License:** CC BY 4.0 (text). Code and data artifacts MIT per repository license.
 

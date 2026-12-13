@@ -26,7 +26,7 @@
 
 Large language models were used as research tools in the preparation of this chapter: Claude Opus 4.6 (capability-probe seal, 2026-04-11); Claude Opus 4.7 (peer-review promotion, 2026-05-12). The model versions and roles named above keep the provenance of this chapter auditable. No AI system is listed as an author or credited as a contributor, in line with COPE and ICMJE guidance: an AI system cannot take responsibility for the work, cannot assert competing interests, and cannot enter a licence agreement. The author verified every claim in this chapter against the sealed artifacts and is solely accountable for it.
 
-**Citation (preferred):** Kistner, J. (2026). _Sovereign IOC Classifier: A Capability-Probe Demonstration of the First In-Weights Micro-Agent on Consumer-Hardware LoRA Substrate._ OSINTelligence LLC research whitepaper, version 2.1.0 (capability-probe seal, Admiralty B2; July 2026 System Update appended). Cited in-series by title.
+**Citation (preferred):** Kistner, J. (2026). _Sovereign IOC Classifier: A Capability-Probe Demonstration of the First In-Weights Micro-Agent on Consumer-Hardware LoRA Substrate_ (v2.1.0; capability-probe seal, Admiralty B2; July 2026 System Update appended). Chapter 13 in _The Sovereign Stack: Architecture, Discipline, and Evidence from One Desk_ (Record v1.1.0). Zenodo. [https://doi.org/10.5281/zenodo.22316161](https://doi.org/10.5281/zenodo.22316161). To cite all versions, use the concept DOI [10.5281/zenodo.22316158](https://doi.org/10.5281/zenodo.22316158), which always resolves to the latest record. Cited in-series by title.
 
 **License:** CC BY 4.0 (text). Code and data artifacts MIT per repository license.
 

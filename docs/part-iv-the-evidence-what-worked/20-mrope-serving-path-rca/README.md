@@ -283,6 +283,6 @@ The full reproducibility bundle is committed to the sovereign forge and mirrored
 
 _The Sovereign Stack · mRoPE Serving-Path RCA · Chapter 20 · Part IV · v1.0.0 · License CC BY 4.0 · © Jamey Kistner, OSINTelligence LLC_
 
-**Citation (preferred):** Kistner, J. (2026). _Cross-Toolchain Falsification and Surgical Patch-Pick Resolution of a Production M-RoPE Heap Over-Read in llama.cpp: A Sovereign-Deployment RCA Case Study_, version 1.0.0. OSINTelligence LLC research whitepaper. Cited in-series by title.
+**Citation (preferred):** Kistner, J. (2026). _Cross-Toolchain Falsification and Surgical Patch-Pick Resolution of a Production M-RoPE Heap Over-Read in llama.cpp: A Sovereign-Deployment RCA Case Study_ (v1.0.0). Chapter 20 in _The Sovereign Stack: Architecture, Discipline, and Evidence from One Desk_ (Record v1.1.0). Zenodo. [https://doi.org/10.5281/zenodo.22316161](https://doi.org/10.5281/zenodo.22316161). To cite all versions, use the concept DOI [10.5281/zenodo.22316158](https://doi.org/10.5281/zenodo.22316158), which always resolves to the latest record. Cited in-series by title.
 
 _Upstream attribution, the reference list, and provenance follow as a sub-page of this chapter._
