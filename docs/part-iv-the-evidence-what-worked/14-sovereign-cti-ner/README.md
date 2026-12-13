@@ -6,7 +6,7 @@ description: >-
 
 # 14 · Sovereign CTI-NER
 
-> **A companion paper.** This report is the applied-evidence companion to _Sovereign In-Distribution Imatrix Calibration_ (Chapter 15): together they carry the sovereign in-distribution thesis from quantization calibration into supervised fine-tuning. It grounds the adapter result the series' spine cites, a 2.79× relaxed-F1 lift over the incumbent 9B baseline at 11× smaller parameter count, and extends the supply-chain threat model from calibration corpora to silver labels.
+> **A companion paper.** This report is the applied-evidence companion to [_Sovereign In-Distribution Imatrix Calibration_](../15-sovereign-imatrix-calibration/) (Chapter 15): together they carry the sovereign in-distribution thesis from quantization calibration into supervised fine-tuning. It grounds the adapter result the series' spine cites, a 2.79× relaxed-F1 lift over the incumbent 9B baseline at 11× smaller parameter count, and extends the supply-chain threat model from calibration corpora to silver labels.
 >
 > **Status note.** Sealed 2026-04-13; body preserved as sealed. §4.0 reports, deliberately, a falsified infrastructure hypothesis alongside the source-verified root cause: the negative result is part of the record, not an embarrassment to be edited out.
 
@@ -318,7 +318,7 @@ The 0.8B CTI-NER adapter this paper introduced did not stay a one-off. By May 20
 
 More consequentially, the corpus-construction and training pipeline the paper demonstrated (sovereign corpus, deterministic recast, sovereign silver labeling, and GBNF-constrained serving) was generalized into a declarative multi-persona framework. The same machinery that built this NER LoRA now compiles per-persona training corpora across dozens of operator personas, each carrying its own schema contract and class-balance gates, with the 11-class STIX taxonomy introduced here pinned as the canonical CTI-NER schema across that framework. In retrospect the method section of this paper is the first worked example of a pattern the operator now applies fleet-wide.
 
-The sovereign-versus-generic specialization question this paper opened at 0.8B has since been carried to larger scale as a pre-registered head-to-head study, and the same in-distribution discipline underwrites the compression flagship (_Sovereign Big-Model Compression_, Chapter 17). Provenance: the operator's production adapter roster and persona-corpus framework records, May through July 2026. Append-only; the sealed body above is unmodified.
+The sovereign-versus-generic specialization question this paper opened at 0.8B has since been carried to larger scale as a pre-registered head-to-head study, and the same in-distribution discipline underwrites the compression flagship ([_Sovereign Big-Model Compression_](../17-sovereign-big-model-compression/), Chapter 17). Provenance: the operator's production adapter roster and persona-corpus framework records, May through July 2026. Append-only; the sealed body above is unmodified.
 
 ***
 

@@ -6,6 +6,7 @@ The repository history begins on 2026-12-02, when GitBook Git Sync was connected
 
 ## Since Record v1.1.0 (live site, not yet deposited)
 
+- 2026-12-12 · Part IV · Mentions of other chapters in the text of Chapters 13 to 21 are now links (first mention per section); wording unchanged. The interlude needed none.
 - 2026-12-12 · Part III · Mentions of other chapters in the text of Chapters 9 to 12 are now links (first mention per section); wording unchanged.
 - 2026-12-12 · Part II · Mentions of other chapters in the text of Chapters 5 to 8 are now links (first mention per section); wording unchanged.
 - 2026-12-12 · The Why and Part I · Mentions of other chapters in the text of The Why and Chapters 3 and 4 are now links (first mention per section); wording unchanged. Chapter 2 needed none.
