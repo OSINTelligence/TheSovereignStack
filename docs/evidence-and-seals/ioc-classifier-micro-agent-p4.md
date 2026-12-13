@@ -13,6 +13,8 @@ _How this evidence is classed, and how to read a seal generally, is on_ [_**Veri
 
 **Phase run** 2026-04-11 · **verdict GREEN (capability probe, Admiralty B2)** · pipeline green end to end; broad-N evaluation deferred to a full-corpus retrain.
 
+**Published weights:** the adapter behind this record is public on Hugging Face as [OSINTelligence/sovereign-ioc-classifier-v1](https://huggingface.co/OSINTelligence/sovereign-ioc-classifier-v1). Its model card lists the SHA-256 of every file.
+
 ## Evidence class (read this first)
 
 **Report-class, capability probe, not a pre-registration seal.** P4 ran 2026-04-11, before the 2026-04-18 hash-provenance correction that created this program's canonical-prefix sealing discipline (documented on the [Self-Distillation Pilot (P7)](self-distillation-pilot-p7.md) page). It has no canonical self-hash to quote, and this page manufactures none. It also states its own statistical honesty in the report: the held-out set was 9 rows (P3 de-scoped the data volume), so the result is a **capability probe that proves the pipeline, not a stat-significant production claim**, and the report says exactly that. What it carries instead: a seed-pinned training manifest, a GBNF grammar hashed `56b1c8bf…68c390`, six documented spec deviations, and a live-fire out-of-sample check. Reproduced verbatim and labelled for what it is.

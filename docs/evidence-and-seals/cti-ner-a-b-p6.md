@@ -13,6 +13,8 @@ _How this evidence is classed, and how to read a seal generally, is on_ [_**Veri
 
 **Run** 2026-04-14 (≈3h 05m) · **verdict Pareto improvement over the 9B incumbent (Admiralty A1)** · candidate promoted for the task.
 
+**Published weights:** the adapter behind this record is public on Hugging Face as [OSINTelligence/sovereign-cti-ner-v1](https://huggingface.co/OSINTelligence/sovereign-cti-ner-v1). Its model card lists the SHA-256 of every file.
+
 ## Evidence class (read this first)
 
 **Report-class harness record, A1 grade, not a pre-registration seal.** P6's A/B ran 2026-04-14, before the 2026-04-18 hash-provenance correction that created this program's canonical-prefix sealing discipline (documented on the [Self-Distillation Pilot (P7)](self-distillation-pilot-p7.md) page). It carries no canonical prereg self-hash and this page fabricates none. What it has is direct harness telemetry with a server-side latency probe, a 2.1 MB machine-readable results JSON, a 483 KB per-row sidecar, and the serving binary pinned by SHA-256 `5f689cb4…53a98` (llama.cpp b7992 + sovereign patch `822047a0a`). It carries its own integrity episode too: v2 **supersedes** a v1 report invalidated by the row-39 `0xC0000005` serving wedge, v1 is preserved as the historical evidence that motivated the P7.6 root-cause investigation (mRoPE Serving-Path RCA). Reproduced verbatim below.

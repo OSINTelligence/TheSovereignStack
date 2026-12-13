@@ -13,6 +13,8 @@ _New to how these seals work, read_ [_**Verifying a Seal**_](verifying-a-seal.md
 
 **Experiment id** `osint-suite-dev-2026-07-04-4bd1` · **pre-registered** 2026-07-04T01:35Z · **final-sealed** 2026-07-06T04:00Z · **verdict D7 PASS** (H1 ∧ H2 ∧ H3).
 
+**Published weights:** the pruned model this gate cleared is public on Hugging Face as [OSINTelligence/Qwen3.5-122B-A10B-REAP-0.25-GGUF](https://huggingface.co/OSINTelligence/Qwen3.5-122B-A10B-REAP-0.25-GGUF). Its byte parts reassemble the sealed GGUF bit for bit, and its model card lists the SHA-256 of every file.
+
 ## The seal (quoted from the sidecar, verify it yourself)
 
 The pre-registration below is frozen. Its canonical-prefix self-hash, computed at seal time and quoted verbatim from `PRE_REGISTRATION.md.sha256`:
