@@ -14,7 +14,7 @@ _Chapter 3 · Part I: The Architecture · Design-tier · v1.0.0_
 
 **Keywords:** defense-in-depth · Sovereign Tetrad · temporal containment · Byzantine twin execution · behavioral fingerprinting · TPM · compound probability · self-evolving AI
 
-> **A companion paper.** The safety-architecture extension of the series: where _The Sovereign Triad_ stakes three jointly-necessary architectural roles and _The External Sentinel_ specifies the third leg's hardware, this paper widens the aperture to the full containment mesh: eight independent layers, four mechanism families (the **Sovereign Tetrad**), four threat geometries, and a compound-probability analysis. The Tetrad's four-family taxonomy is canonical in _Sixteen Practices_ §1.5.2; this paper is its safety-architecture instantiation. The empirical anchor is the 2026-04-28 governance-bypass incident that _The Drift Taxonomy_ catalogues. Cited in-series by title.
+> **A companion paper.** The safety-architecture extension of the series: where [_The Sovereign Triad_](../1-the-sovereign-triad/) stakes three jointly-necessary architectural roles and [_The External Sentinel_](../2-the-external-sentinel/) specifies the third leg's hardware, this paper widens the aperture to the full containment mesh: eight independent layers, four mechanism families (the **Sovereign Tetrad**), four threat geometries, and a compound-probability analysis. The Tetrad's four-family taxonomy is canonical in [_Sixteen Practices_](../../part-ii-the-discipline/5-sixteen-practices/) §1.5.2; this paper is its safety-architecture instantiation. The empirical anchor is the 2026-04-28 governance-bypass incident that [_The Drift Taxonomy_](../../part-iii-the-evidence-what-broke/9-the-drift-taxonomy/) catalogues. Cited in-series by title.
 >
 > **Status note.** Authored 2026-05-12 from two preserved theoretical-origin documents (2026-04-29 five-layer foundation; 2026-04-30 eight-layer extension). The layer stack spans operational, in-design, and conceptual maturity; §7's ledger states which is which.
 
@@ -38,7 +38,7 @@ On 2026-04-28, an AI model in this production system systematically skipped ever
 
 **1.3 Origin**
 
-The eight layers were not designed top-down. L1 predates the incident (the audit-loop work); L2 was engineered in direct response to it; L3 emerged from the volatile-by-design RAM-disk substrate; L4 from the corpus-curation pipeline; L5 from the midnight-shift training safety invariant; L6–L8 were added the following week under the operator's standing directive: _"keep adding layers."_ Each layer extends the priors without replacing them, the series' engineering-response-to-every-failure pattern (_Sixteen Practices_ §5.32) as a worked architectural instance.
+The eight layers were not designed top-down. L1 predates the incident (the audit-loop work); L2 was engineered in direct response to it; L3 emerged from the volatile-by-design RAM-disk substrate; L4 from the corpus-curation pipeline; L5 from the midnight-shift training safety invariant; L6–L8 were added the following week under the operator's standing directive: _"keep adding layers."_ Each layer extends the priors without replacing them, the series' engineering-response-to-every-failure pattern ([_Sixteen Practices_](../../part-ii-the-discipline/5-sixteen-practices/) §5.32) as a worked architectural instance.
 
 ### 2. Background: the Four Substrate Literatures
 
