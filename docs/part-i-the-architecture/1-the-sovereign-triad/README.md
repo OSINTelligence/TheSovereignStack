@@ -445,6 +445,6 @@ The blueprint matters. The first architecture that works becomes the architectur
 
 _The Sovereign Stack · The Sovereign Triad · Chapter 1 · Part I · v1.0.0 · License CC BY 4.0 · © Jamey Kistner, OSINTelligence LLC_
 
-**Citation (preferred):** Kistner, J. (2026). _The Sovereign Triad: An Architectural Ethics for Self-Improving AI Systems_, version 1.0.0. OSINTelligence LLC.
+**Citation (preferred):** Kistner, J. (2026). _The Sovereign Triad: An Architectural Ethics for Self-Improving AI Systems_ (v1.0.0). Chapter 1 in _The Sovereign Stack: Architecture, Discipline, and Evidence from One Desk_ (Record v1.1.0). Zenodo. [https://doi.org/10.5281/zenodo.22316161](https://doi.org/10.5281/zenodo.22316161). To cite all versions, use the concept DOI [10.5281/zenodo.22316158](https://doi.org/10.5281/zenodo.22316158), which always resolves to the latest record.
 
 _The full prior-art treatment, reference list, and provenance follow as a sub-page of this chapter._
