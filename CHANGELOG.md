@@ -1,0 +1,9 @@
+# Changelog
+
+Changes to the published record of *The Sovereign Stack*, newest first, in plain words. The commit history holds every change in full; this file says what each one means. Versions deposited on Zenodo are marked when they are cut.
+
+The repository history begins on 2026-12-02, when GitBook Git Sync was connected. Changes made between the Record v1.1.0 deposit (2026-09-05) and that date were made in GitBook and are kept in its version history.
+
+## Since Record v1.1.0 (live site, not yet deposited)
+
+- 2026-12-12 · Repository · The record is now edited here through reviewed pull requests; README, CONTRIBUTING and the pull request template updated to match, and this changelog started.
