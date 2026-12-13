@@ -6,6 +6,7 @@ The repository history begins on 2026-12-02, when GitBook Git Sync was connected
 
 ## Since Record v1.1.0 (live site, not yet deposited)
 
+- 2026-12-12 · Part VI · Citations on Chapters 25 and 26 now cite the deposited record with its Zenodo version DOI and concept DOI. With this, every chapter and references page carries the record citation.
 - 2026-12-12 · Part V · Citations on Chapters 22, 23 and 24 (pages and references sub-pages) now cite the deposited record with its Zenodo version DOI and concept DOI; the Chapter 23 and 24 pages now label theirs "Citation (preferred)" like every other chapter.
 - 2026-12-12 · Part IV · Citations on Chapters 13 to 21 (pages and references sub-pages) and on the interlude A Browser Became the Studio now cite the deposited record with its Zenodo version DOI and concept DOI.
 - 2026-12-12 · Part III · Citations on Chapters 9, 10, 11 and 12 (pages and references sub-pages) now cite the deposited record with its Zenodo version DOI and concept DOI. Chapter 10's main page now gives the chapter's full title as deposited ("...in Model-Over-Model Performance for Sustained Solo-Operator Human–AI Research Collaboration"); it had carried a shorter subtitle added after the deposit.

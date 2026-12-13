@@ -267,7 +267,7 @@ _This schematic is the map; the companions are the depth. Each subsystem here ha
 
 ***
 
-**Citation (preferred):** Kistner, J. (2026). _The System Schematic: A Sovereign AI Operating System, End to End_, version 2.1.1. The Sovereign Stack, Chapter 25. OSINTelligence LLC.
+**Citation (preferred):** Kistner, J. (2026). _The System Schematic: A Sovereign AI Operating System, End to End_ (v2.1.1). Chapter 25 in _The Sovereign Stack: Architecture, Discipline, and Evidence from One Desk_ (Record v1.1.0). Zenodo. [https://doi.org/10.5281/zenodo.22316161](https://doi.org/10.5281/zenodo.22316161). To cite all versions, use the concept DOI [10.5281/zenodo.22316158](https://doi.org/10.5281/zenodo.22316158), which always resolves to the latest record.
 
 **License:** CC BY 4.0 (text). All referenced code artifacts are MIT licensed unless otherwise noted.
 
