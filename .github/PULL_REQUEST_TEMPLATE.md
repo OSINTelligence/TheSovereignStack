@@ -12,9 +12,10 @@ Outside pull requests are only for repository files outside docs/.
 
 ## Checklist for changes under docs/ (author only)
 
+- [ ] Kind of change under [EDITORIAL_POLICY.md](../EDITORIAL_POLICY.md) (presentation, wording, substance, sealed-evidence annotation, System Update fold): ____
 - [ ] One logical change, and the diff was read line by line
 - [ ] Checked on the GitBook preview before merging
 - [ ] No page file renamed, moved or deleted (or a redirect is part of this change)
-- [ ] Sealed and receipted values unchanged; any change to a claim carries a dated note on the page
+- [ ] Sealed evidence unchanged; any change to a claim or number carries a dated revision-history entry on the page
 - [ ] `gitbook-docs.yaml` untouched
 - [ ] One line added to `CHANGELOG.md`
