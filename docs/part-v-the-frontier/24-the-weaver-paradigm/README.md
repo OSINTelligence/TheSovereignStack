@@ -316,6 +316,6 @@ The governance chain's terminal layer also gained a worked doctrine entry: an op
 
 _v1.0.0 · The Sovereign Stack · Chapter 24 · Part V: The Frontier · CC BY 4.0 · Jamey Kistner / OSINTelligence LLC_
 
-**Citation:** Kistner, J. (2026). _The Weaver Paradigm: A Scaffolded Roadmap Toward a Sovereign, Bare-Metal AI Operating System on Consumer Hardware_, version 1.0.0. OSINTelligence LLC.
+**Citation (preferred):** Kistner, J. (2026). _The Weaver Paradigm: A Scaffolded Roadmap Toward a Sovereign, Bare-Metal AI Operating System on Consumer Hardware_ (v1.0.0). Chapter 24 in _The Sovereign Stack: Architecture, Discipline, and Evidence from One Desk_ (Record v1.1.0). Zenodo. [https://doi.org/10.5281/zenodo.22316161](https://doi.org/10.5281/zenodo.22316161). To cite all versions, use the concept DOI [10.5281/zenodo.22316158](https://doi.org/10.5281/zenodo.22316158), which always resolves to the latest record.
 
 _References and provenance for this chapter live on its sub-page: References & provenance._

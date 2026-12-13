@@ -269,6 +269,6 @@ Techniques engineered out of necessity under consumer-hardware constraints (the 
 
 _The Sovereign Stack · Sovereign Sustainability · Chapter 22 · Part V · v1.0.0 · License CC BY 4.0 · © Jamey Kistner, OSINTelligence LLC_
 
-**Citation (preferred):** Kistner, J. (2026). _Sovereign Optimization Compounds at Industrial Scale: Power, Water, and the Democratization of Local Inference_, version 1.0.0. OSINTelligence LLC. Cited in-series by title.
+**Citation (preferred):** Kistner, J. (2026). _Sovereign Optimization Compounds at Industrial Scale: Power, Water, and the Democratization of Local Inference_ (v1.0.0). Chapter 22 in _The Sovereign Stack: Architecture, Discipline, and Evidence from One Desk_ (Record v1.1.0). Zenodo. [https://doi.org/10.5281/zenodo.22316161](https://doi.org/10.5281/zenodo.22316161). To cite all versions, use the concept DOI [10.5281/zenodo.22316158](https://doi.org/10.5281/zenodo.22316158), which always resolves to the latest record. Cited in-series by title.
 
 _The reference list and provenance follow as a sub-page of this chapter._
