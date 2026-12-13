@@ -6,6 +6,7 @@ The repository history begins on 2026-12-02, when GitBook Git Sync was connected
 
 ## Since Record v1.1.0 (live site, not yet deposited)
 
+- 2026-12-12 · Part II · Citations on Chapters 5, 6, 7 and 8 (pages and references sub-pages) now cite the deposited record with its Zenodo version DOI and concept DOI.
 - 2026-12-12 · Part I · Citations on the Chapter 1 references sub-page and on Chapters 2, 3 and 4 (pages and references sub-pages) now cite the deposited record with its Zenodo version DOI and concept DOI.
 - 2026-12-12 · Chapter 1, The Sovereign Triad · The chapter's citation now cites the deposited record, with its Zenodo version DOI and concept DOI. The earlier line was written before the DOI existed.
 - 2026-12-12 · Repository · The record is now edited here through reviewed pull requests; README, CONTRIBUTING and the pull request template updated to match, and this changelog started.
