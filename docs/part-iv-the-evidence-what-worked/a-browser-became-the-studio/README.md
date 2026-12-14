@@ -138,7 +138,7 @@ The claim the paper stakes is therefore narrow and, within its bounds, strong. T
 
 Claude (Anthropic) was used as a research tool in the preparation of this chapter, assisting with drafting, structuring and successive revision. The specific model versions were not recorded at the time of authorship and so are not named here. No AI system is listed as an author or credited as a contributor, in line with COPE and ICMJE guidance: an AI system cannot take responsibility for the work, cannot assert competing interests, and cannot enter a licence agreement. The author verified every claim in this chapter against the built system and is solely accountable for it.
 
-**Series placement:** the unnumbered interlude closing Part IV, placed after Chapter 21, on the keystone precedent (order amendment 2026-08-29): the production floor the fleet of Part IV was built to run, shown working, before Part V lifts to the frontier. Numbering 1–24 unchanged.
+**Series placement:** the unnumbered interlude closing Part IV, placed after [Chapter 21](../21-the-watcher/), on the keystone precedent (order amendment 2026-08-29): the production floor the fleet of Part IV was built to run, shown working, before Part V lifts to the frontier. Numbering 1–24 unchanged.
 
 **Citation (preferred):** Kistner, J. (2026). _A Browser Became the Studio: Control-Surface Equality in a Sovereign Broadcast Platform_ (v1.1.0). Interlude closing Part IV in _The Sovereign Stack: Architecture, Discipline, and Evidence from One Desk_ (Record v1.1.0). Zenodo. [https://doi.org/10.5281/zenodo.22316161](https://doi.org/10.5281/zenodo.22316161). To cite all versions, use the concept DOI [10.5281/zenodo.22316158](https://doi.org/10.5281/zenodo.22316158), which always resolves to the latest record.
 

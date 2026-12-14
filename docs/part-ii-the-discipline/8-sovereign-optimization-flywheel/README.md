@@ -186,10 +186,10 @@ This is a **methodology-tier formalization with a pre-registered falsification d
 
 | Component               | Status             | Anchor / gate                                                                                                         |
 | ----------------------- | ------------------ | --------------------------------------------------------------------------------------------------------------------- |
-| L₁ quantization         | Sealed             | The imatrix paper's four-gate validation (Chapter 15); deployed to production 2026-06-09                              |
+| L₁ quantization         | Sealed             | The imatrix paper's four-gate validation ([Chapter 15](../../part-iv-the-evidence-what-worked/15-sovereign-imatrix-calibration/)); deployed to production 2026-06-09                              |
 | L₂ KV compression       | SPEC-drafted       | Gated on the upstream llama.cpp merge; predictions pre-registered                                                     |
-| L₃ expert pruning       | Sealed             | The pruning paper's Gate-B GREEN + Phase-B multi-lens audit (Chapter 16); deeper setpoints authorization-gated        |
-| L₄ specialization chain | First cycle sealed | CTI-NER 2.79× F1 + the SSD pilot's paired seals (Chapter 18); daily corpus runner operational; later cycles projected |
+| L₃ expert pruning       | Sealed             | The pruning paper's Gate-B GREEN + Phase-B multi-lens audit ([Chapter 16](../../part-iv-the-evidence-what-worked/16-sovereign-domain-pruning/)); deeper setpoints authorization-gated        |
+| L₄ specialization chain | First cycle sealed | CTI-NER 2.79× F1 + the SSD pilot's paired seals ([Chapter 18](../../part-iv-the-evidence-what-worked/18-corpus-sovereign-self-distillation/)); daily corpus runner operational; later cycles projected |
 | L₅ MTP acceleration     | Predicted          | Hidden-state-reuse variant; gated on MTP-enabled GGUF substrate; 34–55+ tok/s pre-registered                          |
 | Falsification campaign  | Designed           | FW-1…RQ-5 frozen above; protocol hash-seals before measurement                                                        |
 
