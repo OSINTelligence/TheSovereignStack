@@ -15,7 +15,7 @@ description: >-
 _The mechanism this record's sealed experiments were run under, extracted from the stack and published open source. It is also the thesis in a worked example: one workflow codified by a skill, enforced by a deterministic gate at the tool-call boundary, and sealed by a canonical hash, installable by anyone, on any model, in any discipline._
 
 **Author:** Jamey Kistner · OSINTelligence LLC\
-**Open-source release · v1.0.0 (published 2026-07-25) · MIT · pure standard library · DOI** [**10.17605/OSF.IO/H64GM**](https://doi.org/10.17605/OSF.IO/H64GM)
+**Open-source release · v1.0.0 (published 2026-07-25) · MIT · pure standard library · DOI** [**10.17605/OSF.IO/H64GM**](https://doi.org/10.17605/OSF.IO/H64GM) **· GitHub** [**OSINTelligence/MethodSeal**](https://github.com/OSINTelligence/MethodSeal)
 
 > **The working example of the series thesis.** The record argues that soft governance fails under load and that enforcement must live outside the model, at the boundary where an action executes. MethodSeal is that argument as a running artifact: the experiment-class member of the hook family specified in _Sovereign Safety Architecture_ (Chapter 3), built against failure classes documented in _The Drift Taxonomy_ (Chapter 9) and _The Guard Changes_ (Chapter 10), and the instrument behind the seals described in _How to read this record_. Cited in-series by title.
 
@@ -88,7 +88,7 @@ The model of the discipline working is equally concrete. In one published run, a
 
 ### 7. The release
 
-Version 1.0.0 was published 2026-07-25 under MIT, seventeen files plus an integrity manifest, with the canonical home and DOI at [doi.org/10.17605/OSF.IO/H64GM](https://doi.org/10.17605/OSF.IO/H64GM). The manifest's own SHA-256 travels with the release announcement so a mutated copy is detectable from outside the archive:
+Version 1.0.0 was published 2026-07-25 under MIT, seventeen files plus an integrity manifest, with the canonical home and DOI at [doi.org/10.17605/OSF.IO/H64GM](https://doi.org/10.17605/OSF.IO/H64GM). Since December 2026 its maintained home is the [GitHub repository](https://github.com/OSINTelligence/MethodSeal), carrying the same sealed release: all seventeen files verify against the manifest below. The manifest's own SHA-256 travels with the release announcement so a mutated copy is detectable from outside the archive:
 
 ```
 SHA256SUMS own hash
@@ -107,10 +107,14 @@ It is also the record's open door. Every other artifact here is evidence to be r
 
 ### Pointers
 
-**Get it:** DOI [10.17605/OSF.IO/H64GM](https://doi.org/10.17605/OSF.IO/H64GM), the canonical archive with the versioned release, the loose integrity manifest, and the browsable documentation and example.
+**Get it:** [github.com/OSINTelligence/MethodSeal](https://github.com/OSINTelligence/MethodSeal), the maintained home, with the immutable v1.0.0 release, its integrity manifest, and the browsable documentation and example. DOI [10.17605/OSF.IO/H64GM](https://doi.org/10.17605/OSF.IO/H64GM) is the original archive of the same release.
 
 **The pattern fleet-wide:** _Sovereign Safety Architecture_ (Chapter 3), the deterministic gate at the tool-call boundary; _The Hook Telemetry Record_ (Chapter 11), the gates firing in production.
 
 **The failure record it answers:** _The Drift Taxonomy_ (Chapter 9) · _The Guard Changes_ (Chapter 10) · Appendix A, the raw cascade catalogue.
 
 **The discipline this record is kept under:** _How to read this record_, front matter, on seals, tiers, and versions.
+
+**Revision history**
+
+* 2026-12-14 · Added the GitHub repository as MethodSeal's maintained home, in the header, in §7 and under Get it; the OSF DOI remains, as the original archive. The GitHub v1.0.0 release carries the same sealed release: its manifest's own hash matches the one printed in §7, and all seventeen files verify against it.
