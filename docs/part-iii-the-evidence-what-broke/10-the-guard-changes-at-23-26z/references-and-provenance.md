@@ -88,7 +88,7 @@ Large language models were used as research tools in the preparation of this cha
 
 **Funding and competing interests:** This record is independent and self-funded. The author's company, OSINTelligence LLC, develops and sells products built on the systems described here.
 
-**License:** CC BY 4.0 (text). Code and data artifacts MIT per repository license.
+**License:** CC BY 4.0 (text). All referenced code artifacts are MIT licensed unless otherwise noted.
 
 **Companion papers (this series):** [_Sixteen Practices_](../../part-ii-the-discipline/5-sixteen-practices/) (Chapter 5; the collaboration method under test) · [_The Drift Taxonomy_](../9-the-drift-taxonomy/) (Chapter 9; the field record this catalogue seeded) · [_The Sovereign Triad_](../../part-i-the-architecture/1-the-sovereign-triad/) (Chapter 1; the architecture the §12 proposals point toward). Cited in-series by title.
 
