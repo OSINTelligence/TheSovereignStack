@@ -34,7 +34,7 @@ Claude (Anthropic) was used as a research tool in the preparation of this chapte
 
 **Citation (preferred):** Kistner, J. (2026). _Sovereign Big-Model Compression: Porting One-Shot Expert Pruning onto a 122B Mixture-of-Experts and Serving It, Trainable, on a Single Consumer GPU_ (v1.0.1). Chapter 17 in _The Sovereign Stack: Architecture, Discipline, and Evidence from One Desk_ (Record v1.1.0). Zenodo. [https://doi.org/10.5281/zenodo.22316161](https://doi.org/10.5281/zenodo.22316161). To cite all versions, use the concept DOI [10.5281/zenodo.22316158](https://doi.org/10.5281/zenodo.22316158), which always resolves to the latest record.
 
-**Data and artifact availability:** The evidence record is [Pruned-122B Quality Gate (D7)](../../evidence-and-seals/pruned-122b-quality-gate-d7.md). The pruned model is published on Hugging Face as [OSINTelligence/Qwen3.5-122B-A10B-REAP-0.25-GGUF](https://huggingface.co/OSINTelligence/Qwen3.5-122B-A10B-REAP-0.25-GGUF); its byte parts reassemble the sealed Q4\_K\_M file bit for bit. The calibration corpus is the author's and is not published.
+**Data and artifact availability:** The evidence record is [Pruned-122B Quality Gate (D7)](../../evidence-and-seals/pruned-122b-quality-gate-d7.md). The pruned model is published on Hugging Face as [OSINTelligence/Qwen3.5-122B-A10B-REAP-0.25-GGUF](https://huggingface.co/OSINTelligence/Qwen3.5-122B-A10B-REAP-0.25-GGUF), under the Apache 2.0 license; its byte parts reassemble the sealed Q4\_K\_M file bit for bit. The calibration corpus is the author's and is not published.
 
 **Funding and competing interests:** This record is independent and self-funded. The author's company, OSINTelligence LLC, develops and sells products built on the systems described here.
 

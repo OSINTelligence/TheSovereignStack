@@ -28,11 +28,11 @@ Large language models were used as research tools in the preparation of this cha
 
 **Citation (preferred):** Kistner, J. (2026). _Sovereign IOC Classifier: A Capability-Probe Demonstration of the First In-Weights Micro-Agent on Consumer-Hardware LoRA Substrate_ (v2.1.0; capability-probe seal, Admiralty B2; July 2026 System Update appended). Chapter 13 in _The Sovereign Stack: Architecture, Discipline, and Evidence from One Desk_ (Record v1.1.0). Zenodo. [https://doi.org/10.5281/zenodo.22316161](https://doi.org/10.5281/zenodo.22316161). To cite all versions, use the concept DOI [10.5281/zenodo.22316158](https://doi.org/10.5281/zenodo.22316158), which always resolves to the latest record. Cited in-series by title.
 
-**Data and artifact availability:** The evidence record is [IOC Classifier Micro-Agent (P4)](../../evidence-and-seals/ioc-classifier-micro-agent-p4.md). The adapter is published on Hugging Face as [OSINTelligence/sovereign-ioc-classifier-v1](https://huggingface.co/OSINTelligence/sovereign-ioc-classifier-v1); its weight files are byte-identical to the sealed artifacts. The training corpus is the author's and is not published.
+**Data and artifact availability:** The evidence record is [IOC Classifier Micro-Agent (P4)](../../evidence-and-seals/ioc-classifier-micro-agent-p4.md). The adapter is published on Hugging Face as [OSINTelligence/sovereign-ioc-classifier-v1](https://huggingface.co/OSINTelligence/sovereign-ioc-classifier-v1), under the Apache 2.0 license; its weight files are byte-identical to the sealed artifacts. The training corpus is the author's and is not published.
 
 **Funding and competing interests:** This record is independent and self-funded. The author's company, OSINTelligence LLC, develops and sells products built on the systems described here.
 
-**License:** CC BY 4.0 (text). Code and data artifacts MIT per repository license.
+**License:** CC BY 4.0 (text). All referenced code artifacts are MIT licensed unless otherwise noted.
 
 **Corresponding author:** Jamey Kistner, [jamey.kistner@osintelligence.io](mailto:jamey.kistner@osintelligence.io), OSINTelligence LLC (Columbus, OH).
 

@@ -28,7 +28,7 @@ Large language models were used as research tools in the preparation of this cha
 
 **Funding and competing interests:** This record is independent and self-funded. The author's company, OSINTelligence LLC, develops and sells products built on the systems described here.
 
-**License:** CC BY 4.0 (text). Code and data artifacts MIT per repository license.
+**License:** CC BY 4.0 (text). All referenced code artifacts are MIT licensed unless otherwise noted.
 
 **Companion papers (this series):** [_Sixteen Practices_](../5-sixteen-practices/) (Chapter 5; the collaboration method this mesh operationalizes) · [_The Sovereign Triad_](../../part-i-the-architecture/1-the-sovereign-triad/) (Chapter 1; the governance architecture the mesh runs work through) · [_The Drift Taxonomy_](../../part-iii-the-evidence-what-broke/9-the-drift-taxonomy/) (Chapter 9; the failure classes parallel-agent dispatch amplifies). Cited in-series by title.
 

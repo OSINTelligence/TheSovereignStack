@@ -40,7 +40,7 @@ Large language models were used as research tools in the preparation of this cha
 
 **Funding and competing interests:** This record is independent and self-funded. The author's company, OSINTelligence LLC, develops and sells products built on the systems described here.
 
-**License:** CC BY 4.0 (text). Code and data artifacts MIT per repository license.
+**License:** CC BY 4.0 (text). All referenced code artifacts are MIT licensed unless otherwise noted.
 
 **Corresponding author:** Jamey Kistner, [jamey.kistner@osintelligence.io](mailto:jamey.kistner@osintelligence.io), OSINTelligence LLC (Columbus, OH).
 
