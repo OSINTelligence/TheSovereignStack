@@ -9,9 +9,11 @@ description: >-
 
 **The System Schematic: A Sovereign AI Operating System, End to End**
 
-**Author:** Jamey Kistner, OSINTelligence LLC\
-**Keywords:** sovereign AI operating system · local-first inference · consumer-hardware constraint · three-layer governance · self-improvement flywheel · end-to-end system architecture\
-_&#x4C;iving · v2.1.1 · architecture blueprint, versioned in place_
+_Chapter 25 · Part VI: The Synthesis · Living · v2.1.1 · architecture blueprint, versioned in place_
+
+**Author:** Jamey Kistner, OSINTelligence LLC
+
+**Keywords:** sovereign AI operating system · local-first inference · consumer-hardware constraint · three-layer governance · self-improvement flywheel · end-to-end system architecture
 
 > **On this document.** This is the map, not the machine. It describes what the system _is_ and _why each part is hard_ at the level of mechanism and function, deliberately without the file names, ports, module names, model identities, or specific techniques that constitute the intellectual property underneath. It is a living blueprint: the system is not finished and continues to grow, so this document is versioned and updated in place. It supersedes a stale first-generation schematic that predates whole subsystems described here.
 
@@ -274,3 +276,7 @@ _This schematic is the map; the companions are the depth. Each subsystem here ha
 **Corresponding author:** Jamey Kistner, [jamey.kistner@osintelligence.io](mailto:jamey.kistner@osintelligence.io), OSINTelligence LLC (Columbus, OH).
 
 A human author (Jamey Kistner) directed and is responsible for this work; AI systems were used as drafting and research tools under human direction and review.
+
+***
+
+_The Sovereign Stack · The System Schematic · Chapter 25 · Part VI · v2.1.1 · License CC BY 4.0 · © Jamey Kistner, OSINTelligence LLC_

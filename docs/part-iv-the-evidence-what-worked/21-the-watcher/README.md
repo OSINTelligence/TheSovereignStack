@@ -6,7 +6,7 @@ description: >-
 
 # 21 · The Watcher
 
-**The Watcher: Mechanizing the Operator’s Correction Reflex**
+**The Watcher: Mechanizing the Operator's Correction Reflex**
 
 _Chapter 21 · Part IV: What Worked · Living · Gen-3 in progress · v1.0.0_
 

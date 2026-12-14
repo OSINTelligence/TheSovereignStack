@@ -150,7 +150,7 @@ The claim the paper stakes is modest in the present tense and large in its impli
 
 ***
 
-_v1.0.1 · The Sovereign Stack · Chapter 23 · Part V: The Frontier · CC BY 4.0 · Jamey Kistner / OSINTelligence LLC_
+_The Sovereign Stack · Built Portable · Chapter 23 · Part V · v1.0.1 · License CC BY 4.0 · © Jamey Kistner, OSINTelligence LLC_
 
 **Citation (preferred):** Kistner, J. (2026). _Built Portable: from Filesystem IPC to a Robotics Substrate Without an Architecture Rewrite_ (v1.0.1). Chapter 23 in _The Sovereign Stack: Architecture, Discipline, and Evidence from One Desk_ (Record v1.1.0). Zenodo. [https://doi.org/10.5281/zenodo.22316161](https://doi.org/10.5281/zenodo.22316161). To cite all versions, use the concept DOI [10.5281/zenodo.22316158](https://doi.org/10.5281/zenodo.22316158), which always resolves to the latest record.
 

@@ -6,9 +6,11 @@ description: >-
 
 # 2 · The External Sentinel
 
-**The External Sentinel: A hardware substrate for the External Governor of a self-improving AI system: replacing the human-in-the-loop with a device the governed system cannot reach**
+**The External Sentinel: A Hardware Substrate for the External Governor of a Self-Improving AI System**
 
 _Chapter 2 · Part I: The Architecture · Design-tier · v1.0.0_
+
+_Replacing the human-in-the-loop with a device the governed system cannot reach_
 
 **Author:** Jamey Kistner, OSINTelligence LLC
 

@@ -9,10 +9,12 @@ description: >-
 
 **A Browser Became the Studio: Control-Surface Equality in a Sovereign Broadcast Platform**
 
+_Interlude · Part IV: What Worked · Living · v1.1.0_
+
 _How a daily threat-intelligence broadcast is produced by one reducer that a human and an AI drive through the same audited path, on a browser-native studio that replaced a commercial video switcher._
 
-**Author:** Jamey Kistner, OSINTelligence LLC · the platform is built and cut over to production; on-box live-broadcast run-testing is in progress\
-_&#x4C;iving · v1.1.0_\
+**Author:** Jamey Kistner, OSINTelligence LLC · the platform is built and cut over to production; on-box live-broadcast run-testing is in progress
+
 **Keywords:** control-surface equality · unidirectional-state reducer · sovereign broadcast platform · human-AI co-production · fail-safe program output · browser-native compositor · confidence-gated release governor · longitudinal intelligence archive
 
 > **Abstract.** A broadcast control room is a place where many hands move one program to air under a hard safety rule: never black the output. This paper describes a browser-native broadcast platform, built to produce a daily threat-intelligence show, in which every control surface (a producer's keyboard, a file-drop trigger, a remote console, a local language model, a developer session) is reduced to a single typed _intent_ and applied through one function that produces the next immutable show-state. No surface is privileged; every mutation is source-tagged and auditable; and the on-air path consumes only that state, never the control code, so a failure in any surface cannot black the program. The contribution is the demonstration that control-surface equality, the same governance discipline this series applies at the tool-call boundary, is the natural architecture for letting a human and an AI co-drive a live broadcast safely. The platform is built and integrated with the sovereign stack; live-broadcast run-testing is the current frontier, and the honest built-versus-pending boundary is stated throughout.
@@ -143,3 +145,7 @@ Claude (Anthropic) was used as a research tool in the preparation of this chapte
 **License:** CC BY 4.0 (text). All referenced code artifacts are MIT licensed unless otherwise noted.
 
 **Corresponding author:** Jamey Kistner, [jamey.kistner@osintelligence.io](mailto:jamey.kistner@osintelligence.io), OSINTelligence LLC (Columbus, OH).
+
+***
+
+_The Sovereign Stack · A Browser Became the Studio · Interlude · Part IV · v1.1.0 · License CC BY 4.0 · © Jamey Kistner, OSINTelligence LLC_
