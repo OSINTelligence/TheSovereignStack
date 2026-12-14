@@ -6,7 +6,7 @@ description: >-
 
 # 20 · mRoPE Serving-Path RCA
 
-**Cross‑Toolchain Falsification and Surgical Patch‑Pick Resolution of a Production M‑RoPE Heap Over‑Read in llama.cpp: A Sovereign‑Deployment RCA Case Study**
+**Cross-Toolchain Falsification and Surgical Patch-Pick Resolution of a Production M-RoPE Heap Over-Read in llama.cpp: A Sovereign-Deployment RCA Case Study**
 
 _Chapter 20 · Part IV: What Worked · Evidence-backed · v1.0.0 · scaffolded and sealed 2026-04-14_
 

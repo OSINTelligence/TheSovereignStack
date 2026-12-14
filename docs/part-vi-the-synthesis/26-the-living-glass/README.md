@@ -9,10 +9,12 @@ description: >-
 
 **The Living Glass**
 
+_Chapter 26 · Part VI: The Synthesis · Living · v1.0.0 · graduated 2026-08-29_
+
 _What an AI operating system looks like from the human's side of the screen_
 
-**Author:** Jamey Kistner, OSINTelligence LLC · a snapshot of a built and running front end, taken while the system it describes keeps growing under it\
-_&#x4C;iving · v1.0.0 · graduated 2026-08-29_\
+**Author:** Jamey Kistner, OSINTelligence LLC · a snapshot of a built and running front end, taken while the system it describes keeps growing under it
+
 **Keywords:** sovereign AI operating system · AI-run desktop · living-glass interface · intent-driven interaction · god's-eye system bus · corpus memory flywheel · human-on-the-loop operation · navigable state history · on-box sovereignty
 
 > **Read this with its pair.** This paper and [_The System Schematic_](../25-the-system-schematic/) are two halves of one description. The Schematic maps the machine: the governance layers, the corpus engine, the model shelf, the watcher, the whole backend that does the work. This paper maps the glass: the single surface a human actually touches, and the way a person works alongside a system that largely runs itself. Neither half stands alone. A front end like this one only exists because there is a backend beneath it to run; and the reach of that backend only becomes legible to a human because a front end like this one renders it. Together the two documents describe the entire stack, top to bottom.
@@ -358,3 +360,7 @@ This is a snapshot (v1.0.0) of a live system; figures are code-audited with date
 **Corresponding author:** Jamey Kistner, [jamey.kistner@osintelligence.io](mailto:jamey.kistner@osintelligence.io), OSINTelligence LLC (Columbus, OH).
 
 A human author (Jamey Kistner) directed and is responsible for this work; AI systems were used as drafting and research tools under human direction and review.
+
+***
+
+_The Sovereign Stack · The Living Glass · Chapter 26 · Part VI · v1.0.0 · License CC BY 4.0 · © Jamey Kistner, OSINTelligence LLC_
