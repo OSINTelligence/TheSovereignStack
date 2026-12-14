@@ -6,7 +6,7 @@ _Reference set at draft confidence; each citation is web-verified in the series 
 
 **Vision-language-action:** Brohan, A., et al. (2023). "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control." [arXiv:2307.15818](https://arxiv.org/abs/2307.15818) · Kim, M. J., et al. (2024). "OpenVLA: An Open-Source Vision-Language-Action Model." [arXiv:2406.09246](https://arxiv.org/abs/2406.09246) · Octo Model Team (2024). "Octo: An Open-Source Generalist Robot Policy." [arXiv:2405.12213](https://arxiv.org/abs/2405.12213).
 
-**Companion papers (this series):** [_Stateless by Construction_](../../part-i-the-architecture/4-stateless-by-construction/) (Chapter 4; the IPC fabric and reload-grounding this argument rests on) · _The System Schematic_ (the whole-stack map, including the portability seam) · [_The Weaver Paradigm_](../24-the-weaver-paradigm/) (Chapter 24; the ephemeral-container substrate the migration also serves) · the companion hardware-platform document (the physical target of §10). Cited in-series by title.
+**Companion papers (this series):** [_Stateless by Construction_](../../part-i-the-architecture/4-stateless-by-construction/) (Chapter 4; the IPC fabric and reload-grounding this argument rests on) · [_The System Schematic_](../../part-vi-the-synthesis/25-the-system-schematic/) (the whole-stack map, including the portability seam) · [_The Weaver Paradigm_](../24-the-weaver-paradigm/) (Chapter 24; the ephemeral-container substrate the migration also serves) · the companion hardware-platform document (the physical target of §10). Cited in-series by title.
 
 **Acknowledgement:** The author thanks Derk Kraai for the post-publication review that identified the required-membership and liveness seam now registered in §11.
 

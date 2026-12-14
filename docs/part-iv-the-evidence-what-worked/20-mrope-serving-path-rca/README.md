@@ -37,7 +37,7 @@ Inference engines are critical infrastructure for locally-deployed language mode
 
 #### 1.2 Relation to companion papers
 
-The imatrix companion (Chapter 15) established sovereign in-distribution calibration as a supply-chain-integrity property; the CTI-NER companion (Chapter 14) extended sovereignty into supervised fine-tuning. Both papers assumed a stable serving substrate. This paper is the production-reliability prerequisite: the infrastructure-as-first-class-science claim that the sovereign stack can diagnose and patch its own substrate defects without vendor escalation. The forthcoming monograph carries this paper as the "infrastructure rigor" leg of its evidence pyramid.
+The imatrix companion ([Chapter 15](../15-sovereign-imatrix-calibration/)) established sovereign in-distribution calibration as a supply-chain-integrity property; the CTI-NER companion ([Chapter 14](../14-sovereign-cti-ner/)) extended sovereignty into supervised fine-tuning. Both papers assumed a stable serving substrate. This paper is the production-reliability prerequisite: the infrastructure-as-first-class-science claim that the sovereign stack can diagnose and patch its own substrate defects without vendor escalation. The forthcoming monograph carries this paper as the "infrastructure rigor" leg of its evidence pyramid.
 
 ### 2. Background
 
