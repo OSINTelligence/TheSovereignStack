@@ -6,6 +6,7 @@ The repository history begins on 2026-12-02, when GitBook Git Sync was connected
 
 ## Since Record v1.1.0 (live site, not yet deposited)
 
+- 2026-12-14 · Front matter, part B · Chapters 10 and 12 to 18 now open with a full title block like every other chapter: the full title as deposited, the chapter line with its register (field record or evidence-backed) and version, the author, and keywords. With this, every chapter declares its register in its opening, as the reading guide says.
 - 2026-12-14 · Front matter, part A · The interlude and Chapters 25 and 26 now open with the standard chapter line (Chapter or Interlude · Part · register · version), and with Chapters 23 and 24 carry the standard closing footer; titles of Chapters 20, 21 and 24 use plain hyphens and apostrophes, matching their deposited citations; Chapter 2's title block now gives the deposited title, with its extra clause kept as a tagline. No wording changed.
 - 2026-12-12 · Part VI · Mentions of other chapters in the text of Chapters 25 and 26 are now links (first mention per section); wording unchanged. With this, every chapter's in-text mentions of other chapters link to them.
 - 2026-12-12 · Part V · Mentions of other chapters in the text of Chapters 22 to 24 are now links (first mention per section); wording unchanged.

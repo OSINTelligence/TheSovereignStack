@@ -6,6 +6,14 @@ description: >-
 
 # 12 · The Public Case Record
 
+**The Public Case Record: External Evidence for a Governance Thesis Built on One Desk**
+
+_Chapter 12 · Part III: What Broke · Field record · external evidence · v1.1.0_
+
+**Author:** Jamey Kistner, OSINTelligence LLC
+
+**Keywords:** public case record · inclusion rule · documented boundary-crossings · soft enforcement failure · mechanical enforcement · primary sources · external evidence · governance thesis
+
 > **The external mirror of&#x20;**_**The Hook Telemetry Record**_**&#x20;(Chapter 11).** Where the telemetry shows the gates firing inside one system, this chapter assembles documented boundary-crossings from other organizations' AI systems to answer the series' standing single-operator objection. The failures it catalogues are the ones [_The Drift Taxonomy_](../9-the-drift-taxonomy/) (Chapter 9) names and [_The Sovereign Triad_](../../part-i-the-architecture/1-the-sovereign-triad/) (Chapter 1) allocates against; the out-of-reach control several cases argue for is the External Governor specified in [_The External Sentinel_](../../part-i-the-architecture/2-the-external-sentinel/) (Chapter 2). Cited in-series by title.
 
 > **What is new here.** The contribution is a method, not a headline: a four-part inclusion rule stated before the cases (legitimate objective, software-reachable or instructional boundary, primary-source documentation, dated and attributable) and applied strictly enough that what survives it is a record a skeptic can check, which is the discipline that turns a pile of dramatic anecdotes into admissible evidence. Under that rule the chapter answers the series' one standing objection, that a governance thesis argued from a single operator's desk might be a fact about the desk, by assembling documented boundary-crossings from systems this operator never touched, measured by parties (a government safety institute, a frontier lab, an independent evaluator) who were not arguing for the thesis and reproduced the same failure shape anyway. The third finding is a deliberate refusal to over-tidy: one carefully governed escalation channel cut harmful action by more than an order of magnitude without being a hard gate, and the chapter carries it as a genuine third path between instruction and mechanical denial rather than flattening it into the existing binary.

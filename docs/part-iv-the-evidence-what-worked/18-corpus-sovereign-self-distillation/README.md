@@ -6,6 +6,14 @@ description: >-
 
 # 18 · Corpus-Sovereign Self-Distillation
 
+**Corpus-Sovereign Self-Distillation: Pre-Registered Tests of Pareto Dominance and Iterative Compounding on a Sovereign-Hardware LoRA Substrate**
+
+_Chapter 18 · Part IV: What Worked · Evidence-backed · v1.0.0_
+
+**Author:** Jamey Kistner, OSINTelligence LLC
+
+**Keywords:** self-distillation · pre-registration · falsification · Pareto dominance · epistemic hedging · iterative compounding · sovereign corpus · LoRA
+
 > **A companion paper.** Cited in-series by title, the pre-registered pilot whose **falsified primary hypothesis and surviving secondary finding** the spine reports verbatim: the sovereign-corpus model retained calibrated hedging (ratio 0.974) where the generic-corpus model collapsed to a safety-stop (0.809) under matched load. The paper is equally the reference instance of the series' falsification discipline: the record keeps the failure, the decision trail, the pivot, the fix, the falsification, and the ratification in one auditable chain.
 >
 > **Status note.** Body §§1–10 preserved as frozen at seal; §11–§12 were appended at promotion (2026-05-12). The transition of record at 2026-04-16T23:26:12Z falls mid-experiment: baseline and sampler phase sealed under Opus 4.6, training spans the boundary, evaluation seals under Opus 4.7, attribution is granular to section and seal, and this paper is itself a datum in the companion natural experiment ([_The Guard Changes at 23:26Z_](../../part-iii-the-evidence-what-broke/10-the-guard-changes-at-23-26z/)).

@@ -6,6 +6,14 @@ description: >-
 
 # 14 · Sovereign CTI-NER
 
+**Sovereign In-Distribution Cyber Threat Intelligence Named Entity Recognition: An 0.8B LoRA Trained Without External Teacher Models**
+
+_Chapter 14 · Part IV: What Worked · Evidence-backed · v1.0.0_
+
+**Author:** Jamey Kistner, OSINTelligence LLC
+
+**Keywords:** CTI named entity recognition · decoder-class NER · LoRA · sovereign silver labels · silver-label poisoning · supply-chain threat model · grammar-constrained JSON · Pareto dominance
+
 > **A companion paper.** This report is the applied-evidence companion to [_Sovereign In-Distribution Imatrix Calibration_](../15-sovereign-imatrix-calibration/) (Chapter 15): together they carry the sovereign in-distribution thesis from quantization calibration into supervised fine-tuning. It grounds the adapter result the series' spine cites, a 2.79× relaxed-F1 lift over the incumbent 9B baseline at 11× smaller parameter count, and extends the supply-chain threat model from calibration corpora to silver labels.
 >
 > **Status note.** Sealed 2026-04-13; body preserved as sealed. §4.0 reports, deliberately, a falsified infrastructure hypothesis alongside the source-verified root cause: the negative result is part of the record, not an embarrassment to be edited out.

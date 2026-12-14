@@ -6,6 +6,14 @@ description: >-
 
 # 15 · Sovereign Imatrix Calibration
 
+**Sovereign In-Distribution Imatrix Calibration Achieves 16× Tighter KL Divergence Than Generic-Corpus Quantization on a 35B-A3B MoE Model**
+
+_Chapter 15 · Part IV: What Worked · Evidence-backed · v1.0.0_
+
+**Author:** Jamey Kistner, OSINTelligence LLC
+
+**Keywords:** imatrix calibration · in-distribution corpus · mixed-precision quantization · KL divergence · mixture-of-experts · GGUF · supply-chain threat model · sovereign corpus
+
 > **A companion paper.** This report is the compression evidence beneath the series' architectural spine: it is cited in-series by title and grounds the claim in [_The Sovereign Triad_](../../part-i-the-architecture/1-the-sovereign-triad/) (Chapter 1, §2.1) that in-distribution calibration achieved an order-of-magnitude tighter KL divergence than generic-corpus practice. The methodology it validates (calibrate on the operator's own workload) is one enabler of in-weights sovereign specialization (FC-2) on consumer hardware; it is the L₁ calibration axis of _The Sovereign Optimization Flywheel_ (Chapter 8), and the direct companion to [_Sovereign CTI-NER_](../14-sovereign-cti-ner/) (Chapter 14), which carries the same sovereign-corpus discipline from calibration into supervised fine-tuning.
 >
 > **Status note.** The study below was pre-registered, gated, and sealed on 2026-04-13; the body is preserved as sealed. An append-only addendum (2026-06-09) records the quantization's subsequent promotion to the production broadcast pipeline; it adds observational evidence and amends nothing.

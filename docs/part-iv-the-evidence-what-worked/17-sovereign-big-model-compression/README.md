@@ -6,6 +6,14 @@ description: >-
 
 # 17 · Sovereign Big-Model Compression
 
+**Sovereign Big-Model Compression: Porting One-Shot Expert Pruning onto a 122B Mixture-of-Experts and Serving It, Trainable, on a Single Consumer GPU**
+
+_Chapter 17 · Part IV: What Worked · Evidence-backed · living · v1.0.1_
+
+**Author:** Jamey Kistner, OSINTelligence LLC
+
+**Keywords:** one-shot expert pruning · REAP · mixture-of-experts · 122B · consumer GPU · in-distribution asymmetry · importance-matrix quantization · served-quality gate
+
 > **A companion paper.** This report is the second compression paper in the series and the large-scale successor to [_Sovereign Domain Pruning_](../16-sovereign-domain-pruning/) (Chapter 16), which established destructive expert-pruning on a 35B-class model. Where that paper pruned a model that already fit consumer VRAM, this one takes a 122B-parameter mixture-of-experts that does not, and shows the full arc: porting a published pruning method onto a model its authors never targeted, pruning under load without a datacenter, and serving the result at higher fidelity and equal speed than the unpruned model on the same 12 GB card. It shares the sovereign-corpus calibration thesis of [_Sovereign In-Distribution Imatrix Calibration_](../15-sovereign-imatrix-calibration/) (Chapter 15).
 >
 > **Status note.** This is a _living document_. The pruning, quantization, quality-gate, and vision phases (§4–§8) are sealed results with hash-anchored receipts; the on-box training and recipe-generalization phases (§9) are active work, reported here as pre-registered design with interim receipts and flagged as such. Every numerical claim traces to a sealed experiment or telemetry run named in the text; the reference list is audited in the companion ledger.

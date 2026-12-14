@@ -6,6 +6,14 @@ description: >-
 
 # 16 · Sovereign Domain Pruning
 
+**Sovereign Domain Pruning: Destructive Expert-Pruning of a 35B-A3B MoE Against a Sovereign CTI Corpus**
+
+_Chapter 16 · Part IV: What Worked · Evidence-backed · v1.0.0_
+
+**Author:** Jamey Kistner, OSINTelligence LLC
+
+**Keywords:** expert pruning · mixture-of-experts · domain pruning · CTI corpus · long-form reasoning gate · random-ablation control · pre-registration · falsification
+
 > **A companion paper.** This report is the architecture leg of the series' compression evidence: where [_Sovereign In-Distribution Imatrix Calibration_](../15-sovereign-imatrix-calibration/) (Chapter 15) used the sovereign corpus to produce a better quantization, this paper uses it to produce a better architecture: cutting the experts a model never uses on the sovereign workload so a 35B-class MoE fits consumer VRAM. Cited in-series by title. The main body (§1–§9) is the sealed Phase-2 result; Appendix §10 is the Phase-B companion validation, reported in full including its two honest FAIL verdicts.
 >
 > **Status note.** Body preserved as sealed (Phase-2 γ.2 re-seal 2026-04-25; Phase-B γ-seal 2026-04-30). The source is a late scaffold: the numerical content and discussion prose are sealed; the title, byline, and reference list were assembled at conversion from in-source material and are flagged in the audit ledger for author review.

@@ -6,6 +6,14 @@ description: >-
 
 # 10 · The Guard Changes at 23:26Z
 
+**The Guard Changes at 23:26Z: An Instrumented Natural Experiment in Model-Over-Model Performance for Sustained Solo-Operator Human–AI Research Collaboration**
+
+_Chapter 10 · Part III: What Broke · Field record · natural experiment · v1.0.0_
+
+**Author:** Jamey Kistner, OSINTelligence LLC
+
+**Keywords:** natural experiment · model-generation transition · timestamp bisection · human-AI research collaboration · cascade catalogue · co-author attribution · pre-registration · solo operator
+
 > **A companion paper.** Cited in-series by title, the natural experiment the spine cites for the FC-1 failure cascade. The §10 cascade catalogue documented here is the raw field record beneath [_The Drift Taxonomy_](../9-the-drift-taxonomy/), and the failure-class-to-mitigation reasoning that runs through it is the empirical seed of the Sovereign Pair and, ultimately, [_The Sovereign Triad_](../../part-i-the-architecture/1-the-sovereign-triad/). §10.17's three-layer watcher architecture is an early articulation of the External Governor role at within-session granularity.
 >
 > **Status note.** The design was scaffolded \~26 minutes after the transition event and is deliberately incomplete by construction: §9 (analysis) is pre-registered empty and fills only as the post-transition cohort matures. The §10 catalogue grew append-only through Cycle-14; every entry is preserved with its original timestamps.

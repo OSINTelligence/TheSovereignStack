@@ -6,6 +6,14 @@ description: >-
 
 # 13 · Sovereign IOC Classifier
 
+**Sovereign IOC Classifier: A Capability-Probe Demonstration of the First In-Weights Micro-Agent on Consumer-Hardware LoRA Substrate**
+
+_Chapter 13 · Part IV: What Worked · Evidence-backed · capability probe (Admiralty B2) · v2.1.0_
+
+**Author:** Jamey Kistner, OSINTelligence LLC
+
+**Keywords:** in-weights micro-agent · LoRA · capability probe · Admiralty grading · IOC classification · grammar-constrained output · consumer GPU · sovereign specialization
+
 > **A companion paper.** The origin story of the specialist fleet: the **first LoRA the stack ever trained**, and the precedent class every subsequent micro-agent inherits. In series terms it is the first-instance feasibility anchor for the Sovereign Pair's second half (in-weights specialization), joint-necessity-orthogonal with [_Corpus-Sovereign Self-Distillation_](../18-corpus-sovereign-self-distillation/) (Chapter 18, the calibration-retention anchor at 9B scale). It is also the recursive moat's C₀ datum: the first cycle of the corpus-is-the-product loop the Flywheel formalizes. Cited in-series by title.
 >
 > **Status note.** The experiment was sealed 2026-04-11 at **Admiralty B2, capability probe** (small N, pipeline green end-to-end); this write-up was prepared for publication 2026-05-12 with the sealed numbers preserved verbatim. The N=9 caveat is carried in every section that touches a result, per the series' honesty discipline. The paper adds framing, prior art, and falsification design; it re-runs nothing.
