@@ -18,7 +18,7 @@ Changes are prepared with AI assistance under the author's direction. The author
 
 | Kind | Examples | How it is made | How it is shown |
 | --- | --- | --- | --- |
-| 1. Presentation | Links, formatting, typography, consistent titles and front matter | In place | CHANGELOG |
+| 1. Presentation | Links, formatting, typography, consistent titles and front matter; back-matter lines (citation, availability, funding, license) | In place | CHANGELOG |
 | 2. Wording | A clearer sentence that changes no claim | In place | CHANGELOG |
 | 3. Substance | A changed claim, number, result or conclusion; new material | In place | A dated entry in the chapter's revision history at the foot of the page, saying what changed and why; CHANGELOG |
 | 4. Sealed evidence | Seal records, pre-registrations, quoted sidecars and receipts | Never edited | If an error is found, a dated annotation is placed beside the sealed text, which stays as sealed |
