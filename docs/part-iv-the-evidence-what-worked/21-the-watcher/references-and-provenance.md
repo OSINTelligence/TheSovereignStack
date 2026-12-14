@@ -20,6 +20,10 @@ Claude (Anthropic) was used as a research tool in the preparation of this chapte
 
 **Citation (preferred):** Kistner, J. (2026). _The Watcher: Mechanizing the Operator's Correction Reflex_ (v1.0.0). Chapter 21 in _The Sovereign Stack: Architecture, Discipline, and Evidence from One Desk_ (Record v1.1.0). Zenodo. [https://doi.org/10.5281/zenodo.22316161](https://doi.org/10.5281/zenodo.22316161). To cite all versions, use the concept DOI [10.5281/zenodo.22316158](https://doi.org/10.5281/zenodo.22316158), which always resolves to the latest record.
 
+**Data and artifact availability:** The evidence record is [Watcher Gen-2 Literal-Statement Classifier (cycle25)](../../evidence-and-seals/watcher-gen-2-literal-statement-classifier-cycle25.md). The Watcher's checkpoints and training data are the author's and are not published.
+
+**Funding and competing interests:** This record is independent and self-funded. The author's company, OSINTelligence LLC, develops and sells products built on the systems described here.
+
 **License:** CC BY 4.0 (text). All referenced code artifacts are MIT licensed unless otherwise noted.
 
 **Corresponding author:** Jamey Kistner, [jamey.kistner@osintelligence.io](mailto:jamey.kistner@osintelligence.io), OSINTelligence LLC (Columbus, OH).

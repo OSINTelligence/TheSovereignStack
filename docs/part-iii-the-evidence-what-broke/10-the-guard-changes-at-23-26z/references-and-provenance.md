@@ -86,6 +86,8 @@ Large language models were used as research tools in the preparation of this cha
 
 **Citation (preferred):** Kistner, J. (2026). _The Guard Changes at 23:26Z: An Instrumented Natural Experiment in Model-Over-Model Performance for Sustained Solo-Operator Human–AI Research Collaboration_ (v1.0.0). Chapter 10 in _The Sovereign Stack: Architecture, Discipline, and Evidence from One Desk_ (Record v1.1.0). Zenodo. [https://doi.org/10.5281/zenodo.22316161](https://doi.org/10.5281/zenodo.22316161). To cite all versions, use the concept DOI [10.5281/zenodo.22316158](https://doi.org/10.5281/zenodo.22316158), which always resolves to the latest record. Cited in-series by title.
 
+**Funding and competing interests:** This record is independent and self-funded. The author's company, OSINTelligence LLC, develops and sells products built on the systems described here.
+
 **License:** CC BY 4.0 (text). Code and data artifacts MIT per repository license.
 
 **Companion papers (this series):** [_Sixteen Practices_](../../part-ii-the-discipline/5-sixteen-practices/) (Chapter 5; the collaboration method under test) · [_The Drift Taxonomy_](../9-the-drift-taxonomy/) (Chapter 9; the field record this catalogue seeded) · [_The Sovereign Triad_](../../part-i-the-architecture/1-the-sovereign-triad/) (Chapter 1; the architecture the §12 proposals point toward). Cited in-series by title.

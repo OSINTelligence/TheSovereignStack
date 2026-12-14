@@ -122,6 +122,8 @@ Claude (Anthropic) was used as a research tool in the preparation of this chapte
 
 **Companion papers (this series):** [_The Sovereign Triad_](../1-the-sovereign-triad/) (Chapter 1; specifies the External Governor as its third component, FC-3, the function this device is built to perform) · [_The Drift Taxonomy_](../../part-iii-the-evidence-what-broke/9-the-drift-taxonomy/) (Chapter 9; the failure classes an out-of-reach control is needed to catch) · [_Sovereign Domain Pruning_](../../part-iv-the-evidence-what-worked/16-sovereign-domain-pruning/) (Chapter 16; the sealed-invariant discipline the Sentinel's attestation checks). Cited in-series by title.
 
+**Funding and competing interests:** This record is independent and self-funded. The author's company, OSINTelligence LLC, develops and sells products built on the systems described here.
+
 **License:** CC BY 4.0 (text). All referenced code artifacts are MIT licensed unless otherwise noted.
 
 **Corresponding author:** Jamey Kistner, [jamey.kistner@osintelligence.io](mailto:jamey.kistner@osintelligence.io), OSINTelligence LLC (Columbus, OH).

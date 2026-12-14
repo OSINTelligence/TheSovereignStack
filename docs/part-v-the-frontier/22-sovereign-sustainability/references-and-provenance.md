@@ -22,6 +22,8 @@ Large language models were used as research tools in the preparation of this cha
 
 **Citation (preferred):** Kistner, J. (2026). _Sovereign Optimization Compounds at Industrial Scale: Power, Water, and the Democratization of Local Inference_ (v1.0.0). Chapter 22 in _The Sovereign Stack: Architecture, Discipline, and Evidence from One Desk_ (Record v1.1.0). Zenodo. [https://doi.org/10.5281/zenodo.22316161](https://doi.org/10.5281/zenodo.22316161). To cite all versions, use the concept DOI [10.5281/zenodo.22316158](https://doi.org/10.5281/zenodo.22316158), which always resolves to the latest record. Cited in-series by title.
 
+**Funding and competing interests:** This record is independent and self-funded. The author's company, OSINTelligence LLC, develops and sells products built on the systems described here.
+
 **License:** CC BY 4.0 (text). Code and data artifacts MIT per repository license.
 
 **Corresponding author:** Jamey Kistner, [jamey.kistner@osintelligence.io](mailto:jamey.kistner@osintelligence.io), OSINTelligence LLC (Columbus, OH).

@@ -55,6 +55,10 @@ Large language models were used as research tools in the preparation of this cha
 
 **Citation (preferred):** Kistner, J. (2026). _Cross-Toolchain Falsification and Surgical Patch-Pick Resolution of a Production M-RoPE Heap Over-Read in llama.cpp: A Sovereign-Deployment RCA Case Study_ (v1.0.0). Chapter 20 in _The Sovereign Stack: Architecture, Discipline, and Evidence from One Desk_ (Record v1.1.0). Zenodo. [https://doi.org/10.5281/zenodo.22316161](https://doi.org/10.5281/zenodo.22316161). To cite all versions, use the concept DOI [10.5281/zenodo.22316158](https://doi.org/10.5281/zenodo.22316158), which always resolves to the latest record. Cited in-series by title.
 
+**Data and artifact availability:** The evidence record is [mRoPE Serving-Path RCA (P7.5 / P7.6)](../../evidence-and-seals/mrope-serving-path-rca-p7.5-p7.6.md). The upstream llama.cpp work it concerns is public and is attributed at the top of this page.
+
+**Funding and competing interests:** This record is independent and self-funded. The author's company, OSINTelligence LLC, develops and sells products built on the systems described here.
+
 **License:** CC BY 4.0 (text). Code and data artifacts MIT per repository license.
 
 **Corresponding author:** Jamey Kistner, [jamey.kistner@osintelligence.io](mailto:jamey.kistner@osintelligence.io), OSINTelligence LLC (Columbus, OH).
