@@ -30,6 +30,10 @@ Large language models were used as research tools in the preparation of this cha
 
 **Citation (preferred):** Kistner, J. (2026). _Corpus-Sovereign Self-Distillation: Pre-Registered Tests of Pareto Dominance and Iterative Compounding on a Sovereign-Hardware LoRA Substrate_ (v1.0.0; pre-registered pilot). Chapter 18 in _The Sovereign Stack: Architecture, Discipline, and Evidence from One Desk_ (Record v1.1.0). Zenodo. [https://doi.org/10.5281/zenodo.22316161](https://doi.org/10.5281/zenodo.22316161). To cite all versions, use the concept DOI [10.5281/zenodo.22316158](https://doi.org/10.5281/zenodo.22316158), which always resolves to the latest record. Cited in-series by title.
 
+**Data and artifact availability:** The evidence records are [Self-Distillation Pilot (P7)](../../evidence-and-seals/self-distillation-pilot-p7.md) and [Matched-Corpus Compression Chain (D6)](../../evidence-and-seals/matched-corpus-compression-chain-d6.md). The sovereign corpus is the author's and is not published.
+
+**Funding and competing interests:** This record is independent and self-funded. The author's company, OSINTelligence LLC, develops and sells products built on the systems described here.
+
 **License:** CC BY 4.0 (text). Code and data artifacts MIT per repository license.
 
 **Corresponding author:** Jamey Kistner, [jamey.kistner@osintelligence.io](mailto:jamey.kistner@osintelligence.io), OSINTelligence LLC (Columbus, OH).

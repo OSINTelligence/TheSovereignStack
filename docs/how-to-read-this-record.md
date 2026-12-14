@@ -35,6 +35,14 @@ Not every chapter claims the same kind of truth, and each one says which kind it
 
 Large language models were used as research tools throughout this work, and each chapter's references child discloses the models and roles involved, by version where recorded, with the gaps stated rather than invented. No AI system is credited as an author. The author verified every claim against the sealed artifacts and is solely accountable for the record.
 
+**Data and artifacts, and what is withheld**
+
+Published: the evidence records behind the Part IV chapters, on this site under [Evidence & seals](evidence-and-seals/); the three trained models evaluated in Chapters 13, 14 and 17, on [Hugging Face](https://huggingface.co/OSINTelligence), each traceable to its sealed artifact by SHA-256; [MethodSeal](the-instrument-methodseal.md), the record's experiment-discipline instrument, on [GitHub](https://github.com/OSINTelligence/MethodSeal); and the record's own source, every page and its history, in its [repository](https://github.com/OSINTelligence/TheSovereignStack). Not published: the author's own corpora, and the production system's source code, configuration and recipes. The chapters describe that system at the level of mechanism and function by design, as [Chapter 25](part-vi-the-synthesis/25-the-system-schematic/) states in its opening.
+
+**Funding and competing interests**
+
+This record is independent and self-funded. The author's company, OSINTelligence LLC, develops and sells products built on the systems described here.
+
 **What the record does not claim**
 
 This is a single-operator record from a single substrate. Its remediations are existence proofs, not population studies, and each chapter's limitations section says so in its own terms. The claim is narrower and harder: that every number here can be traced to a receipt, that every experiment could have failed and some did, and that the discipline which produced the record is documented well enough to be checked, ported, and broken by someone else.
@@ -44,6 +52,7 @@ That is the reading contract. The record stands on it.
 **Revision history**
 
 * 2026-12-14 · The sealing discipline now describes how chapter text has been versioned since December 2026 (reviewed pull requests under the editorial and corrections policy), in place of the earlier append-only description; the treatment of sealed evidence is unchanged. The four registers are now defined, with the chapters that carry each.
+* 2026-12-14 · Added the record-wide data and artifact availability statement (what is published, and what is withheld and why) and the funding and competing-interests statement.
 
 ***
 
