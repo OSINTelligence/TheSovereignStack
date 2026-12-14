@@ -17,7 +17,7 @@ _The mechanism this record's sealed experiments were run under, extracted from t
 **Author:** Jamey Kistner · OSINTelligence LLC\
 **Open-source release · v1.0.0 (published 2026-07-25) · MIT · pure standard library · DOI** [**10.17605/OSF.IO/H64GM**](https://doi.org/10.17605/OSF.IO/H64GM) **· GitHub** [**OSINTelligence/MethodSeal**](https://github.com/OSINTelligence/MethodSeal)
 
-> **The working example of the series thesis.** The record argues that soft governance fails under load and that enforcement must live outside the model, at the boundary where an action executes. MethodSeal is that argument as a running artifact: the experiment-class member of the hook family specified in _Sovereign Safety Architecture_ (Chapter 3), built against failure classes documented in _The Drift Taxonomy_ (Chapter 9) and _The Guard Changes_ (Chapter 10), and the instrument behind the seals described in _How to read this record_. Cited in-series by title.
+> **The working example of the series thesis.** The record argues that soft governance fails under load and that enforcement must live outside the model, at the boundary where an action executes. MethodSeal is that argument as a running artifact: the experiment-class member of the hook family specified in [_Sovereign Safety Architecture_](part-i-the-architecture/3-sovereign-safety-architecture/) (Chapter 3), built against failure classes documented in [_The Drift Taxonomy_](part-iii-the-evidence-what-broke/9-the-drift-taxonomy/) (Chapter 9) and [_The Guard Changes_](part-iii-the-evidence-what-broke/10-the-guard-changes-at-23-26z/) (Chapter 10), and the instrument behind the seals described in _How to read this record_. Cited in-series by title.
 
 ### Abstract
 
@@ -101,7 +101,7 @@ Two compatibility contracts govern the version number: any change that alters a 
 
 ### 8. Where it sits in the series
 
-The stack enforces many workflows with the same pattern this package enforces one with: a skill that codifies, a hook that denies, files that carry the state. _Sovereign Safety Architecture_ (Chapter 3) specifies that pattern fleet-wide; MethodSeal is its experiment-class member, small enough to read in an afternoon and complete enough to run. The failure classes it hardens against are the record's own, catalogued in _The Drift Taxonomy_ (Chapter 9) and narrated in _The Guard Changes_ (Chapter 10). The keystone, _The Why_, argues that a capable model is governed by comprehension held in the moment and by mechanical boundaries it cannot reach, and by nothing softer; MethodSeal is the smallest complete demonstration of the second half of that sentence, and the seals on every experiment in this record are the first half practiced daily.
+The stack enforces many workflows with the same pattern this package enforces one with: a skill that codifies, a hook that denies, files that carry the state. [_Sovereign Safety Architecture_](part-i-the-architecture/3-sovereign-safety-architecture/) (Chapter 3) specifies that pattern fleet-wide; MethodSeal is its experiment-class member, small enough to read in an afternoon and complete enough to run. The failure classes it hardens against are the record's own, catalogued in [_The Drift Taxonomy_](part-iii-the-evidence-what-broke/9-the-drift-taxonomy/) (Chapter 9) and narrated in [_The Guard Changes_](part-iii-the-evidence-what-broke/10-the-guard-changes-at-23-26z/) (Chapter 10). The keystone, [_The Why_](the-why/), argues that a capable model is governed by comprehension held in the moment and by mechanical boundaries it cannot reach, and by nothing softer; MethodSeal is the smallest complete demonstration of the second half of that sentence, and the seals on every experiment in this record are the first half practiced daily.
 
 It is also the record's open door. Every other artifact here is evidence to be read; this one is a mechanism to be run. A reader who wants to test the thesis does not have to take the telemetry's word for it: install the gate, seal an experiment, and try to patch the validator.
 
@@ -109,9 +109,9 @@ It is also the record's open door. Every other artifact here is evidence to be r
 
 **Get it:** [github.com/OSINTelligence/MethodSeal](https://github.com/OSINTelligence/MethodSeal), the maintained home, with the immutable v1.0.0 release, its integrity manifest, and the browsable documentation and example. DOI [10.17605/OSF.IO/H64GM](https://doi.org/10.17605/OSF.IO/H64GM) is the original archive of the same release.
 
-**The pattern fleet-wide:** _Sovereign Safety Architecture_ (Chapter 3), the deterministic gate at the tool-call boundary; _The Hook Telemetry Record_ (Chapter 11), the gates firing in production.
+**The pattern fleet-wide:** [_Sovereign Safety Architecture_](part-i-the-architecture/3-sovereign-safety-architecture/) (Chapter 3), the deterministic gate at the tool-call boundary; [_The Hook Telemetry Record_](part-iii-the-evidence-what-broke/11-the-hook-telemetry-record/) (Chapter 11), the gates firing in production.
 
-**The failure record it answers:** _The Drift Taxonomy_ (Chapter 9) · _The Guard Changes_ (Chapter 10) · Appendix A, the raw cascade catalogue.
+**The failure record it answers:** [_The Drift Taxonomy_](part-iii-the-evidence-what-broke/9-the-drift-taxonomy/) (Chapter 9) · [_The Guard Changes_](part-iii-the-evidence-what-broke/10-the-guard-changes-at-23-26z/) (Chapter 10) · Appendix A, the raw cascade catalogue.
 
 **The discipline this record is kept under:** _How to read this record_, front matter, on seals, tiers, and versions.
 
