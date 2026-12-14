@@ -6,6 +6,7 @@ The repository history begins on 2026-12-02, when GitBook Git Sync was connected
 
 ## Since Record v1.1.0 (live site, not yet deposited)
 
+- 2026-12-14 · The Instrument · MethodSeal, and Chapter 24 · Mentions of chapters on the MethodSeal page are now links (first mention per section, 11 links, the same rule as the chapters); Chapter 24's corresponding-author email is now a link, like every other chapter's. Wording unchanged.
 - 2026-12-14 · Repository · The editorial policy now lists back-matter lines (citation, availability, funding, license) among presentation changes, as decided when the funding and availability lines were added. No page of the record changed.
 - 2026-12-14 · The Instrument · MethodSeal · The page now gives MethodSeal's GitHub repository as its maintained home, in the header, in §7 and under Get it, with the OSF DOI kept as the original archive. Checked first: the GitHub v1.0.0 release's integrity manifest has the own hash printed on the page, and all seventeen files verify against it. Dated revision-history entry added.
 - 2026-12-14 · Every chapter, and How to read this record · Each chapter's closing block now carries a funding and competing-interests statement, and Chapters 13 to 21 also a data and artifact availability statement: the evidence record, the published model where there is one, and what is not published. How to read this record gains the record-wide availability statement (what is published, and what is withheld and why) and the funding statement, with a dated revision-history entry. No existing wording changed.

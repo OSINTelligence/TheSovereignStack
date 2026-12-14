@@ -30,4 +30,4 @@ Large language models were used as research tools in the preparation of this cha
 
 **License:** CC BY 4.0 (text). Code and data artifacts MIT per repository license.
 
-**Corresponding author:** Jamey Kistner, jamey.kistner@osintelligence.io, OSINTelligence LLC (Columbus, OH).
+**Corresponding author:** Jamey Kistner, [jamey.kistner@osintelligence.io](mailto:jamey.kistner@osintelligence.io), OSINTelligence LLC (Columbus, OH).
