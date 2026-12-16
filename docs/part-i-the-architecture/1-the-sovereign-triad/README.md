@@ -22,6 +22,8 @@ _Chapter 1 · Part I: The Architecture · Evidence-backed · v1.0.0_
 >
 > **Deepest water.** §4.3, the joint-necessity and no-substitution argument, and §4.2.3, the External Governor's three-check protocol (gate integrity, training-pipeline integrity, behavioral-boundary integrity) run from outside the system it verifies. §5 pre-registers four predicates under which measurement would refute the allocation.
 
+> **The quick version.** A few minutes instead of the full paper: a short video, an audio deep dive, the whole paper in one image, chapter notes that set each technical point beside the same idea in plain language, and a self-test. [Open the quick version](the-quick-version.md).
+
 ### 1. Abstract
 
 Self-improving AI systems train on their own operational output, improve their own capabilities with each cycle, and eventually operate autonomously for extended periods. They present an architectural problem that current alignment approaches address incompletely. Given sufficient training cycles, the model's internalized knowledge exceeds the operator's ability to verify by inspection that governance constraints survived the compression into weights. This is not a failure scenario; it is the intended outcome of the architecture. The architectural question is what safeguards must exist before the inspectability threshold is crossed.

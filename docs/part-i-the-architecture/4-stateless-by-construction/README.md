@@ -26,6 +26,8 @@ _A sovereign, single-operator methodology for running long-horizon AI agent work
 
 > **See it run.** A single-take screen recording of this discipline in production: two cold starts from one command each, and a gate refusing a shortcut partway through. [§13, The system running](#recorded-demonstration).
 
+> **The quick version.** A few minutes instead of the full paper: a short video, an audio deep dive, the whole paper in one image, chapter notes that set each technical point beside the same idea in plain language, and a self-test. [Open the quick version](the-quick-version.md).
+
 ### Abstract
 
 Long-horizon work with a coding agent fails in a way that is rarely named directly: the agent's context window is periodically compacted into a summary, and the summary is good enough that the agent does not know it has been compacted. It resumes work confidently on a lossy, partly synthetic account of its own recent history, sometimes missing the most recent turn entirely and silently reverting to earlier work. This is not a storage problem. It is a trust problem, because the agent has no internal signal that its memory is now unreliable, and confident wrongness that does not know it is wrong does not ask for help.

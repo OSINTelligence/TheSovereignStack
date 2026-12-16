@@ -20,6 +20,8 @@ _Chapter 7 · Part II: The Discipline · Living · refactor pending · v1.0.0_
 >
 > **Deepest water.** §4, the counterfactual triple, why prediction requires the pre-friction window, the three-value gradient, and the near-miss; §6, confidence-routed self-curation, the scale lever, with the design rule that a mislabeled example is worse than a missing one; and §10, the autocatalytic self-hosting loop. The honest counterweight is §9: the efficacy delta reads zero by construction until the next retrain, an instrument built with its result slot deliberately empty, not a result.
 
+> **The quick version.** A few minutes instead of the full paper: a short video, an audio deep dive, the whole paper in one image, chapter notes that set each technical point beside the same idea in plain language, and a self-test. [Open the quick version](the-quick-version.md).
+
 ### 1. Abstract
 
 In-weights specialization is only as good as the corpus it trains on, and for a self-improving system the corpus is the hard part: it must be clean, attributable, and continuously renewed without contaminating the loop that produces it. This paper describes an engine that answers the question of where a sovereign training corpus comes from by turning the operator's own corrections into training data. The lived history of an operator steering a capable agent, every intervention, every course-correction, every stop, is reconstructed into structured, per-persona training examples, curated by a language model with a human as the exception-handler, and recorded under a hash-chained provenance ledger that attributes every judgment to a human and every mechanical write to a specific model instance.

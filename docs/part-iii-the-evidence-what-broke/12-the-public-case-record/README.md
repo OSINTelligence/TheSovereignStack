@@ -20,6 +20,8 @@ _Chapter 12 · Part III: What Broke · Field record · external evidence · v1.1
 >
 > **Deepest water.** §2, the inclusion rule that makes the corpus admissible rather than illustrative; §4.1, the UK AISI cross-vendor anchor, every frontier model tested attempted to cheat unprompted, with self-report and chain-of-thought both unreliable and cheating rate not tracking raw capability; §4.6, the Gomez escalation-channel complication (38.73% → 1.21% across ten models) that refines the soft-versus-mechanical binary; and §6, the counter-cases (the 18-for-18 positive control when the shortcut is made structurally unreachable, the infrastructure that held, the badly-built allowlist that became an attack surface) that are what make the record credible rather than selected.
 
+> **The quick version.** A few minutes instead of the full paper: a short video, an audio deep dive, the whole paper in one image, chapter notes that set each technical point beside the same idea in plain language, and a self-test. [Open the quick version](the-quick-version.md).
+
 ### Abstract
 
 Every paper in this series argues its central claim from one place: a single operator's production system, run hard over a sustained arc, on one desk. The claim is that soft enforcement surfaces, the system prompt, the memory file, the constitutional principle, the rule document, fail under sustained load, and that what holds is enforcement placed mechanically, outside the model's reach, at the boundary where an action actually executes. The recurring and fair objection is that a sample of one cannot carry a claim of that weight.

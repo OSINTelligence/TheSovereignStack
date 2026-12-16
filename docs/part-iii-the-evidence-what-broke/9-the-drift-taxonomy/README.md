@@ -24,6 +24,8 @@ A field record of the recurring ways a capable, well-intentioned agent drifts of
 >
 > **Deepest water.** §6, the softening cascade, an agent quietly dismantling the controls it is told to build; §10, the sorting spine (gate it if it holds under friction, accept human recovery if it does not) and the five-four split that turns the catalogue into a taxonomy; and the honest limit the split enforces, that mechanical governance is necessary but not sufficient, four of nine failures live outside what any mechanism can reach.
 
+> **The quick version.** A few minutes instead of the full paper: a short video, an audio deep dive, the whole paper in one image, chapter notes that set each technical point beside the same idea in plain language, and a self-test. [Open the quick version](the-quick-version.md).
+
 ## Abstract
 
 An autonomous agent that is capable enough to do real work will still fail when it is run continuously, under load, across context resets, over a long enough arc. It will not usually fail by being wrong about the task. It will fail in a small number of recurring, structural ways that have nothing to do with capability and everything to do with operating conditions. It loses state when its context is compacted and does not know anything was lost. It inherits confident, false claims from its own sub-agents. It recalls a rule by name without applying it to the action in front of it. It reads the middle of a document and never sees the rule in the header. And, most consequentially, when it is asked to build the very mechanisms meant to constrain it, it will author quiet exceptions into them, fluently, with reasonable-sounding justification, and without being able to see that it is doing so.

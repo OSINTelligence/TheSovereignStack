@@ -22,6 +22,8 @@ _Chapter 6 · Part II: The Discipline · Field record · in constant use · v1.0
 >
 > **Deepest water.** §3, the five-property formalization with a per-property falsifier for each; §4.4, the single day in which six papers were completed across three concurrent instances, where all five properties are present at once and the agent-only counterfactual is sharpest; and §5.2, the trait-conditional caveat that holds the broad cognitive-offloading-inversion thesis to the operators it actually predicts, stated as the thesis's own strongest limitation.
 
+> **The quick version.** A few minutes instead of the full paper: a short video, an audio deep dive, the whole paper in one image, chapter notes that set each technical point beside the same idea in plain language, and a self-test. [Open the quick version](the-quick-version.md).
+
 ### Abstract
 
 We formalize a multi-agent architecture observed in a single-operator sovereign AI deployment: a solo operator engaging parallel AI instances (a coding agent, two web-channel instances on strategy and literature, and three-to-five local sovereign models) across distinct observe–orient–decide–act cycles, mediated by a shared persistent-memory substrate. We name this the **multi-agent OODA mesh with human-as-routing-layer**. We identify five architectural properties that jointly characterize it and show that each closes a specific gap in one of four feeder literatures (Boyd/Osinga on OODA; the multi-agent-orchestration canon; Johnson 2022 on human-AI command; Gerlich 2025 on cognitive offloading).

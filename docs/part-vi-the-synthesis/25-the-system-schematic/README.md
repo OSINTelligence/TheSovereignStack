@@ -27,6 +27,8 @@ _Chapter 25 · Part VI: The Synthesis · Living · v2.1.1 · architecture bluepr
 >
 > **Deepest water.** S1 read with Figure 1b and S15: the system has grown past what any single mind, or any single model context, can hold, and that measurement is why the memory brain and the reload-grounding discipline exist at all. The footprint census puts numbers on it (eleven module groups, \~50 tools, 32 gates, 49 personas, 390,515 gate fires and 1.47M memory retrievals in 64 days, 97,002 curated corpus pairs), and the build ledger shows May 2026 running at roughly one sealed subsystem every other day, a velocity the paper argues is possible because of the governance discipline, not despite it.
 
+> **The quick version.** A few minutes instead of the full paper: a short video, an audio deep dive, the whole paper in one image, chapter notes that set each technical point beside the same idea in plain language, and a self-test. [Open the quick version](the-quick-version.md).
+
 ### S0. The claim, stated plainly
 
 When you tell people you are building an AI operating system, they smile and change the subject. The phrase sounds like overreach: a solo operator, consumer hardware, a claim sized for a research lab. This document exists to answer the smile with structure. The claim, stated without flinching, is this: a single operator, on one consumer desktop, has built and runs a sovereign, local-first system in which large language models are served, specialized, governed, and continuously improved, with the whole apparatus disciplined the way an operating system disciplines its processes, by mechanical rules rather than by good intentions.
