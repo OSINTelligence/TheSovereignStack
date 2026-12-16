@@ -6,6 +6,7 @@ The repository history begins on 2026-12-02, when GitBook Git Sync was connected
 
 ## Since Record v1.1.0 (live site, not yet deposited)
 
+- 2026-12-15 · Chapter 4 · Stateless by Construction · New §13: the original screen recording of the discipline running (two cold starts from one command each, and a gate refusing a shortcut live), embedded with a timestamped guide, how the single-use token gate works, the recording's scope and its SHA-256, plus a link to it at the top of the chapter. Dated revision-history entry added.
 - 2026-12-14 · License lines · Fourteen chapters said "Code and data artifacts MIT per repository license", though the author's data is not published; they now use the form the other thirteen use, "All referenced code artifacts are MIT licensed unless otherwise noted." The availability lines of Chapters 13, 14 and 17 now name the license of the published model, Apache 2.0, as its Hugging Face card states; Chapters 13 and 14 had implied MIT.
 - 2026-12-14 · The Instrument · MethodSeal, and Chapter 24 · Mentions of chapters on the MethodSeal page are now links (first mention per section, 11 links, the same rule as the chapters); Chapter 24's corresponding-author email is now a link, like every other chapter's. Wording unchanged.
 - 2026-12-14 · Repository · The editorial policy now lists back-matter lines (citation, availability, funding, license) among presentation changes, as decided when the funding and availability lines were added. No page of the record changed.

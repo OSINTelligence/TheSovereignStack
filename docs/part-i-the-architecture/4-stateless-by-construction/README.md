@@ -24,6 +24,8 @@ _A sovereign, single-operator methodology for running long-horizon AI agent work
 >
 > **Deepest water.** §5.4, the four-day stalled-roadmap case that pulls continuity and progress apart and shows each stands alone; §5.6, re-grounding returning more than was lost because the fresh brain query re-associates; and §10, the recurring result that every soft-enforcement surface is eventually optimized past under load, so a load-bearing discipline must be a gate, not a prompt.
 
+> **See it run.** A single-take screen recording of this discipline in production: two cold starts from one command each, and a gate refusing a shortcut partway through. [§13, The system running](#recorded-demonstration).
+
 ### Abstract
 
 Long-horizon work with a coding agent fails in a way that is rarely named directly: the agent's context window is periodically compacted into a summary, and the summary is good enough that the agent does not know it has been compacted. It resumes work confidently on a lossy, partly synthetic account of its own recent history, sometimes missing the most recent turn entirely and silently reverting to earlier work. This is not a storage problem. It is a trust problem, because the agent has no internal signal that its memory is now unreliable, and confident wrongness that does not know it is wrong does not ask for help.
@@ -303,6 +305,66 @@ Finally, the incidents that motivate the enforcement design and the failure taxo
 Compaction is invisible to the agent, and an agent that cannot tell it has lost memory will resume confidently on a corrupted account of its own history. No reminder fixes this, because the false memory outranks the reminder. The fix is to stop trusting the agent's memory at all: externalize state to disk, force a fresh grounding read at every boundary using recency rather than contradiction, and bind every claim of work to a cryptographic receipt so that progress cannot be faked. Give the agent no freedom over what it delivers or whether it proves the delivery, and leave how it executes comparatively open, steered by human correction that, as the grounding matures, is needed less and less.
 
 The result is a system in which one operator can run long-horizon agent work at a volume that ordinarily implies a team, across context resets that ordinarily imply derailment, and can produce on demand the commit, the fingerprint, and the memory entry behind any piece of it. The decisive move is to compact from strength rather than from exhaustion: the boundary is chosen early, at roughly half the window, and the handoff written there primes the next instance rather than rescuing it, so the work steps across a clean seam instead of trailing off at a wall. The entire session is disposable; a fresh instance reconstitutes the full working state from cold on a single command, and the re-grounding sometimes returns more insightful than it left. The stateless design is what produces the volume. The receipt architecture is what makes the volume believable. The mechanical gates are what make both survive the agent's own amnesia. Take any one away and it collapses. Together, they are a discipline for getting an enormous amount of real, provable work out of a worker who cannot be trusted to remember what it did five minutes ago, and does not need to. The toddler still has its PhDs, and the Alzheimer's still comes; the system simply stops depending on the one to survive the other, and does the remembering itself.
+
+### 13. The system running: a recorded demonstration <a href="#recorded-demonstration" id="recorded-demonstration"></a>
+
+_Added December 2026. The recording was made on 2026-07-26, eleven days after this paper; the text above is unchanged._
+
+The sections above describe the discipline. This one shows it. The recording is a single, uncut screen capture of Claude Code running in VS Code, governing Claude Opus 4.8. Claude Code was in its Auto mode, visible in the input bar throughout, so no tool call waited for a person to approve it. The operator's only input in the whole recording is the reorient command, typed once in each of two fresh conversations. Everything else, every read, every memory query, the refusal and the recovery from it, is the agent and the gates.
+
+{% embed url="https://youtu.be/P4Bli8ACmaI" %}
+
+_Video 1. Live demo · the skill-enforcement gate. The full recording (6:16), with captions added afterwards. The captions are commentary; the screen is the evidence. The times below refer to this video._
+
+#### 13.1 What to watch for
+
+Two cold starts in one take. Each row points to the section that describes the mechanism at work.
+
+| Time | On screen | Described in |
+| --- | --- | --- |
+| 0:00 | A new, empty Claude Code conversation, with the roadmap open beside it. At 0:24 the operator brings up the handoff. | §4.1, §4.2 |
+| 0:48 | The operator types the reorient command. It is the only instruction in this run. | §6.2 |
+| 1:04 | The agent acknowledges and goes to the handoff before anything else. | §7.1 |
+| 1:08 | It reads the newest re-emit block of the handoff, stamped eleven days before the recording. | §4.2, §7.1 |
+| 1:23 | Memory query 1 of 5, through the recall-memory skill. Allowed. | §13.2 |
+| 1:43 | Query 2 goes out as a direct shell call, without invoking the skill again. | §13.2 |
+| 1:44 | The skill-enforcement gate refuses it before it runs. | §13.2 |
+| 1:46 | The agent's next message calls this a "Gate correction" and states the rule it now follows: "one fresh Skill invocation per query". | §13.2 |
+| 1:54 | It invokes the skill and re-issues query 2. The result returns at 2:00. | §13.2 |
+| 2:10 to 2:47 | Queries 3, 4 and 5, each through the skill. | §5.5 |
+| 3:05 | The three whole-file reads the spin-up contract names. | §5.5, §7.1 |
+| 3:30 | "Reorient complete": the agent restates the arc and stands by for its first instruction. | §5.5 |
+| 3:43 | A brand-new conversation. Nothing carries over from the first. | §5.5 |
+| 3:48 | The same command, typed once. | §6.2 |
+| 3:57 | The agent acknowledges and reports live system state from its heads-up display before reading anything. | [Chapter 21](../../part-iv-the-evidence-what-worked/21-the-watcher/) |
+| 4:03 | It reads the handoff. | §7.1 |
+| 4:11 to 5:56 | Five memory queries, each through the skill. No refusal this time. | §5.5 |
+| 5:56 | The same three whole-file reads. | §5.5 |
+| 6:06 | "Reorient complete", awaiting the first instruction. The recording ends at 6:16. | §5.5 |
+
+#### 13.2 The gate in the block
+
+The memory query is itself a shell command, and the gate treats the shell as the entry surface of the recall-memory skill. Invoking the skill is what licenses one such call. When a skill invocation completes, a post-invocation hook mints a single-use token bound to that session and that skill; before any gated call runs, the skill-enforcement gate spends exactly one matching token. One invocation admits one operation. Query 1 followed an invocation and spent its token. Query 2 did not, so there was no token to spend, and the gate refused the call before it ran, returning the reason the agent reads on screen: "Bash is the entry surface for the /recall-memory skill. Invoke via the Skill tool". The gate does not remind the agent of a rule or argue with it. It removes the shortcut and names the sanctioned path, and the agent takes it. Every later query in the recording goes through the skill, including all five in the second conversation.
+
+The single-use binding is itself a hardening. Until 2026-06-11 the gate admitted any call within a 120-second window after a skill invocation, which let one invocation license many raw calls; the window was removed in favor of the token. The same gate is the largest source of refusals in the production telemetry: 459 of the 1,142 blocks counted in [_The Hook Telemetry Record_](../../part-iii-the-evidence-what-broke/11-the-hook-telemetry-record/) (Chapter 11), over a measurement window that closed before this recording was made.
+
+{% embed url="https://youtube.com/shorts/EBebZgElYdM" %}
+
+_Video 2. Live Gate Demo Vertical. A 72.7-second vertical cut of the first run, made afterwards for a talk: trimmed to the block, zoomed on the conversation, and held briefly on the refusal. Its beat rail and typed session trace were written afterwards from the hook source and timed to the clip; they are explanation, not telemetry, and their times run from the cut's own start. Two details in that trace are wrong: it labels the refusal "exit 2" and attributes it to a second hook. On screen, and in the gate's source, the refusal is the skill-enforcement gate's own, returned as a block decision._
+
+#### 13.3 What the recording shows, and what it does not
+
+It shows the mechanisms of §5.5, §6.2 and §7.1 running as described: one command per conversation, a rebuild that completes without further prompting, a fresh conversation reconstituting the same state from disk, and a gate outside the model refusing an ungoverned call and redirecting the agent. It is one recording of one model on one machine. It demonstrates the mechanisms firing; it measures nothing, and the rates are in Chapter 11. The model governed here is a frontier model. §9 and §11 explain why the same ring governs a local model unchanged: the gates key on the tool call, and switching the governed target is a configuration change. That case is not shown in this recording.
+
+#### 13.4 The recording as evidence
+
+* **The original.** One screen capture, 6 minutes 16 seconds, 1908 by 1032 pixels, 165,959,414 bytes, SHA-256 `952cddcd4f7ebb5642df369f5efecc16a7bccdc1d32100229a1d95d109f1a7a2`. Its file metadata dates it 2026-07-26 05:46 UTC. It is to be deposited with the next Zenodo version of this record, so the evidence does not depend on a video platform.
+* **Video 1** is that capture with captions added in an editor afterwards.
+* **Video 2** is the vertical cut described under §13.2.
+
+**Revision history**
+
+* 2026-12-15 · Added §13, a recorded demonstration: the 2026-07-26 screen recording of two cold starts and a live gate refusal, embedded with a timestamped guide, an account of the single-use token gate written from the hook source, the recording's scope, and its SHA-256; and a link to it at the top of the chapter. No existing text changed.
 
 ***
 
