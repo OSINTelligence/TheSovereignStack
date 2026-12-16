@@ -76,6 +76,8 @@ _**Figure 2.** Where the gates refuse. Skill-routing (skill\_enforcement\_gate +
 
 Read as behavior rather than counts, the ledger tells a coherent story. The largest bar, skill\_enforcement\_gate at 459, is the model attempting a tool call outside the registered-skill allowlist, the mechanical form of "just this once." The second, write\_barrier at 239, is the model attempting to edit a sealed, protected, or enforcement-infrastructure file, including, by design, the gates that govern it. Together with bash\_skill\_intent\_check (130 attempts to accomplish a gated action by dropping to a raw shell command), these three hooks are the same refusal in three disguises: an agent under load reaching for the path of least resistance, and a deterministic layer that does not move. The long tail, ritual gates, read-before-edit gates, roadmap-coupling gates, is the rest of the operating discipline holding at lower frequency.
 
+One of these refusals was recorded as it happened. In [Chapter 4 §13](../../part-i-the-architecture/4-stateless-by-construction/README.md#recorded-demonstration), a single-take screen recording, the skill-enforcement gate refuses a memory query sent as a direct shell call, and the agent re-issues it through the skill.
+
 #### 4.2 Two streams from one instrument
 
 The same hook layer produces two functionally distinct data streams, and the record makes their relative scale vivid. The enforcement-and-context stream, the blocks, injects, and gate allows analyzed above, is the smaller of the two. The larger, at **roughly 82% of all fires (≈319,000 events)**, is the capture stream: recall\_query\_capture alone fired 297,305 times, 76% of the entire record on its own, logging 12.7 MB of query text and returning 1,466,946 vector hits, with the memory-rollup and topic-prefetch hooks (auto\_memory\_post\_tool and its siblings) adding roughly 21,700 more. This stream is the mechanism by which the sovereign training corpus grows: every retrieval the model makes against operational memory, every turn-end rollup, every captured sub-task, is harvested into the corpus that trains the next cycle.
@@ -101,6 +103,10 @@ The report states what it measured and no more. **Latency is not a gate-speed cl
 ### 7. Conclusion
 
 The [preliminary version of this report](../../appendices/appendix-h-hook-telemetry-preliminary-research-may-2026-the-predecessor-to-chapter-11.md) asked whether an austere, fail-open, un-switchable telemetry instrument wired into a production AI agent would show anything worth reading. Sixty-four days later the answer is 390,515 events, 1,142 of them the deterministic gates refusing an action a capable model tried to take, and nearly 1.5 million retrievals feeding the corpus that trains the next cycle. The gates fire. They fire continuously, they fire hardest exactly where an agent under load strains against its constraints, and they fire at no cost to the operator who reads rather than tends them. Deterministic governance at the tool-call boundary is not a proposal in this system; it is a measured, two-month, production fact, and this is its record.
+
+**Revision history**
+
+* 2026-12-16 · §4.1 gains a pointer to Chapter 4 §13, where one of these refusals is seen in a screen recording. No figure or claim changed.
 
 ***
 
