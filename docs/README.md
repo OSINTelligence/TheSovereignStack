@@ -17,7 +17,7 @@ description: >-
 
 **Read the map.** [**What is novel in this record**](what-is-novel-in-this-record.md) is the one-page summary: five headline claims, each with a sealed receipt, and every chapter's contribution linked. The fastest honest picture of what is here.
 
-**Or take the trail.** [**The quick-version trail**](the-why/the-quick-version.md) walks the whole record chapter by chapter in plain terms. Every stop pairs a few-minute video with a podcast-style audio deep dive, two hosts talking the chapter through the way a colleague would explain it over coffee, plus the chapter in a single image. You do not need to be a machine-learning engineer to follow any of it; the deep dives were made so the research is genuinely hearable, on a commute or a walk, and each stop links onward to the next. The written chapters remain the authoritative record; the trail is the accessible way through it.
+**Or take the trail.** [**The quick-version trail**](the-why/the-quick-version.md) walks the whole record chapter by chapter in plain terms. Every stop pairs a few-minute video with a podcast-style audio deep dive, two hosts talking the chapter through the way a colleague would explain it over coffee, plus the chapter in a single image. Each stop also carries chapter notes that set every technical point beside the same idea in plain language, and a short self-test. You do not need to be a machine-learning engineer to follow any of it; the deep dives were made so the research is genuinely hearable, on a commute or a walk, and each stop links onward to the next. The written chapters remain the authoritative record; the trail is the accessible way through it. To take in a whole Part at once, [The Stack in One View](the-stack-in-one-view/) gathers those notes Part by Part.
 
 ***
 
@@ -38,6 +38,8 @@ Three routes through the body of work, laid out in the [Reader's map](readers-ma
 * **The argument** starts at [Part I](part-i-the-architecture/), the architecture and the thesis.
 * **The method** starts at [Part II](part-ii-the-discipline/), how one operator holds it together.
 * **The evidence** starts at [Part III](part-iii-the-evidence-what-broke/), what broke, then [Part IV](part-iv-the-evidence-what-worked/), what worked.
+
+**For the reader who checks the receipts:** the sealed records are on [Evidence & seals](evidence-and-seals/), with [how to verify a seal](evidence-and-seals/verifying-a-seal.md) yourself; the published models are on [Hugging Face](https://huggingface.co/OSINTelligence); the sealing tool is open source as [MethodSeal](the-instrument-methodseal.md); and this site's source is on [GitHub](https://github.com/OSINTelligence/TheSovereignStack).
 
 ## License and citation
 
