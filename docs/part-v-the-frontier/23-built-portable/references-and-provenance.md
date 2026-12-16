@@ -1,5 +1,7 @@
 # References & provenance
 
+_Part of_ [_Chapter 23 · Built Portable_](./)_. The short version:_ [_the quick version_](the-quick-version.md)_._
+
 _Reference set at draft confidence; each citation is web-verified in the series reference-audit phase before release. No internal system identifiers appear in the body._
 
 **Robotics substrate:** ROS2 / Open Robotics (DDS-based middleware) · Brooks, R. A. (1986). "A robust layered control system for a mobile robot." _IEEE Journal of Robotics and Automation_ RA-2(1):14–23.

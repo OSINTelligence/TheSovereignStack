@@ -1,5 +1,7 @@
 # References & provenance
 
+_Part of_ [_Chapter 14 · Sovereign CTI-NER_](./)_. The short version:_ [_the quick version_](the-quick-version.md)_._
+
 ### References
 
 Aghaei, E., Jain, S., Arun, P., & Sambamoorthy, A. (2025). "SecureBERT 2.0: Advanced Language Model for Cybersecurity Intelligence." [arXiv:2510.00240](https://arxiv.org/abs/2510.00240) (Cisco AI; ModernBERT-based). Apache-2.0; current encoder-class CTI NER baseline.

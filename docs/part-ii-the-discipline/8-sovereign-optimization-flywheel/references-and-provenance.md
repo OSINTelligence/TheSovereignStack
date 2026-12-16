@@ -1,5 +1,7 @@
 # References & provenance
 
+_Part of_ [_Chapter 8 · Sovereign Optimization Flywheel_](./)_. The short version:_ [_the quick version_](the-quick-version.md)_._
+
 ### References
 
 **Systems + architecture:** Senge, P. M. (1990). _The Fifth Discipline._ Doubleday · Sterman, J. D. (2000). _Business Dynamics._ McGraw-Hill · Forrester, J. W. (1961). _Industrial Dynamics._ MIT Press · Hennessy, J. L., & Patterson, D. A. (2019). _Computer Architecture: A Quantitative Approach_ (6th ed.). Morgan Kaufmann.

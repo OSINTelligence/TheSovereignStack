@@ -1,5 +1,7 @@
 # References & provenance
 
+_Part of_ [_Chapter 19 · Watcher KL-Drift Floor_](./)_. The short version:_ [_the quick version_](the-quick-version.md)_._
+
 ### References
 
 \[1] Xiong, Y., & Xie, X. (2026). "OPLoRA: Orthogonal Projection LoRA Prevents Catastrophic Forgetting during Parameter-Efficient Fine-Tuning." _AAAI 2026_; [arXiv:2510.13003](https://arxiv.org/abs/2510.13003). Body-verified.

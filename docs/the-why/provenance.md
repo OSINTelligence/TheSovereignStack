@@ -1,5 +1,7 @@
 # Provenance
 
+_Part of_ [_The Why · The Case for the Gate_](./)_. The short version:_ [_the quick version_](the-quick-version.md)_._
+
 _The keystone argues entirely from evidence developed elsewhere in the series and adds no new experiment of its own. This page collects that in-series evidence base and carries the paper's method note, disclosure, and license._
 
 ### The evidence this paper rests on

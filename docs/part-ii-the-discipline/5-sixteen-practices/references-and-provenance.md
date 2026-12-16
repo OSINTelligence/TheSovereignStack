@@ -1,5 +1,7 @@
 # References & provenance
 
+_Part of_ [_Chapter 5 · Sixteen Practices_](./)_. The short version:_ [_the quick version_](the-quick-version.md)_._
+
 ### References
 
 Mei, L., et al. (2025). "A Survey of Context Engineering for Large Language Models." [arXiv:2507.13334](https://arxiv.org/abs/2507.13334) · Amershi, S., et al. (2019). "Guidelines for Human-AI Interaction." _CHI 2019_ · a16z (2019). "The Empty Promise of Data Moats" · Bai, Y., et al. (2022). "Constitutional AI." [arXiv:2212.08073](https://arxiv.org/abs/2212.08073) · Baker, M. (2016). "1,500 scientists lift the lid on reproducibility." _Nature_ 533 · Bengio, Y., et al. (2009). "Curriculum Learning." _ICML 2009_ · Chambers, C. D. (2013). "Registered Reports." _Cortex_ 49(3) · Clark, L., et al. (2019). "What Makes a Good Conversation?" _CHI 2019_ · Deng, G., et al. (2024). "AI Runtime Infrastructure." [arXiv:2603.00495](https://arxiv.org/abs/2603.00495) · Dettmers, T., et al. (2023). "QLoRA." _NeurIPS 2023_ · Dietterich, T. G. (2000). "Ensemble Methods in Machine Learning." _MCS 2000_ · Du, Y., et al. (2023). "Improving Factuality and Reasoning through Multiagent Debate." [arXiv:2305.14325](https://arxiv.org/abs/2305.14325).

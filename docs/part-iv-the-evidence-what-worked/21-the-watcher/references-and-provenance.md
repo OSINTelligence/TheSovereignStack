@@ -1,5 +1,7 @@
 # References & provenance
 
+_Part of_ [_Chapter 21 · The Watcher_](./)_. The short version:_ [_the quick version_](the-quick-version.md)_._
+
 ### References & provenance
 
 _Reference set at first-draft confidence; the full list is web-verified in the series reference-audit phase before release (the program's standing anti-hallucination discipline). No internal system identifiers appear in the body._

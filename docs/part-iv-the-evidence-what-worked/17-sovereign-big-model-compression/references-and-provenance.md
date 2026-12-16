@@ -1,5 +1,7 @@
 # References & provenance
 
+_Part of_ [_Chapter 17 · Sovereign Big-Model Compression_](./)_. The short version:_ [_the quick version_](the-quick-version.md)_._
+
 ### References
 
 Lasby, M., Lazarevich, I., Sinnadurai, N., Lie, S., Ioannou, Y., & Thangarasa, V. (2025). "REAP the Experts: Why Pruning Prevails for One-Shot MoE Compression." [arXiv:2510.13999](https://arxiv.org/abs/2510.13999) (Cerebras Systems; University of Calgary).

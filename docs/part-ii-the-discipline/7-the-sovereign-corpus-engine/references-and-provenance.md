@@ -1,5 +1,7 @@
 # References & provenance
 
+_Part of_ [_Chapter 7 · The Sovereign Corpus Engine_](./)_. The short version:_ [_the quick version_](the-quick-version.md)_._
+
 ### References
 
 _Reference set web-verified in the series reference-audit phase (2026-07-27): all six external citations confirmed against primary sources, zero fixes required (the program's standing anti-hallucination discipline). No internal system identifiers appear in the body._

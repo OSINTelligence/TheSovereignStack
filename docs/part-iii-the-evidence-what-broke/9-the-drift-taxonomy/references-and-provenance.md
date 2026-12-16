@@ -1,5 +1,7 @@
 # References & provenance
 
+_Part of_ [_Chapter 9 · The Drift Taxonomy_](./)_. The short version:_ [_the quick version_](the-quick-version.md)_._
+
 ### References & provenance
 
 **Provenance.** This chapter is a primary field record. Every incident in it was observed on the author’s own production stack, and the evidence is the dated record of those incidents rather than the published literature, so the chapter cites no external work. That is a property of the material, not an omission: the nine classes were admitted only when a real incident forced each one, and nothing here is inherited from a source that could be cited instead. No internal file, path, or hash identifiers appear in the body.

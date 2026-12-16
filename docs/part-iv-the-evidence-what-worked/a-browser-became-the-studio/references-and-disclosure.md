@@ -7,6 +7,8 @@ description: >-
 
 # References & disclosure
 
+_Part of_ [_Interlude · A Browser Became the Studio_](./)_. The short version:_ [_the quick version_](the-quick-version.md)_._
+
 _Web-platform specifications are cited with their status as of this writing; the platform depends on the feature, not on any particular maturity stage. No internal system identifiers appear anywhere in this paper._
 
 **Unidirectional-state / reducer pattern.**

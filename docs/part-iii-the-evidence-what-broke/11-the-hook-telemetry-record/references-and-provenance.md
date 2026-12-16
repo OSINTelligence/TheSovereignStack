@@ -1,5 +1,7 @@
 # References & provenance
 
+_Part of_ [_Chapter 11 · The Hook Telemetry Record_](./)_. The short version:_ [_the quick version_](the-quick-version.md)_._
+
 ### References & provenance
 
 **Companion papers (this series):** [_The Sovereign Triad: An Architectural Ethics for Self-Improving AI Systems_](../../part-i-the-architecture/1-the-sovereign-triad/) (Chapter 1; the FC-1/FC-2/FC-3 allocation this record's blocks substantiate) · [_Stateless by Construction_](../../part-i-the-architecture/4-stateless-by-construction/) (Chapter 4; the on-disk-state and grounding-gate discipline the hooks enforce) · [_The Drift Taxonomy_](../9-the-drift-taxonomy/) (Chapter 9; the failure classes the gates were built to catch) · [_The Public Case Record_](../12-the-public-case-record/) (Chapter 12; the external-evidence counterpart, the same claim measured on other organizations' systems).

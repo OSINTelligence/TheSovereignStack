@@ -1,5 +1,7 @@
 # References & provenance
 
+_Part of_ [_Chapter 3 · Sovereign Safety Architecture_](./)_. The short version:_ [_the quick version_](the-quick-version.md)_._
+
 ### References
 
 **Defense-in-depth:** Saltzer & Schroeder (1975). "The Protection of Information in Computer Systems." _Proc. IEEE_ 63(9) · Schneier (2000). _Secrets and Lies._ Wiley · Reason (1990). _Human Error._ Cambridge UP · Perrow (1984). _Normal Accidents._ Princeton UP.

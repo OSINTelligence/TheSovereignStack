@@ -1,5 +1,7 @@
 # References & provenance
 
+_Part of_ [_Chapter 24 · The Weaver Paradigm_](./)_. The short version:_ [_the quick version_](the-quick-version.md)_._
+
 ### References
 
 **Microkernel + OS infrastructure:** Klein, G., et al. (2009). "[seL4: Formal Verification of an OS Kernel](https://doi.org/10.1145/1629575.1629596)." _SOSP 2009_ · Linux 6.12 sched\_ext (2024; [LWN #922405](https://lwn.net/Articles/922405/)) · Rust-for-Linux permanent status (Kernel Maintainer Summit, 2025) · Godoy et al. (2025). "Mojo: MLIR-Based Performance-Portable HPC Science Kernels on GPUs for the Python Ecosystem." _SC '25 Workshops_; [arXiv:2509.21039](https://arxiv.org/abs/2509.21039) (Mojo/MLIR designed by Lattner; this is the peer-reviewed anchor) · Sidero Labs Talos Linux · Microsoft Secure Boot 2011-CA expiry playbook (2026) · aya pure-Rust eBPF (2026).
