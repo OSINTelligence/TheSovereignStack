@@ -154,4 +154,4 @@ _The Sovereign Stack · Built Portable · Chapter 23 · Part V · v1.0.1 · Lice
 
 **Citation (preferred):** Kistner, J. (2026). _Built Portable: from Filesystem IPC to a Robotics Substrate Without an Architecture Rewrite_ (v1.0.1). Chapter 23 in _The Sovereign Stack: Architecture, Discipline, and Evidence from One Desk_ (Record v1.1.0). Zenodo. [https://doi.org/10.5281/zenodo.22316161](https://doi.org/10.5281/zenodo.22316161). To cite all versions, use the concept DOI [10.5281/zenodo.22316158](https://doi.org/10.5281/zenodo.22316158), which always resolves to the latest record.
 
-_References and provenance for this chapter live on its sub-page: References & provenance._
+_References and provenance for this chapter live on its sub-page:_ [_References & provenance_](references-and-provenance.md)_._

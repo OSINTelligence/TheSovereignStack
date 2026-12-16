@@ -4,7 +4,7 @@ Every results chapter in the monograph traces to pre-registered, sealed experime
 
 Pointers to the sealed artifacts, hash manifests, and the assembled monograph of record (OSF, with DOI) land here as they ship.
 
-_The sealing discipline itself is open source: the MethodSeal package (skill, enforcement hook, sealing routine, and independent verifier) is free to download and use._
+_The sealing discipline itself is open source:_ [_the MethodSeal package_](../the-instrument-methodseal.md) _(skill, enforcement hook, sealing routine, and independent verifier) is free to download and use._
 
 ***
 
@@ -12,22 +12,22 @@ _The sealing discipline itself is open source: the MethodSeal package (skill, en
 
 **The sealed experiments,** each reproduced with its frozen pre-registration or report of record and its self-hash:
 
-[**Pruned-122B Quality Gate (D7)**](pruned-122b-quality-gate-d7.md) · Behind Chapter 17. A pruned 122B mixture-of-experts, pre-registered before the run, PASS on all three hypotheses.
+[**Pruned-122B Quality Gate (D7)**](pruned-122b-quality-gate-d7.md) · Behind [Chapter 17](../part-iv-the-evidence-what-worked/17-sovereign-big-model-compression/). A pruned 122B mixture-of-experts, pre-registered before the run, PASS on all three hypotheses.
 
-[**35B Prune Experiment (P3, mismatch control)**](35b-prune-experiment-p3-mismatch-control.md) · Behind Chapter 16. A pre-registered 35B expert-prune that returned a composite FAIL and became the mismatch control.
+[**35B Prune Experiment (P3, mismatch control)**](35b-prune-experiment-p3-mismatch-control.md) · Behind [Chapter 16](../part-iv-the-evidence-what-worked/16-sovereign-domain-pruning/). A pre-registered 35B expert-prune that returned a composite FAIL and became the mismatch control.
 
 [**Matched-Corpus Compression Chain (D6)**](matched-corpus-compression-chain-d6.md) · The matched-corpus arm that answers the 35B mismatch control: the same chain with the sovereign corpus at every layer, a composite FAIL by reframe rather than by data.
 
-[**Self-Distillation Pilot (P7)**](self-distillation-pilot-p7.md) · Behind Chapter 18. A thesis falsified on its primary gate that left a stronger survivor finding, and the run whose irreproducible hash created this record's reproduce-don't-recompute rule.
+[**Self-Distillation Pilot (P7)**](self-distillation-pilot-p7.md) · Behind [Chapter 18](../part-iv-the-evidence-what-worked/18-corpus-sovereign-self-distillation/). A thesis falsified on its primary gate that left a stronger survivor finding, and the run whose irreproducible hash created this record's reproduce-don't-recompute rule.
 
-[**APEX Imatrix Calibration (P5)**](apex-imatrix-calibration-p5.md) · Behind Chapter 15. Sovereign-imatrix quantization that made the 35B Architect smaller, faster, and quality-indistinguishable from its baseline, all four validation gates green.
+[**APEX Imatrix Calibration (P5)**](apex-imatrix-calibration-p5.md) · Behind [Chapter 15](../part-iv-the-evidence-what-worked/15-sovereign-imatrix-calibration/). Sovereign-imatrix quantization that made the 35B Architect smaller, faster, and quality-indistinguishable from its baseline, all four validation gates green.
 
-[**IOC Classifier Micro-Agent (P4)**](ioc-classifier-micro-agent-p4.md) · Behind Chapter 13. The first sovereign in-weights micro-agent, a 0.8B LoRA IOC classifier that beat a prompted 2B baseline 100 percent to 22 percent on a held-out probe.
+[**IOC Classifier Micro-Agent (P4)**](ioc-classifier-micro-agent-p4.md) · Behind [Chapter 13](../part-iv-the-evidence-what-worked/13-sovereign-ioc-classifier/). The first sovereign in-weights micro-agent, a 0.8B LoRA IOC classifier that beat a prompted 2B baseline 100 percent to 22 percent on a held-out probe.
 
-[**CTI-NER A/B (P6)**](cti-ner-a-b-p6.md) · Behind Chapter 14. A sovereign 0.8B CTI-NER LoRA that beat the 9B orchestrator 2.79x on relaxed entity-F1 at 11x smaller, trained with no external teacher.
+[**CTI-NER A/B (P6)**](cti-ner-a-b-p6.md) · Behind [Chapter 14](../part-iv-the-evidence-what-worked/14-sovereign-cti-ner/). A sovereign 0.8B CTI-NER LoRA that beat the 9B orchestrator 2.79x on relaxed entity-F1 at 11x smaller, trained with no external teacher.
 
-[**Watcher L4 Cascade Classifier (cycle22)**](watcher-l4-cascade-classifier-cycle22.md) · Behind Chapter 19. A pre-registered sovereign 2B LoRA replacing a rule-fallback path, carried by an H1-H6 hypothesis battery.
+[**Watcher L4 Cascade Classifier (cycle22)**](watcher-l4-cascade-classifier-cycle22.md) · Behind [Chapter 19](../part-iv-the-evidence-what-worked/19-watcher-kl-drift-floor/). A pre-registered sovereign 2B LoRA replacing a rule-fallback path, carried by an H1-H6 hypothesis battery.
 
 [**Watcher Gen-2 Literal-Statement Classifier (cycle25)**](watcher-gen-2-literal-statement-classifier-cycle25.md) · The pre-registered Watcher retrain that replaced class-ID output with a literal operator-voice infraction statement, tested on a labeled-negative specificity battery.
 
-[**mRoPE Serving-Path RCA (P7.5 / P7.6)**](mrope-serving-path-rca-p7.5-p7.6.md) · Behind Chapter 20. A Blackwell-CUDA hypothesis falsified by a Windows crash log, the real defect isolated to llama.cpp core and fixed by an upstream cherry-pick.
+[**mRoPE Serving-Path RCA (P7.5 / P7.6)**](mrope-serving-path-rca-p7.5-p7.6.md) · Behind [Chapter 20](../part-iv-the-evidence-what-worked/20-mrope-serving-path-rca/). A Blackwell-CUDA hypothesis falsified by a Windows crash log, the real defect isolated to llama.cpp core and fixed by an upstream cherry-pick.

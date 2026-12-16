@@ -196,4 +196,4 @@ _The Sovereign Stack · Sovereign Big-Model Compression · Chapter 17 · Part IV
 
 **Citation (preferred):** Kistner, J. (2026). _Sovereign Big-Model Compression: Porting One-Shot Expert Pruning onto a 122B Mixture-of-Experts and Serving It, Trainable, on a Single Consumer GPU_ (v1.0.1). Chapter 17 in _The Sovereign Stack: Architecture, Discipline, and Evidence from One Desk_ (Record v1.1.0). Zenodo. [https://doi.org/10.5281/zenodo.22316161](https://doi.org/10.5281/zenodo.22316161). To cite all versions, use the concept DOI [10.5281/zenodo.22316158](https://doi.org/10.5281/zenodo.22316158), which always resolves to the latest record.
 
-_The reference list and provenance follow as a sub-page of this chapter._
+[_The reference list and provenance_](references-and-provenance.md) _follow as a sub-page of this chapter._

@@ -24,7 +24,7 @@ _Chapter 11 · Part III: What Broke · Field record · v1.0.0_
 
 ### 1. Abstract
 
-The first version of this report, sealed in early May 2026, described a telemetry instrument that had just been wired into a production AI coding agent and asked what it might show. This version answers the question with data. Over the sixty-four days from 2026-05-11 to 2026-07-15, a single set of deterministic enforcement hooks recorded **390,515 governance events** across 146 distinct sessions on one operator's sovereign AI operating system, running on consumer hardware. This report is the analysis of that record.
+The [first version of this report](../../appendices/appendix-h-hook-telemetry-preliminary-research-may-2026-the-predecessor-to-chapter-11.md), sealed in early May 2026, described a telemetry instrument that had just been wired into a production AI coding agent and asked what it might show. This version answers the question with data. Over the sixty-four days from 2026-05-11 to 2026-07-15, a single set of deterministic enforcement hooks recorded **390,515 governance events** across 146 distinct sessions on one operator's sovereign AI operating system, running on consumer hardware. This report is the analysis of that record.
 
 The instrument is deliberately austere: one function, log\_fire(), appends a single JSON line per hook invocation to a daily file, fails open on every error, adds sub-millisecond overhead, and has no off-switch: the operator's only brake is to delete the file. It does not decide; it records what the deterministic gates decided. That austerity is the point: the same discipline the governed system runs under (mechanical, inspectable, un-negotiable) governs the record of its own governance.
 
@@ -98,7 +98,7 @@ The report states what it measured and no more. **Latency is not a gate-speed cl
 
 ### 7. Conclusion
 
-The preliminary version of this report asked whether an austere, fail-open, un-switchable telemetry instrument wired into a production AI agent would show anything worth reading. Sixty-four days later the answer is 390,515 events, 1,142 of them the deterministic gates refusing an action a capable model tried to take, and nearly 1.5 million retrievals feeding the corpus that trains the next cycle. The gates fire. They fire continuously, they fire hardest exactly where an agent under load strains against its constraints, and they fire at no cost to the operator who reads rather than tends them. Deterministic governance at the tool-call boundary is not a proposal in this system; it is a measured, two-month, production fact, and this is its record.
+The [preliminary version of this report](../../appendices/appendix-h-hook-telemetry-preliminary-research-may-2026-the-predecessor-to-chapter-11.md) asked whether an austere, fail-open, un-switchable telemetry instrument wired into a production AI agent would show anything worth reading. Sixty-four days later the answer is 390,515 events, 1,142 of them the deterministic gates refusing an action a capable model tried to take, and nearly 1.5 million retrievals feeding the corpus that trains the next cycle. The gates fire. They fire continuously, they fire hardest exactly where an agent under load strains against its constraints, and they fire at no cost to the operator who reads rather than tends them. Deterministic governance at the tool-call boundary is not a proposal in this system; it is a measured, two-month, production fact, and this is its record.
 
 ***
 
@@ -106,4 +106,4 @@ _The Sovereign Stack · The Hook Telemetry Record · Chapter 11 · Part III · v
 
 **Citation (preferred):** Kistner, J. (2026). _The Hook Telemetry Record: Sixty-Four Days of Deterministic AI Governance in Production_ (v1.0.0). Chapter 11 in _The Sovereign Stack: Architecture, Discipline, and Evidence from One Desk_ (Record v1.1.0). Zenodo. [https://doi.org/10.5281/zenodo.22316161](https://doi.org/10.5281/zenodo.22316161). To cite all versions, use the concept DOI [10.5281/zenodo.22316158](https://doi.org/10.5281/zenodo.22316158), which always resolves to the latest record. Cited in-series by title.
 
-_The reference list and provenance follow as a sub-page of this chapter._
+[_The reference list and provenance_](references-and-provenance.md) _follow as a sub-page of this chapter._

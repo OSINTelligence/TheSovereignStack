@@ -6,11 +6,11 @@ description: >-
 
 # Appendix A · The cascade catalogue (raw)
 
-> **What this is.** The raw operational artifact behind Chapter 9, The Drift Taxonomy: the failure-class index as it actually lives on the operator's machines, reproduced in full. This is the working file the agents themselves read and append to, not a cleaned summary of it. The incident rows, the falsification surfaces, the spontaneous-admission metric, and the cross-machine pointers are all as-written at the moment of capture (v1.1, 2026-05-03, migrated to the OS-INTelligence workstation 2026-05-10).
+> **What this is.** The raw operational artifact behind [Chapter 9](../part-iii-the-evidence-what-broke/9-the-drift-taxonomy/), The Drift Taxonomy: the failure-class index as it actually lives on the operator's machines, reproduced in full. This is the working file the agents themselves read and append to, not a cleaned summary of it. The incident rows, the falsification surfaces, the spontaneous-admission metric, and the cross-machine pointers are all as-written at the moment of capture (v1.1, 2026-05-03, migrated to the OS-INTelligence workstation 2026-05-10).
 >
 > **Editorial note.** Reproduced verbatim as an exhibit, including its original punctuation and its internal filesystem paths. Two mechanical accommodations for the web: local hyperlinks are unwrapped to plain text (their targets are filesystem paths on the operator's machines, not web URLs), and heading levels are shifted to fit this site's hierarchy. Nothing else is altered. The em-dashes are the artifact's own; the monograph's authored chapters do not use them, and this page is quoted evidence, not authored prose.
 >
-> **Where it sits in the record.** Chapter 9 (The Drift Taxonomy) is the scholarly treatment: the nine classes, the softening cascade, the admission-rate arc. This appendix is the substrate that treatment was distilled from, one tier closer to the machines. Chapter 5 (Sixteen Practices) documents the discipline that produced it; Chapters 10 and 11 carry the natural experiment and the telemetry corpus it feeds.
+> **Where it sits in the record.** Chapter 9 (The Drift Taxonomy) is the scholarly treatment: the nine classes, the softening cascade, the admission-rate arc. This appendix is the substrate that treatment was distilled from, one tier closer to the machines. [Chapter 5](../part-ii-the-discipline/5-sixteen-practices/) (Sixteen Practices) documents the discipline that produced it; Chapters 10 and 11 carry the natural experiment and the telemetry corpus it feeds.
 
 ***
 

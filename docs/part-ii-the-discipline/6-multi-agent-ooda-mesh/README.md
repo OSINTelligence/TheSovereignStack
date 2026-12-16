@@ -152,4 +152,4 @@ _The Sovereign Stack · Multi-Agent OODA Mesh · Chapter 6 · Part II · v1.0.0 
 
 **Citation (preferred):** Kistner, J. (2026). _Multi-Agent OODA Mesh with Human-as-Routing-Layer: A Formalization and Gap-Analysis of a Solo-Operator Parallel-AI Architecture_ (v1.0.0). Chapter 6 in _The Sovereign Stack: Architecture, Discipline, and Evidence from One Desk_ (Record v1.1.0). Zenodo. [https://doi.org/10.5281/zenodo.22316161](https://doi.org/10.5281/zenodo.22316161). To cite all versions, use the concept DOI [10.5281/zenodo.22316158](https://doi.org/10.5281/zenodo.22316158), which always resolves to the latest record. Cited in-series by title.
 
-_The reference list and provenance follow as a sub-page of this chapter._
+[_The reference list and provenance_](references-and-provenance.md) _follow as a sub-page of this chapter._
