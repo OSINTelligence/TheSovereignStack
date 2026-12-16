@@ -20,6 +20,10 @@ _Chapter 21 · Part IV: What Worked · Living · Gen-3 in progress · v1.0.0_
 >
 > **Deepest water.** §6, phantom tools as a genuinely under-described governance channel (tool-schema surface as a different attention register than the system prompt, with the canary-trap adherence-measurement variant); §9 and Table 1, the second-generation verdict where restraint is ACCEPTED and usable precision REJECTED at near-lossless fidelity, the six-round negative that is the paper's load-bearing result; and §11, the exact Governor parallel (the Watcher is to the operator's steering what the planned Sentinel is to the operator's verification, function migrated first, substrate second).
 
+> **The quick version.** A few minutes instead of the full paper: a short video, an audio deep dive, the whole paper in one image, chapter notes that set each technical point beside the same idea in plain language, and a self-test. [Open the quick version](the-quick-version.md).
+>
+> **The evidence.** The record behind this chapter, reproduced in full: [Watcher Gen-2 Literal-Statement Classifier (cycle25)](../../evidence-and-seals/watcher-gen-2-literal-statement-classifier-cycle25.md).
+
 ### 1. Abstract
 
 By the time a governance stack has mechanized everything it can, one function is left standing in the human: the small, in-stream correction an operator makes while a capable model is running, the two-word "query first," the "you're off the canonical path," the light touch that catches a drift before it becomes a failure. It is the last human-resident function in the loop, and it is the one this paper is about. The Watcher is the attempt to learn that correction reflex and deliver it mechanically, making it, for a frontier coding agent, the exact analogue of what the External Governor is for a self-improving local model: the out-of-loop judgment that currently lives in the operator, migrating onto a substrate the operator does not have to be.

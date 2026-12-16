@@ -22,6 +22,8 @@ _Chapter 11 · Part III: What Broke · Field record · v1.0.0_
 >
 > **Deepest water.** §4.1, the block ledger and Figure 2, where the fourteen-hook refusal distribution resolves to skill-routing plus write-protection at 72%; §4.2, the two streams from one instrument, the enforcement stream that carries the safety claim separated in-schema from the capture stream (297,305 retrievals, \~1.5M vector hits) that compounds the corpus, so neither number contaminates the other; and the honest limit of §6, that this is one operator on one machine and that the multi-second mean latency is the capture stream, never a gate-speed claim, the gates themselves decide in sub-millisecond string, path, and hash checks.
 
+> **The quick version.** A few minutes instead of the full paper: a short video, an audio deep dive, the whole paper in one image, chapter notes that set each technical point beside the same idea in plain language, and a self-test. [Open the quick version](the-quick-version.md).
+
 ### 1. Abstract
 
 The [first version of this report](../../appendices/appendix-h-hook-telemetry-preliminary-research-may-2026-the-predecessor-to-chapter-11.md), sealed in early May 2026, described a telemetry instrument that had just been wired into a production AI coding agent and asked what it might show. This version answers the question with data. Over the sixty-four days from 2026-05-11 to 2026-07-15, a single set of deterministic enforcement hooks recorded **390,515 governance events** across 146 distinct sessions on one operator's sovereign AI operating system, running on consumer hardware. This report is the analysis of that record.

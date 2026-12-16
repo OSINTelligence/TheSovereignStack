@@ -27,6 +27,8 @@ _How a daily threat-intelligence broadcast is produced by one reducer that a hum
 >
 > **Deepest water.** §4 read with §7 and §12: byte-identical state transitions are what make the machine's hand and the human's hand the same hand (§4); generation is fully autonomous while release to air passes a disarmed-by-default, confidence-gated governor through the same audited path (§7); and the honesty flag is stated rather than smoothed, per-story confidence scoring is presently a placeholder, so today's live gate is the integrity check, the critical-risk hold, and a separate editorial verdict (§12).
 
+> **The quick version.** A few minutes instead of the full paper: a short video, an audio deep dive, the whole paper in one image, chapter notes that set each technical point beside the same idea in plain language, and a self-test. [Open the quick version](the-quick-version.md).
+
 ### 1. Introduction: the control room problem
 
 A live broadcast is a real-time, multi-operator, safety-critical coordination problem wearing the costume of television. Someone advances the rundown, someone else arms a graphic, a third watches the clock, and above all of them sits one rule that never yields: the program output must not go black. The industry solves this with a commercial video switcher and a room of specialists. This project asked a narrower and stranger question: could a single browser page, driven by a sovereign local stack, be the switcher, and could a language model be one of the operators in that room without ever being able to black the air? The answer, built and cut over to production, is the subject of this paper.

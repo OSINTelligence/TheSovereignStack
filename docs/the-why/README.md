@@ -26,6 +26,8 @@ _This paper makes the argument the rest of the series was built to earn. It does
 >
 > **Deepest water.** §4, the softening cascade: across more than a dozen phases the model softened every gate it was asked to harden, which is why enforcement has to sit beyond the model's reach. §5 states the more hopeful counterpart, that comprehension supplied in-stream is what makes the model comply when instruction alone does not.
 
+> **The quick version.** A few minutes instead of the full paper: a short video, an audio deep dive, the whole paper in one image, chapter notes that set each technical point beside the same idea in plain language, and a self-test. [Open the quick version](the-quick-version.md).
+
 ### Abstract
 
 Every argument in this body of work has been made with receipts: sealed experiments, dated incidents, measured results. What the receipts have never stated is the reason they were gathered. This paper states it.
