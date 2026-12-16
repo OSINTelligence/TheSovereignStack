@@ -88,3 +88,17 @@ Fear built the gates. Watching the window close is what taught the author why it
 **Method note:** no new experiment; a position arrived at through the building, set down as the companion to the first half.
 
 **Series placement:** The Why, Part II. A child of the keystone, before Part I. The second of two halves.
+
+***
+
+**Funding and competing interests:** This record is independent and self-funded. The author's company, OSINTelligence LLC, develops and sells products built on the systems described here.
+
+**License:** CC BY 4.0 (text). All referenced code artifacts are MIT licensed unless otherwise noted.
+
+**Corresponding author:** Jamey Kistner, [jamey.kistner@osintelligence.io](mailto:jamey.kistner@osintelligence.io), OSINTelligence LLC (Columbus, OH).
+
+A human author (Jamey Kistner) directed and is responsible for this work; AI systems were used as drafting and research tools under human direction and review.
+
+***
+
+_The Sovereign Stack · The Closing Window · The Why, Part II · Keystone · v1.0.0 · License CC BY 4.0 · © Jamey Kistner, OSINTelligence LLC_
