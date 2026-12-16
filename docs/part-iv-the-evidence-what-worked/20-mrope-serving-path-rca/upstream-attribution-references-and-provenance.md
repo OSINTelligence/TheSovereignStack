@@ -1,5 +1,7 @@
 # Upstream attribution, references & provenance
 
+_Part of_ [_Chapter 20 · mRoPE Serving-Path RCA_](./)_. The short version:_ [_the quick version_](the-quick-version.md)_._
+
 ### Upstream attribution
 
 Every fix composed in this paper originates with a named member of the llama.cpp community, not with the present author. The author's contribution is the falsification isolation, the composition onto a pinned build, the attribution bundle, and the 2,004-row production validation, _not_ the fixes themselves. Readers are encouraged to open the sources and confirm the credit directly:

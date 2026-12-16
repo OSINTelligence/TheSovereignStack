@@ -1,5 +1,7 @@
 # Appendix A · Prior art, references & provenance
 
+_Part of_ [_Chapter 1 · The Sovereign Triad_](./)_. The short version:_ [_the quick version_](the-quick-version.md)_._
+
 ### Appendix A. Background and Prior Art: full treatment
 
 This appendix establishes the eleven peer-reviewed literatures the Triad inherits from, organized by architectural function. Section §6.1 returns to the convergence-not-novelty positioning as synthesis; this appendix establishes the substrate on which §4 and §5 rest.

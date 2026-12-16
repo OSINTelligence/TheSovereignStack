@@ -1,5 +1,7 @@
 # References & provenance
 
+_Part of_ [_Chapter 13 · Sovereign IOC Classifier_](./)_. The short version:_ [_the quick version_](the-quick-version.md)_._
+
 ### References
 
 **PEFT + tooling:** Hu, E. J., et al. (2021). "LoRA: Low-Rank Adaptation of Large Language Models." [arXiv:2106.09685](https://arxiv.org/abs/2106.09685) · Dettmers, T., et al. (2023). "QLoRA: Efficient Finetuning of Quantized LLMs." _NeurIPS 2023_; [arXiv:2305.14314](https://arxiv.org/abs/2305.14314) · Zhou, C., et al. (2023). "LIMA: Less Is More for Alignment." [arXiv:2305.11206](https://arxiv.org/abs/2305.11206) · Wolf, T., et al. (2020). "Transformers." [arXiv:1910.03771](https://arxiv.org/abs/1910.03771) · Lhoest, Q., et al. (2021). "Datasets." [arXiv:2109.02846](https://arxiv.org/abs/2109.02846) · Unsloth AI (2024–2026). FastModel · Loshchilov, I., & Hutter, F. (2017). AdamW ([arXiv:1711.05101](https://arxiv.org/abs/1711.05101)) + SGDR cosine schedule ([arXiv:1608.03983](https://arxiv.org/abs/1608.03983)).

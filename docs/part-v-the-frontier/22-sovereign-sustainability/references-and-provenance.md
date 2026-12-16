@@ -1,5 +1,7 @@
 # References & provenance
 
+_Part of_ [_Chapter 22 · Sovereign Sustainability_](./)_. The short version:_ [_the quick version_](the-quick-version.md)_._
+
 ### References
 
 **Power, grid, carbon:** IEA (2024–2025). _Energy and AI: Energy Demand from AI._ · Nature (2025). "Data centres will use twice as much energy by 2030 – driven by AI." [d41586-025-01113-z](https://www.nature.com/articles/d41586-025-01113-z) · _Electricity Demand and Grid Impacts of AI Data Centers_ (2025). [arXiv:2509.07218](https://arxiv.org/abs/2509.07218) · IEEE Spectrum (2024). "Will Energy-Hungry AI Create a Baseload Power Demand Boom?" [DOI 10.1109/MSPEC.2024.10630483](https://doi.org/10.1109/MSPEC.2024.10630483) · de Vries, A. (2023). "The growing energy footprint of artificial intelligence." _Joule_ 7(10):2191–2194 · Patterson, D., et al. (2021). "Carbon Emissions and Large Neural Network Training." [arXiv:2104.10350](https://arxiv.org/abs/2104.10350) · Gupta, U., et al. (2022). "Chasing carbon: The elusive environmental footprint of computing." _IEEE Micro_ 42(4):37–44.

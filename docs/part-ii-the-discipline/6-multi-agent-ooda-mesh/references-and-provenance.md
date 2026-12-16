@@ -1,5 +1,7 @@
 # References & provenance
 
+_Part of_ [_Chapter 6 · Multi-Agent OODA Mesh_](./)_. The short version:_ [_the quick version_](the-quick-version.md)_._
+
 ### References
 
 **OODA:** Boyd, J. R. (1976). _Destruction and Creation_; (1987). _A Discourse on Winning and Losing_ · Osinga, F. P. B. (2007). _Science, Strategy and War._ Routledge · Johnson, J. (2022). "Automating the OODA Loop in the Age of Intelligent Machines." _Defence Studies_ 22(2):241–260 · Air Power Journal (2024). "Reshaping Air Power Doctrines: Creating AI-Enabled Super-OODA Loops." · Hoffman, R., et al. (2024). Cognitive-systems-engineering review (substrate-fold).

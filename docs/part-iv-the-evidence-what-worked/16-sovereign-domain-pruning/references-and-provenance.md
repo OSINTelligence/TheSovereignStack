@@ -1,5 +1,7 @@
 # References & provenance
 
+_Part of_ [_Chapter 16 · Sovereign Domain Pruning_](./)_. The short version:_ [_the quick version_](the-quick-version.md)_._
+
 ### References
 
 Bean, et al. (2025). Construct-validity analysis for LLM benchmarks. _NeurIPS 2025 Datasets & Benchmarks._ [arXiv:2511.04703](https://arxiv.org/abs/2511.04703).

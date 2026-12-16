@@ -1,5 +1,7 @@
 # Appendices, references & provenance
 
+_Part of_ [_Chapter 4 · Stateless by Construction_](./)_. The short version:_ [_the quick version_](the-quick-version.md)_._
+
 ### Appendix A: Glossary of mechanisms
 
 * **Roadmap.** On-disk phase table that is the authoritative state of the work; markers transition pending → open → sealed; seal footers carry the receipt.

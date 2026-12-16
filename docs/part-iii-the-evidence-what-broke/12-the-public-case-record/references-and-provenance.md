@@ -1,5 +1,7 @@
 # References & provenance
 
+_Part of_ [_Chapter 12 · The Public Case Record_](./)_. The short version:_ [_the quick version_](the-quick-version.md)_._
+
 ### References & provenance
 
 **Status:** Version 1.1.0, external-evidence layer, released 24 July 2026. Every source below is cited to the primary that reported it; the items set aside as outside the inclusion rule are named so the exclusion is visible.

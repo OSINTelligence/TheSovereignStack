@@ -1,5 +1,7 @@
 # References & provenance
 
+_Part of_ [_Chapter 2 · The External Sentinel_](./)_. The short version:_ [_the quick version_](the-quick-version.md)_._
+
 _Companion to Chapter 2 · The External Sentinel · v1.0.0. The July 2026 System Update, the reference list, and provenance._
 
 ### System Update: July 2026 (appended; the sealed body above is unmodified)

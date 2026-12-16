@@ -1,5 +1,7 @@
 # References & provenance
 
+_Part of_ [_Chapter 18 · Corpus-Sovereign Self-Distillation_](./)_. The short version:_ [_the quick version_](the-quick-version.md)_._
+
 ### References
 
 **Self-distillation:** Zhang, R., et al. (2026). "Embarrassingly Simple Self-Distillation Improves Code Generation." [arXiv:2604.01193](https://arxiv.org/abs/2604.01193) (Apple SSD) · Kim, J., et al. (2026). "Why Does Self-Distillation (Sometimes) Degrade the Reasoning Capability of LLMs?" [arXiv:2603.24472](https://arxiv.org/abs/2603.24472) · Yang, Z., et al. (2024). "Self-Distillation Bridges Distribution Gap in Language Model Fine-Tuning." _ACL 2024_ (SDFT) · Pareek, D., Du, S. S., & Oh, S. (2024). "Understanding the Gains from Repeated Self-Distillation." [arXiv:2407.04600](https://arxiv.org/abs/2407.04600) · "Revisiting Self-Distillation" (2022). [arXiv:2206.08491](https://arxiv.org/abs/2206.08491) · "Self-Distillation Enables Continual Learning" (2026). [arXiv:2601.19897](https://arxiv.org/abs/2601.19897).

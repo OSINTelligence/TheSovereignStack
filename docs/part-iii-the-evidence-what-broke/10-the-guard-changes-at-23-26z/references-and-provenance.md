@@ -1,5 +1,7 @@
 # References & provenance
 
+_Part of_ [_Chapter 10 · The Guard Changes at 23:26Z_](./)_. The short version:_ [_the quick version_](the-quick-version.md)_._
+
 ### References
 
 \[1–2] Anthropic (2026). "Introducing Claude Opus 4.7" (News, 2026-04-16); Claude Opus 4.7 product page.

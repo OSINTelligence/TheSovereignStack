@@ -1,5 +1,7 @@
 # References & provenance
 
+_Part of_ [_Chapter 15 · Sovereign Imatrix Calibration_](./)_. The short version:_ [_the quick version_](the-quick-version.md)_._
+
 ### References
 
 \[1] llama.cpp. llama-perplexity tool and --kl-divergence-base flag. ggml-org/llama.cpp, examples/perplexity/perplexity.cpp. [https://github.com/ggerganov/llama.cpp](https://github.com/ggerganov/llama.cpp) (retrieved 2026-04-13).
