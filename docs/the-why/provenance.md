@@ -22,8 +22,14 @@ All findings derive from direct observation of the production system across an i
 
 **AI-assistance disclosure.** Drafted with AI assistance; authored, directed, and verified by Jamey Kistner, who is responsible for all content. The factual substrate is the dated production record cited above.
 
-**License.** CC BY 4.0, attribution to Jamey Kistner / OSINTelligence LLC.
+**Citation (preferred):** Kistner, J. (2026). _The Case for the Gate: What Fear Built, and Why Soft Governance Fails Under Load_ (v1.0.1). The Why, the keystone of _The Sovereign Stack: Architecture, Discipline, and Evidence from One Desk_ (Record v1.1.0). Zenodo. [https://doi.org/10.5281/zenodo.22316161](https://doi.org/10.5281/zenodo.22316161). To cite all versions, use the concept DOI [10.5281/zenodo.22316158](https://doi.org/10.5281/zenodo.22316158), which always resolves to the latest record.
+
+**Funding and competing interests:** This record is independent and self-funded. The author's company, OSINTelligence LLC, develops and sells products built on the systems described here.
+
+**License:** CC BY 4.0 (text). All referenced code artifacts are MIT licensed unless otherwise noted.
+
+**Corresponding author:** Jamey Kistner, [jamey.kistner@osintelligence.io](mailto:jamey.kistner@osintelligence.io), OSINTelligence LLC (Columbus, OH).
 
 ***
 
-_The Case for the Gate · v1.0.1 (graduated 2026-08-16) · The Sovereign Stack_
+_The Sovereign Stack · The Case for the Gate · The Why · Keystone · v1.0.1 · License CC BY 4.0 · © Jamey Kistner, OSINTelligence LLC_

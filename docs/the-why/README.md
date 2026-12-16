@@ -153,3 +153,11 @@ The receipts are the argument. This is what they were arguing for.
 **Method note:** all findings derived from direct observation of the production system across an intensive multi-month arc, April to May 2026 and continuing; incidents dated and sealed at the moment of observation.
 
 **Series placement:** The Why. The unnumbered keystone of the record, placed before Part I. The paper the receipts were gathered to earn.
+
+***
+
+_The Sovereign Stack · The Case for the Gate · The Why · Keystone · v1.0.1 · License CC BY 4.0 · © Jamey Kistner, OSINTelligence LLC_
+
+**Citation (preferred):** Kistner, J. (2026). _The Case for the Gate: What Fear Built, and Why Soft Governance Fails Under Load_ (v1.0.1). The Why, the keystone of _The Sovereign Stack: Architecture, Discipline, and Evidence from One Desk_ (Record v1.1.0). Zenodo. [https://doi.org/10.5281/zenodo.22316161](https://doi.org/10.5281/zenodo.22316161). To cite all versions, use the concept DOI [10.5281/zenodo.22316158](https://doi.org/10.5281/zenodo.22316158), which always resolves to the latest record.
+
+[_The evidence base, method note, disclosure and license_](provenance.md) _follow as a sub-page of this paper._
