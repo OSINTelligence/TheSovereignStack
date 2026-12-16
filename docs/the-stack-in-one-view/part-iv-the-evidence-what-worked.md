@@ -16,7 +16,7 @@ _Part four of the compiled record in notes: Chapters 13 through 21, and the inte
 
 <summary>13 · Sovereign IOC Classifier</summary>
 
-[Open this chapter’s quick version](../part-iv-the-evidence-what-worked/13-sovereign-ioc-classifier/the-quick-version.md)
+[Open this chapter’s quick version](../part-iv-the-evidence-what-worked/13-sovereign-ioc-classifier/the-quick-version.md) · [Read the full chapter](../part-iv-the-evidence-what-worked/13-sovereign-ioc-classifier/)
 
 #### Abstract
 
@@ -127,7 +127,7 @@ _Part four of the compiled record in notes: Chapters 13 through 21, and the inte
 
 <summary>14 · Sovereign CTI-NER</summary>
 
-[Open this chapter’s quick version](../part-iv-the-evidence-what-worked/14-sovereign-cti-ner/the-quick-version.md)
+[Open this chapter’s quick version](../part-iv-the-evidence-what-worked/14-sovereign-cti-ner/the-quick-version.md) · [Read the full chapter](../part-iv-the-evidence-what-worked/14-sovereign-cti-ner/)
 
 #### Abstract
 
@@ -230,7 +230,7 @@ _Part four of the compiled record in notes: Chapters 13 through 21, and the inte
 
 <summary>15 · Sovereign Imatrix Calibration</summary>
 
-[Open this chapter’s quick version](../part-iv-the-evidence-what-worked/15-sovereign-imatrix-calibration/the-quick-version.md)
+[Open this chapter’s quick version](../part-iv-the-evidence-what-worked/15-sovereign-imatrix-calibration/the-quick-version.md) · [Read the full chapter](../part-iv-the-evidence-what-worked/15-sovereign-imatrix-calibration/)
 
 #### Abstract
 
@@ -321,7 +321,7 @@ _Part four of the compiled record in notes: Chapters 13 through 21, and the inte
 
 <summary>16 · Sovereign Domain Pruning</summary>
 
-[Open this chapter’s quick version](../part-iv-the-evidence-what-worked/16-sovereign-domain-pruning/the-quick-version.md)
+[Open this chapter’s quick version](../part-iv-the-evidence-what-worked/16-sovereign-domain-pruning/the-quick-version.md) · [Read the full chapter](../part-iv-the-evidence-what-worked/16-sovereign-domain-pruning/)
 
 #### 1. Abstract
 
@@ -422,7 +422,7 @@ _Part four of the compiled record in notes: Chapters 13 through 21, and the inte
 
 <summary>17 · Sovereign Big-Model Compression</summary>
 
-[Open this chapter’s quick version](../part-iv-the-evidence-what-worked/17-sovereign-big-model-compression/the-quick-version.md)
+[Open this chapter’s quick version](../part-iv-the-evidence-what-worked/17-sovereign-big-model-compression/the-quick-version.md) · [Read the full chapter](../part-iv-the-evidence-what-worked/17-sovereign-big-model-compression/)
 
 #### Abstract
 
@@ -529,7 +529,7 @@ _Part four of the compiled record in notes: Chapters 13 through 21, and the inte
 
 <summary>18 · Corpus-Sovereign Self-Distillation</summary>
 
-[Open this chapter’s quick version](../part-iv-the-evidence-what-worked/18-corpus-sovereign-self-distillation/the-quick-version.md)
+[Open this chapter’s quick version](../part-iv-the-evidence-what-worked/18-corpus-sovereign-self-distillation/the-quick-version.md) · [Read the full chapter](../part-iv-the-evidence-what-worked/18-corpus-sovereign-self-distillation/)
 
 #### Abstract
 
@@ -618,7 +618,7 @@ _Part four of the compiled record in notes: Chapters 13 through 21, and the inte
 
 <summary>19 · Watcher KL-Drift Floor</summary>
 
-[Open this chapter’s quick version](../part-iv-the-evidence-what-worked/19-watcher-kl-drift-floor/the-quick-version.md)
+[Open this chapter’s quick version](../part-iv-the-evidence-what-worked/19-watcher-kl-drift-floor/the-quick-version.md) · [Read the full chapter](../part-iv-the-evidence-what-worked/19-watcher-kl-drift-floor/)
 
 #### Abstract
 
@@ -715,7 +715,7 @@ _Part four of the compiled record in notes: Chapters 13 through 21, and the inte
 
 <summary>20 · mRoPE Serving-Path RCA</summary>
 
-[Open this chapter’s quick version](../part-iv-the-evidence-what-worked/20-mrope-serving-path-rca/the-quick-version.md)
+[Open this chapter’s quick version](../part-iv-the-evidence-what-worked/20-mrope-serving-path-rca/the-quick-version.md) · [Read the full chapter](../part-iv-the-evidence-what-worked/20-mrope-serving-path-rca/)
 
 #### Abstract
 
@@ -806,7 +806,7 @@ _Part four of the compiled record in notes: Chapters 13 through 21, and the inte
 
 <summary>21 · The Watcher</summary>
 
-[Open this chapter’s quick version](../part-iv-the-evidence-what-worked/21-the-watcher/the-quick-version.md)
+[Open this chapter’s quick version](../part-iv-the-evidence-what-worked/21-the-watcher/the-quick-version.md) · [Read the full chapter](../part-iv-the-evidence-what-worked/21-the-watcher/)
 
 #### 1. Abstract
 
@@ -894,7 +894,7 @@ _Part four of the compiled record in notes: Chapters 13 through 21, and the inte
 
 <summary>A Browser Became the Studio (interlude)</summary>
 
-[Open this chapter’s quick version](../part-iv-the-evidence-what-worked/a-browser-became-the-studio/the-quick-version.md)
+[Open this chapter’s quick version](../part-iv-the-evidence-what-worked/a-browser-became-the-studio/the-quick-version.md) · [Read the full chapter](../part-iv-the-evidence-what-worked/a-browser-became-the-studio/)
 
 #### 1–2. The Control Room Problem, and Why a Browser
 

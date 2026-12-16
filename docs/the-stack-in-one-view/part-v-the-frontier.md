@@ -16,7 +16,7 @@ _Part five of the compiled record in notes: Chapters 22 through 24. The technica
 
 <summary>22 · Sovereign Sustainability</summary>
 
-[Open this chapter’s quick version](../part-v-the-frontier/22-sovereign-sustainability/the-quick-version.md)
+[Open this chapter’s quick version](../part-v-the-frontier/22-sovereign-sustainability/the-quick-version.md) · [Read the full chapter](../part-v-the-frontier/22-sovereign-sustainability/)
 
 #### Abstract
 
@@ -111,7 +111,7 @@ _Part five of the compiled record in notes: Chapters 22 through 24. The technica
 
 <summary>23 · Built Portable</summary>
 
-[Open this chapter’s quick version](../part-v-the-frontier/23-built-portable/the-quick-version.md)
+[Open this chapter’s quick version](../part-v-the-frontier/23-built-portable/the-quick-version.md) · [Read the full chapter](../part-v-the-frontier/23-built-portable/)
 
 #### 1–2. Abstract and Introduction
 
@@ -187,7 +187,7 @@ _Part five of the compiled record in notes: Chapters 22 through 24. The technica
 
 <summary>24 · The Weaver Paradigm</summary>
 
-[Open this chapter’s quick version](../part-v-the-frontier/24-the-weaver-paradigm/the-quick-version.md)
+[Open this chapter’s quick version](../part-v-the-frontier/24-the-weaver-paradigm/the-quick-version.md) · [Read the full chapter](../part-v-the-frontier/24-the-weaver-paradigm/)
 
 #### Abstract and 1. Introduction
 

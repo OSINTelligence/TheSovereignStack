@@ -16,7 +16,7 @@ _Part two of the compiled record in notes: Chapters 5 through 8. The technical n
 
 <summary>5 · Sixteen Practices</summary>
 
-[Open this chapter’s quick version](../part-ii-the-discipline/5-sixteen-practices/the-quick-version.md)
+[Open this chapter’s quick version](../part-ii-the-discipline/5-sixteen-practices/the-quick-version.md) · [Read the full chapter](../part-ii-the-discipline/5-sixteen-practices/)
 
 #### Abstract
 
@@ -110,7 +110,7 @@ _Part two of the compiled record in notes: Chapters 5 through 8. The technical n
 
 <summary>6 · Multi-Agent OODA Mesh</summary>
 
-[Open this chapter’s quick version](../part-ii-the-discipline/6-multi-agent-ooda-mesh/the-quick-version.md)
+[Open this chapter’s quick version](../part-ii-the-discipline/6-multi-agent-ooda-mesh/the-quick-version.md) · [Read the full chapter](../part-ii-the-discipline/6-multi-agent-ooda-mesh/)
 
 #### Abstract
 
@@ -205,7 +205,7 @@ _Part two of the compiled record in notes: Chapters 5 through 8. The technical n
 
 <summary>7 · The Sovereign Corpus Engine</summary>
 
-[Open this chapter’s quick version](../part-ii-the-discipline/7-the-sovereign-corpus-engine/the-quick-version.md)
+[Open this chapter’s quick version](../part-ii-the-discipline/7-the-sovereign-corpus-engine/the-quick-version.md) · [Read the full chapter](../part-ii-the-discipline/7-the-sovereign-corpus-engine/)
 
 #### 1. Abstract
 
@@ -343,7 +343,7 @@ _Part two of the compiled record in notes: Chapters 5 through 8. The technical n
 
 <summary>8 · Sovereign Optimization Flywheel</summary>
 
-[Open this chapter’s quick version](../part-ii-the-discipline/8-sovereign-optimization-flywheel/the-quick-version.md)
+[Open this chapter’s quick version](../part-ii-the-discipline/8-sovereign-optimization-flywheel/the-quick-version.md) · [Read the full chapter](../part-ii-the-discipline/8-sovereign-optimization-flywheel/)
 
 #### Abstract
 
