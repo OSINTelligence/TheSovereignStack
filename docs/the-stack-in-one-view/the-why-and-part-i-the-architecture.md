@@ -16,7 +16,7 @@ _Part one of the compiled record in notes: The Why, then Chapters 1 through 4. T
 
 <summary>The Why</summary>
 
-[Open this chapter’s quick version](../the-why/the-quick-version.md)
+[Open this chapter’s quick version](../the-why/the-quick-version.md) · [Read the full chapter](../the-why/)
 
 #### Abstract
 
@@ -118,7 +118,7 @@ _Part one of the compiled record in notes: The Why, then Chapters 1 through 4. T
 
 <summary>1 · The Sovereign Triad</summary>
 
-[Open this chapter’s quick version](../part-i-the-architecture/1-the-sovereign-triad/the-quick-version.md)
+[Open this chapter’s quick version](../part-i-the-architecture/1-the-sovereign-triad/the-quick-version.md) · [Read the full chapter](../part-i-the-architecture/1-the-sovereign-triad/)
 
 #### 1. Abstract
 
@@ -213,7 +213,7 @@ _Part one of the compiled record in notes: The Why, then Chapters 1 through 4. T
 
 <summary>2 · The External Sentinel</summary>
 
-[Open this chapter’s quick version](../part-i-the-architecture/2-the-external-sentinel/the-quick-version.md)
+[Open this chapter’s quick version](../part-i-the-architecture/2-the-external-sentinel/the-quick-version.md) · [Read the full chapter](../part-i-the-architecture/2-the-external-sentinel/)
 
 #### 1. Abstract
 
@@ -307,7 +307,7 @@ _Part one of the compiled record in notes: The Why, then Chapters 1 through 4. T
 
 <summary>3 · Sovereign Safety Architecture</summary>
 
-[Open this chapter’s quick version](../part-i-the-architecture/3-sovereign-safety-architecture/the-quick-version.md)
+[Open this chapter’s quick version](../part-i-the-architecture/3-sovereign-safety-architecture/the-quick-version.md) · [Read the full chapter](../part-i-the-architecture/3-sovereign-safety-architecture/)
 
 #### Abstract
 
@@ -413,7 +413,7 @@ _Part one of the compiled record in notes: The Why, then Chapters 1 through 4. T
 
 <summary>4 · Stateless by Construction</summary>
 
-[Open this chapter’s quick version](../part-i-the-architecture/4-stateless-by-construction/the-quick-version.md)
+[Open this chapter’s quick version](../part-i-the-architecture/4-stateless-by-construction/the-quick-version.md) · [Read the full chapter](../part-i-the-architecture/4-stateless-by-construction/)
 
 #### Abstract
 

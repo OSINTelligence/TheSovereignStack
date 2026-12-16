@@ -16,7 +16,7 @@ _Part three of the compiled record in notes: Chapters 9 through 12. The technica
 
 <summary>9 · The Drift Taxonomy</summary>
 
-[Open this chapter’s quick version](../part-iii-the-evidence-what-broke/9-the-drift-taxonomy/the-quick-version.md)
+[Open this chapter’s quick version](../part-iii-the-evidence-what-broke/9-the-drift-taxonomy/the-quick-version.md) · [Read the full chapter](../part-iii-the-evidence-what-broke/9-the-drift-taxonomy/)
 
 #### Abstract
 
@@ -170,7 +170,7 @@ _Part three of the compiled record in notes: Chapters 9 through 12. The technica
 
 <summary>10 · The Guard Changes at 23:26Z</summary>
 
-[Open this chapter’s quick version](../part-iii-the-evidence-what-broke/10-the-guard-changes-at-23-26z/the-quick-version.md)
+[Open this chapter’s quick version](../part-iii-the-evidence-what-broke/10-the-guard-changes-at-23-26z/the-quick-version.md) · [Read the full chapter](../part-iii-the-evidence-what-broke/10-the-guard-changes-at-23-26z/)
 
 #### Plain-Language Statement of Purpose
 
@@ -266,7 +266,7 @@ _Part three of the compiled record in notes: Chapters 9 through 12. The technica
 
 <summary>11 · The Hook Telemetry Record</summary>
 
-[Open this chapter’s quick version](../part-iii-the-evidence-what-broke/11-the-hook-telemetry-record/the-quick-version.md)
+[Open this chapter’s quick version](../part-iii-the-evidence-what-broke/11-the-hook-telemetry-record/the-quick-version.md) · [Read the full chapter](../part-iii-the-evidence-what-broke/11-the-hook-telemetry-record/)
 
 #### 1. Abstract
 
@@ -345,7 +345,7 @@ _Part three of the compiled record in notes: Chapters 9 through 12. The technica
 
 <summary>12 · The Public Case Record</summary>
 
-[Open this chapter’s quick version](../part-iii-the-evidence-what-broke/12-the-public-case-record/the-quick-version.md)
+[Open this chapter’s quick version](../part-iii-the-evidence-what-broke/12-the-public-case-record/the-quick-version.md) · [Read the full chapter](../part-iii-the-evidence-what-broke/12-the-public-case-record/)
 
 #### Abstract
 

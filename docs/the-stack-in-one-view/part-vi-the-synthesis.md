@@ -16,7 +16,7 @@ _Part six of the compiled record in notes, and the close of the compilation: Cha
 
 <summary>25 · The System Schematic</summary>
 
-[Open this chapter’s quick version](../part-vi-the-synthesis/25-the-system-schematic/the-quick-version.md)
+[Open this chapter’s quick version](../part-vi-the-synthesis/25-the-system-schematic/the-quick-version.md) · [Read the full chapter](../part-vi-the-synthesis/25-the-system-schematic/)
 
 #### S0–S1. The Claim and the Stack at a Glance
 
@@ -113,7 +113,7 @@ _Part six of the compiled record in notes, and the close of the compilation: Cha
 
 <summary>26 · The Living Glass</summary>
 
-[Open this chapter’s quick version](../part-vi-the-synthesis/26-the-living-glass/the-quick-version.md)
+[Open this chapter’s quick version](../part-vi-the-synthesis/26-the-living-glass/the-quick-version.md) · [Read the full chapter](../part-vi-the-synthesis/26-the-living-glass/)
 
 #### 1. The Question Hiding in Plain Sight
 
