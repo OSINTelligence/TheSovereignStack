@@ -11,7 +11,7 @@ _Read this once; every evidence page in this section assumes it. It explains wha
 
 ## What a seal is
 
-Each experiment in this section was **pre-registered**: its hypotheses, decision bars, banks, and analysis plan were written down and frozen **before any result data existed**. At the moment of freezing, a SHA-256 hash was computed over the pre-registration's text and written to a small companion file, the **`.sha256` sidecar**, beside it. From that instant the methodology is fixed: any later change to the frozen text changes the hash, and the original hash is already on the record.
+Each sealed experiment in this section was **pre-registered**: its hypotheses, decision bars, banks, and analysis plan were written down and frozen **before any result data existed**. At the moment of freezing, a SHA-256 hash was computed over the pre-registration's text and written to a small companion file, the **`.sha256` sidecar**, beside it. From that instant the methodology is fixed: any later change to the frozen text changes the hash, and the original hash is already on the record.
 
 This is the ordinary discipline of pre-registration from the empirical sciences, made mechanical. The seal does not ask the author to promise the methodology was not changed after the fact; it lets anyone prove it was not.
 
@@ -58,9 +58,17 @@ So a change to a sealed methodology has only one sanctioned path: log the deviat
 
 ## What closes an experiment
 
-At the end of a run the experiment is **final-sealed**: its verdict is adjudicated mechanically against the pre-registered bars (no post-hoc discretion), and a **post-run integrity envelope** records every artifact the run produced, each by SHA-256. Each evidence page carries that verdict and that envelope alongside the frozen pre-registration, so the full chain, methodology frozen → run → verdict → artifacts, is checkable end to end.
+At the end of a run the experiment is **final-sealed**: its verdict is adjudicated mechanically against the pre-registered bars (no post-hoc discretion), and a **post-run integrity envelope** records every artifact the run produced, each by SHA-256. Each sealed evidence page carries that verdict and that envelope alongside the frozen pre-registration, so the full chain, methodology frozen → run → verdict → artifacts, is checkable end to end.
 
 The tooling that enforces all of this is released open source and described in [**The Instrument · MethodSeal**](../the-instrument-methodseal.md); this page is only what a reader needs to check a seal, not to run the discipline themselves.
+
+## Records here that are not seals
+
+Four of the ten records on Evidence & seals carry no canonical-prefix self-hash, and none is presented as if it did. P4, P5 and P6 ran between 2026-04-11 and 2026-04-14, before the 2026-04-18 hash-provenance correction that created the canonical-prefix discipline (documented on the [Self-Distillation Pilot (P7)](self-distillation-pilot-p7.md) page); each is reproduced verbatim as a report of record, with the limits it states. P7.5 / P7.6, the mRoPE serving-path investigation, is a forensic evidence bundle: direct measurement, a Windows event log and a cross-toolchain differential, graded A1. The check on this page applies to the sealed records.
+
+**Revision history**
+
+* 2026-12-16 · This page said every experiment in this section was pre-registered. Four records are not seals (P4, P5 and P6, reports of record from before the sealing discipline; P7.5 / P7.6, a forensic evidence bundle), and their pages sent readers here for how they are classed. "Sealed" is added where the page meant the sealed records, and a closing section names the four.
 
 ***
 

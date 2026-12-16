@@ -9,7 +9,7 @@ description: >-
 
 _Evidence for_ [_**20 · mRoPE Serving-Path RCA**_](../part-iv-the-evidence-what-worked/20-mrope-serving-path-rca/)_. This is the investigation record behind the chapter: a production serving-path collapse first hypothesized as a Blackwell-CUDA defect, then **falsified by direct evidence** (a Windows crash log naming the wrong module), then correctly isolated to an M-RoPE heap over-read in llama.cpp core, fixed upstream and cherry-picked verbatim into the sovereign build. It also cleanly separates that crash class from a second, unrelated content-generation failure class the same runs surfaced._
 
-_Unlike the other pages in this section, this is **not a pre-registered experiment** and carries no canonical-prefix seal. It is a forensic evidence bundle: direct measurement, a Windows Application Event Log, and a cross-toolchain differential, graded A1 in the record. How the sealed experiments differ is on_ [_**Verifying a Seal**_](verifying-a-seal.md)_._
+_Like P4, P5 and P6, and unlike the other pages in this section, this is **not a pre-registered experiment** and carries no canonical-prefix seal. It is a forensic evidence bundle: direct measurement, a Windows Application Event Log, and a cross-toolchain differential, graded A1 in the record. How the sealed experiments differ is on_ [_**Verifying a Seal**_](verifying-a-seal.md)_._
 
 **Dates** 2026-04-14 (P7.5 falsification) → P7.6 (root cause + patch) · **Admiralty A1** (direct measurement + Windows Event Log) · upstream fix cherry-picked as sovereign patch `822047a0a`.
 
@@ -62,6 +62,10 @@ The content class is `n_predict`-exhaustion under grammar-constrained decoding: 
 ## Evidence bundle (retained on disk)
 
 The P7.5 finding directory carries the primary forensic artifacts: `sidecar.jsonl` (36-row harness telemetry, 20 ok / 16 fail, first failure row 20), `winevent_app_utf8.txt` (the Event 1000 access-violation capture), `nvidia_smi.txt` (GPU idle at wedge, child gone), `proc_snapshot.json`, `health_probe.txt` / `inference_probe.txt` (health 200, inference timeout post-collapse), and `winevent_system.json`. The P7.6 directory carries `content_failures_analysis.md` (the crash-vs-content separation + community corroboration table), `web_research.md`, the `ab_run` telemetry, and `patches/p76_rope_mrope_kvcache_fix.patch`. This page reproduces the two findings' analysis faithfully; the raw bundle remains in the sealed repository as the working substrate.
+
+**Revision history**
+
+* 2026-12-16 · The editorial note said this was the only page in this section that is not a pre-registered experiment; P4, P5 and P6 are not either, as their pages state. It now names them. The reproduced record is unchanged.
 
 ***
 
