@@ -28,7 +28,7 @@ Three convictions run underneath every design decision in this book, and they ar
 
 **Pattern recognition across substrates.** The recurring intellectual move, the one that connects machining to networking to mycology to neural networks, is the habit of ignoring the surface of a subject and looking for the invisible system underneath it: the shape of the part behind the G-code, the conversation behind the packets, the probability distribution behind the model's text. The same operation, applied to different media, is what let one person work credibly across domains that are usually kept in separate buildings.
 
-**Signal, not noise.** The operating doctrine of the broadcast is also the operating doctrine of the research: aggregate over compete, refine over report, and never confuse volume with value. It is why this body of work is falsification-first and receipt-backed rather than announcement-driven, and why the honest negatives in these papers are reported with the same weight as the wins.
+**Signal, not noise.** The operating doctrine of [the broadcast](part-iv-the-evidence-what-worked/a-browser-became-the-studio/) is also the operating doctrine of the research: aggregate over compete, refine over report, and never confuse volume with value. It is why this body of work is falsification-first and receipt-backed rather than announcement-driven, and why the honest negatives in these papers are reported with the same weight as the wins.
 
 **What comes after**
 
