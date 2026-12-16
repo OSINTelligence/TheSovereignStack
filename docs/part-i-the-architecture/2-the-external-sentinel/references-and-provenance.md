@@ -4,11 +4,11 @@ _Part of_ [_Chapter 2 · The External Sentinel_](./)_. The short version:_ [_the
 
 _Companion to Chapter 2 · The External Sentinel · v1.0.0. The July 2026 System Update, the reference list, and provenance._
 
-### System Update: July 2026 (appended; the sealed body above is unmodified)
+### System Update: July 2026 (appended; the chapter as sealed is preserved in Record v1.1.0) <a href="#system-update-july-2026-appended-the-sealed-body-above-is-unmodified" id="system-update-july-2026-appended-the-sealed-body-above-is-unmodified"></a>
 
 At-read July 2026: **the hardware Sentinel remains unbuilt and unprocured; the horizon discipline is holding.** What has landed is a software rehearsal of this paper's smallest check class: a **seal-integrity daemon**, staged on disk pending the operator's sign-off to wire into the boot sequence, which re-verifies every sealed research artifact against its SHA-256 sidecar on a 60-second cycle and raises a non-destructive alarm on mismatch. It is deliberately alarm-only and deliberately not called a Governor: it executes on the same substrate as the system it watches, and this paper's §3 is precisely about why that substrate-sharing disqualifies it from the FC-3 role. Its value is operational (drift detection at the artifact layer) and rehearsal-grade (the V1 hash-comparison discipline, exercised in software before it is committed to silicon).
 
-Meanwhile the operator-executed Governor function has deepened its tooling: frozen-path experiment markers, amendment co-seals, canonical-prefix re-hash verification, and post-run integrity envelopes now make the per-cycle verification partially mechanical while keeping the human as the trust root: the migration path this paper specifies, walked in the intended order. Provenance: ECOSYSTEM\_INVENTORY §3.2 · HANDOFF\_2026-07-14 · Cycle-41 seal machinery. Append-only; the sealed body above is unmodified.
+Meanwhile the operator-executed Governor function has deepened its tooling: frozen-path experiment markers, amendment co-seals, canonical-prefix re-hash verification, and post-run integrity envelopes now make the per-cycle verification partially mechanical while keeping the human as the trust root: the migration path this paper specifies, walked in the intended order. Provenance: ECOSYSTEM\_INVENTORY §3.2 · HANDOFF\_2026-07-14 · Cycle-41 seal machinery. Appended; the chapter as sealed is preserved in Record v1.1.0.
 
 ### 9. References
 

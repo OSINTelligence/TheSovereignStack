@@ -209,7 +209,7 @@ We have formalized the Sovereign Optimization Flywheel as a five-axis multiplica
 
 The most actionable next step is the empirical-execution campaign: the falsification protocol against the five predicates, gated on the substrate events the limitations enumerate. When those gates clear, the campaign turns this methodology-tier formalization into a results-tier empirical artifact. Until they clear, this paper carries the load.
 
-### System Update: July 2026 _(appended; the sealed body above is unmodified)_
+### System Update: July 2026 _(appended; the chapter as sealed is preserved in Record v1.1.0)_ <a href="#system-update-july-2026-appended-the-sealed-body-above-is-unmodified" id="system-update-july-2026-appended-the-sealed-body-above-is-unmodified"></a>
 
 Per-layer maturity has moved since Table 5 sealed (at-read July 2026). **L₃** advanced two scales: the 122B research-brain was REAP-pruned at 25 %, passed a sealed pre-registered quality gate (pooled-math +2.5 pp; GPQA-198 +1.01 pp; verdict PASS), and was **promoted to the production preset**; and the 35B Architect family gained prune-then-recover cells whose training receipts prove **24.6B parameters training at \~10.3 GiB resident on the 12 GB card**, the de-risk for the on-box LoRA phase (L₄'s registered north star, pending). **L₅** has its first sealed speculative-decode receipts on consumer Blackwell: **τ ≈ 1.86 / accept ≈ 62.7 %** on the mismatched-trunk control row (τ placement-invariant 1.84–1.88), throughput **+10.9 % at draft-parity-32**, and an honest **−85 % inversion at draft-24** where the WDDM dedicated-VRAM spill signature reproduced on the draft path, the measured bound that disciplines this paper's pre-registered 34–55+ tok/s envelope until the matched-trunk arm runs.
 
@@ -217,7 +217,7 @@ Two fleet-level receipts landed after that bound (sealed June 2026) and both mov
 
 **L₄'s corpus substrate** is now engine-borne end-to-end: the Sovereign Corpus Engine (20 wired ops, provenance ledger verify-green) carries draft → validate → authority → write, persona-granular compiles land with sha manifests and ledger records, and a **governed refresh** (machine proposes, human approves, machine dispatches) has replaced the raw daily harvest as the sanctioned path. The arc's sealed ADDENDUM formalized the doctrine this paper's multiplicative thesis implies: **one corpus identity calibrating every layer**, cited by hash from prune calibration through drafter head, with the mismatched-corpus cells retained as the pre-registered falsification control; the multiplicative-falsification pair, now instrumented in production rather than hypothesized.
 
-Provenance: the July 2026 roadmap seal footers and §2 ADDENDUM, with the 35B prune-drafter Stage-M receipts and the pruned-122B quality-gate results. Append-only; the sealed body above is unmodified.
+Provenance: the July 2026 roadmap seal footers and §2 ADDENDUM, with the 35B prune-drafter Stage-M receipts and the pruned-122B quality-gate results. Appended; the chapter as sealed is preserved in Record v1.1.0.
 
 ***
 
