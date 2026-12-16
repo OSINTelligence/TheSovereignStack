@@ -167,7 +167,7 @@ _**Table 3.** All five pre-registered in the same commit as the paper; each inde
 
 **The first sovereign micro-agent works.** A 0.74 %-trainable-parameter adapter over a 56-row sovereign corpus, trained in 229.8 seconds on one consumer GPU, produced a structurally-perfect probe (9/9, F1 1.000, grammar 21/21) and a 5-of-5 out-of-sample live-fire, against a prompted baseline at 22.2 %. What the seal buys beyond the numbers is **architectural confidence to scale**: the template, the recipe class, the deviation-honesty discipline, and the corpus substrate all travel, and every specialist since has inherited them. The reader who walks the trail, from spec to recipe to sealed results to gate code to adapter binary, inherits a complete record: hypothesis, probe, six documented deviations, quarantine compliance, harness numbers, falsification design, and the moat's first cycle. The capability is proven. The dataset is small. The discipline scales.
 
-### System Update: July 2026 (appended; the sealed body above is unmodified)
+### System Update: July 2026 (appended; the chapter as sealed is preserved in Record v1.1.0) <a href="#system-update-july-2026-appended-the-sealed-body-above-is-unmodified" id="system-update-july-2026-appended-the-sealed-body-above-is-unmodified"></a>
 
 Three developments since the 2026-04-11 seal bear on claims the paper could only state prospectively. None of them alters a sealed number, and the Admiralty B2 grade is unchanged.
 

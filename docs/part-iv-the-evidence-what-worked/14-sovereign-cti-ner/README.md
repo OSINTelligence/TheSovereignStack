@@ -324,13 +324,13 @@ The thesis carries from calibration to fine-tuning without modification: operato
 
 The OS-INTelligence deployment is offered as the reference implementation. We expect the pattern (sovereign corpus, sovereign silver labels, GBNF-grammar-constrained decoding, rank-16 LoRA over a small base, A/B against the incumbent as the exit criterion) to generalize well beyond CTI NER to any task where (a) the operator has domain-authoritative data, (b) the output has a checkable shape, and (c) the incumbent is a general-purpose model under constrained decoding. The field should stop assuming that "more parameters" or "more proprietary teacher signal" is the only path to higher task quality. It is not.
 
-### System Update: July 2026 (appended; the sealed body above is unmodified)
+### System Update: July 2026 (appended; the chapter as sealed is preserved in Record v1.1.0) <a href="#system-update-july-2026-appended-the-sealed-body-above-is-unmodified" id="system-update-july-2026-appended-the-sealed-body-above-is-unmodified"></a>
 
 The 0.8B CTI-NER adapter this paper introduced did not stay a one-off. By May 2026 it was serving in the operator's production Router-Mode roster as one of several specialized LoRA adapters sharing a single base model, the Threat-Watch adapter alongside an operator-voice adapter, a housekeeping adapter, and a strategist adapter. That deployment corroborates the §5.2 deployment-shape claim under sustained production load rather than in a one-shot A/B.
 
 More consequentially, the corpus-construction and training pipeline the paper demonstrated (sovereign corpus, deterministic recast, sovereign silver labeling, and GBNF-constrained serving) was generalized into a declarative multi-persona framework. The same machinery that built this NER LoRA now compiles per-persona training corpora across dozens of operator personas, each carrying its own schema contract and class-balance gates, with the 11-class STIX taxonomy introduced here pinned as the canonical CTI-NER schema across that framework. In retrospect the method section of this paper is the first worked example of a pattern the operator now applies fleet-wide.
 
-The sovereign-versus-generic specialization question this paper opened at 0.8B has since been carried to larger scale as a pre-registered head-to-head study, and the same in-distribution discipline underwrites the compression flagship ([_Sovereign Big-Model Compression_](../17-sovereign-big-model-compression/), Chapter 17). Provenance: the operator's production adapter roster and persona-corpus framework records, May through July 2026. Append-only; the sealed body above is unmodified.
+The sovereign-versus-generic specialization question this paper opened at 0.8B has since been carried to larger scale as a pre-registered head-to-head study, and the same in-distribution discipline underwrites the compression flagship ([_Sovereign Big-Model Compression_](../17-sovereign-big-model-compression/), Chapter 17). Provenance: the operator's production adapter roster and persona-corpus framework records, May through July 2026. Appended; the chapter as sealed is preserved in Record v1.1.0.
 
 ***
 
