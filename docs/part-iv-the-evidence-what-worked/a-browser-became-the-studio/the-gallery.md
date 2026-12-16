@@ -279,17 +279,17 @@ The control surfaces the viewer never sees.
 
 ![](https://137900913-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fxx2bv6VR9dSJDJ9HsDER%2Fuploads%2FfjHjpQCpaZ1HUZe2jqGs%2Fgal-producer-console.png?alt=media)
 
-_The detached producer console, off-air: program and preview monitors, the rundown with the AI director beside it, the graphics bus, the audio mixer with auto-duck, and the arm-on-air control. Every button here emits the same typed intent as every other surface (§4 of the chapter)._
+_The detached producer console, off-air: program and preview monitors, the rundown with the AI director beside it, the graphics bus, the audio mixer with auto-duck, and the arm-on-air control. Every button here emits the same typed intent as every other surface (_[_§4 of the chapter_](./)_)._
 
 ![](https://137900913-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fxx2bv6VR9dSJDJ9HsDER%2Fuploads%2Ftdumi7tmU0WIQWsE8MSP%2Fgal-cop-edition.png?alt=media)
 
-_The common-operating-picture edition: the same show-state, a different segment list (§9 of the chapter), here as a track-table-and-scope view for a defense-oriented audience._
+_The common-operating-picture edition: the same show-state, a different segment list (_[_§9 of the chapter_](./)_), here as a track-table-and-scope view for a defense-oriented audience._
 
 ### The longitudinal layer
 
 ![](https://137900913-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fxx2bv6VR9dSJDJ9HsDER%2Fuploads%2FpQBNxh6QaNtWASE90fxO%2Fgal-campaign-tracker.png?alt=media)
 
-_The campaign tracker (§11 of the chapter): one actor's arc reconstructed from the archive, 94 days of accreted coverage, with the platform's own early flag dated against the confirmed intrusion. The broadcast as a compounding asset rather than an ephemeral event._
+_The campaign tracker (_[_§11 of the chapter_](./)_): one actor's arc reconstructed from the archive, 94 days of accreted coverage, with the platform's own early flag dated against the confirmed intrusion. The broadcast as a compounding asset rather than an ephemeral event._
 
 ### The show before the studio
 

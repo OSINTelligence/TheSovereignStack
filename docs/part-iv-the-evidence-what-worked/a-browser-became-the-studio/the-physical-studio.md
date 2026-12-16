@@ -15,7 +15,7 @@ _The floor: anchor desk under the hex-panel wall, the control island at right, s
 
 ![](https://137900913-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fxx2bv6VR9dSJDJ9HsDER%2Fuploads%2FSRNV2ImhvYXcKmmgLDXs%2Fanchor-desk.jpg?alt=media)
 
-_The board, looking toward the anchor position: audio console and macro panel in the foreground, teleprompter above, Threat Watch standing by on the anchor monitor, the studio clock over the set. Physical surfaces, same law as every other hand: each button emits the same typed intent the chapter describes (§4)._
+_The board, looking toward the anchor position: audio console and macro panel in the foreground, teleprompter above, Threat Watch standing by on the anchor monitor, the studio clock over the set. Physical surfaces, same law as every other hand: each button emits the same typed intent the chapter describes (_[_§4_](./)_)._
 
 ![](https://137900913-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fxx2bv6VR9dSJDJ9HsDER%2Fuploads%2FmXkrmOkctWasNVIcSHgv%2Fcontrol-corner.jpg?alt=media)
 

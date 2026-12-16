@@ -33,7 +33,7 @@ This site is the browsable mirror of that monograph. Chapters appear here at the
 
 ## How to read it
 
-Three routes through the body of work, laid out in the Reader's map:
+Three routes through the body of work, laid out in the [Reader's map](readers-map.md):
 
 * **The argument** starts at [Part I](part-i-the-architecture/), the architecture and the thesis.
 * **The method** starts at [Part II](part-ii-the-discipline/), how one operator holds it together.
