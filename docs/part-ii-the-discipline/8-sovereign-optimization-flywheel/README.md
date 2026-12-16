@@ -36,7 +36,7 @@ A solo operator on consumer hardware faces a layered bind: the best available mo
 
 | Layer               | Problem addressed                           | Mechanism                                                         | Empirical anchor                                                       |
 | ------------------- | ------------------------------------------- | ----------------------------------------------------------------- | ---------------------------------------------------------------------- |
-| L₁ quantization     | Generic calibration degrades specialization | Sovereign-imatrix calibration on the operator's corpus            | 16× tighter KLD; \~21% smaller; \~11% faster (sealed)                  |
+| L₁ quantization     | Generic calibration degrades specialization | Sovereign-imatrix calibration on the operator's corpus            | 16× tighter KLD; \~21% smaller; \~11% faster ([sealed](../../evidence-and-seals/apex-imatrix-calibration-p5.md))                  |
 | L₂ KV compression   | Activation cache scales with context        | TurboQuant / PolarQuant per-channel + per-token                   | \~3.5× at \~98% FP16 speed (SPEC-drafted, merge-gated)                 |
 | L₃ expert pruning   | Best model exceeds the VRAM envelope        | Destructive pruning on sovereign-domain importance                | Sealed GREEN: 197/10,240 removed; ΔPPL −0.0519; H6 0.9826              |
 | L₄ specialization   | Governance consumes 15–20K tokens/session   | LoRA → self-distillation → curriculum chain + daily corpus runner | 2.79× F1 at 11× smaller; four-arm contrast sealed; 8,358 pairs growing |

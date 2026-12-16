@@ -101,7 +101,7 @@ Three tiers compose the training corpus.
 
 **Tier 2: permissively-licensed public corpora.** Each candidate corpus in the CyberNER lineage was audited independently for redistributable licensing (§6). Two of the five audited corpora clear the operator permissive-license bar: CyNER (MIT; CoNLL BIO format) and AttackER (CC BY 4.0; spaCy/JSON format; 2,640 sentences, 18 source types). Three corpora (DNRTI, APTNER, and the CyberNER harmonization artifact itself) are excluded as unlicensed (default-copyright) under US and Berne Convention defaults. Retained corpora are projected onto the 11-class target by a deterministic mapping script that mirrors the Tier-1 recast pattern: rows that cannot be unambiguously projected are held in a needs\_review shard rather than silently dropped. Cross-corpus deduplication is by normalized-sentence hash.
 
-**Tier 3: sovereign silver labels (v6).** The deployed 9B Orchestrator, the same model hosted under Router Mode on the operator's own infrastructure, is run over the Threat Watch RSS shakedown archive under GBNF constraint against the label schema. Confidence ≥ 0.80 and regex span-boundary sanity are required for retention. No external teacher model participates in this pipeline (§3.3).
+**Tier 3: sovereign silver labels (v6).** The deployed 9B Orchestrator, the same model hosted under Router Mode on the operator's own infrastructure, is run over the [Threat Watch](../a-browser-became-the-studio/) RSS shakedown archive under GBNF constraint against the label schema. Confidence ≥ 0.80 and regex span-boundary sanity are required for retention. No external teacher model participates in this pipeline (§3.3).
 
 #### 3.3 Sovereign silver-labeling
 
