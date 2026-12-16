@@ -1,6 +1,6 @@
 # Evidence & seals
 
-Every results chapter in the monograph traces to pre-registered, sealed experiments: hypotheses hashed and dated before the run, verdicts reported against them in full.
+Every results chapter in the monograph traces to a record reproduced here. Most are pre-registered, sealed experiments: hypotheses hashed and dated before the run, verdicts reported against them in full. Four are not, and their pages say so: P4, P5 and P6 ran before the 2026-04-18 correction that created the canonical-prefix sealing discipline, and are reproduced as reports of record; the mRoPE investigation (P7.5 / P7.6) is a forensic evidence bundle.
 
 Pointers to the sealed artifacts and hash manifests land here as they ship. The assembled monograph of record is deposited on Zenodo under the concept DOI [10.5281/zenodo.22316158](https://doi.org/10.5281/zenodo.22316158), which always resolves to the latest record.
 
@@ -10,7 +10,7 @@ _The sealing discipline itself is open source:_ [_the MethodSeal package_](../th
 
 [**Verifying a Seal**](verifying-a-seal.md) · Start here: how a seal is made and how anyone can check one, the canonical-prefix self-hash, the sidecar, the freeze gate, and the deviation discipline, with a step-by-step check any reader can run.
 
-**The sealed experiments,** each reproduced with its frozen pre-registration or report of record and its self-hash:
+**The records,** each reproduced in full, with its self-hash where it was sealed:
 
 [**Pruned-122B Quality Gate (D7)**](pruned-122b-quality-gate-d7.md) · Behind [Chapter 17](../part-iv-the-evidence-what-worked/17-sovereign-big-model-compression/). A pruned 122B mixture-of-experts, pre-registered before the run, PASS on all three hypotheses.
 
@@ -35,3 +35,4 @@ _The sealing discipline itself is open source:_ [_the MethodSeal package_](../th
 **Revision history**
 
 * 2026-12-16 · The monograph of record is deposited on Zenodo, not OSF as this page said; the line now says so and links the concept DOI. The D6 and cycle25 entries now name the chapters they sit behind (18 and 21), as the other entries do.
+* 2026-12-16 · The opening said every results chapter traces to pre-registered, sealed experiments, and the list promised a self-hash for each record. Four of the ten are not seals, as their own pages state: P4, P5 and P6 are reports of record from before the sealing discipline, and P7.5 / P7.6 is a forensic evidence bundle. The opening and the list's lead-in now say so.
